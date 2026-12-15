@@ -3,6 +3,9 @@ window.tripResources = [
     "id": "bookings",
     "title": "Bookings and tickets",
     "intro": "Ticket and dinner times here are Japan Standard Time. Keep your original confirmations available privately for check-in.",
+    "anchors": [
+      { "label": "Dec 20 · Tadami ticket-counter script", "href": "#dec-20-stop-25" }
+    ],
     "notes": [
       {
         "title": "Dec 18 · My CUPNOODLES Factory",
@@ -66,12 +69,11 @@ window.tripResources = [
         "status": "Planned"
       },
       {
-        "title": "Dec 21 · Buy Tadami Line tickets for Dec 22",
+        "title": "Dec 20 · Buy Tadami Line tickets for Dec 21",
         "items": [
-          "14:10–14:25, after the Kitakata train arrives at Aizu-Wakamatsu P2 at 14:08. Walk about 3 min to the Midori-no-Madoguchi, right of the JR gates. The daily timeline starts the counter errand at ≈14:11. Return before dinner if the queue is long.",
-          "Ask for two dated Dec 22 one-way tickets, Aizu-Wakamatsu → Aizu-Miyashita and Aizu-Miyashita → Aizu-Wakamatsu. ¥910 each, ¥1,820 total. Both local trains have unreserved seating. Check both tickets show Dec 22.",
-          "12月22日の会津若松から会津宮下までと、会津宮下から会津若松までの片道切符を、それぞれ1枚お願いします。",
-          "Request the separate 10:20 return bus at Mishima-juku by 09:00 on Dec 22."
+          "16:40–16:55 on Dec 20, while you’re near Aizu-Wakamatsu Station. Use the Midori-no-Madoguchi to the right of the JR gates. The counter is open 07:00–19:00.",
+          "Ask for two dated Dec 21 one-way tickets, Aizu-Wakamatsu → Aizu-Miyashita and Aizu-Miyashita → Aizu-Wakamatsu. ¥910 each, ¥1,820 total. Both local trains have unreserved seating. Check both tickets show Dec 21.",
+          "If you still need the outbound ticket on Dec 21, allow extra time to use the station machine before the 06:08 train. Request the separate 10:20 return bus at Mishima-juku by 09:00."
         ],
         "links": [
           {
@@ -155,7 +157,7 @@ window.tripResources = [
           "Dec 19, 18:00 · Shibukawa Donya.",
           "Dec 21, 18:00 · Tsuru Ga Aizu Honten.",
           "Dec 25, 17:45 · Shichirinbo.",
-          "Ask about the Dec 22 Takinoyu dinner at check-in."
+          "Confirm the Dec 22 Takinoyu dinner, Dec 23 breakfast seating and your booked checkout time. Standard checkout is 10:00."
         ],
         "links": [],
         "status": "Booked"
@@ -196,6 +198,7 @@ window.tripResources = [
         "title": "Transport and shopping",
         "items": [
           "Transport ¥38,000–¥39,000, including the booked Shinkansen at its estimated fare. Grab is separate.",
+          "For Dec 23, add about ¥2,640 for the Kōriyama → Utsunomiya unreserved Shinkansen supplement. If you take the local route and skip Ōya, leave out its ¥2,200 day pass.",
           "Planned shopping ¥19,540–¥20,970. Optional gifts add ¥26,714–¥27,482."
         ],
         "links": []
@@ -439,10 +442,65 @@ window.tripResources = [
     ]
   },
   {
+    "id": "aizu-bus",
+    "title": "Aizu Bus routes in English",
+    "intro": "The green Haikara-san and red Akabe city loops both board at bay 4 outside JR Aizu-Wakamatsu Station. Adult fares are ¥250 per ride or ¥700 for a day pass.",
+    "links": [
+      {
+        "label": "Official Aizu Bus route map in English (PDF)",
+        "url": "https://www.aizubus.com/rosen/pdf/machinaka-shuyu-bus_map_en.pdf?20261130_20_32_43="
+      },
+      {
+        "label": "JR station bay map",
+        "url": "https://www.fukushima-koutu.co.jp/route/platform/aizuwakamatsu.html"
+      },
+      {
+        "label": "Akabe timetable (Japanese PDF)",
+        "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_akabe.pdf"
+      },
+      {
+        "label": "Haikara-san timetable (Japanese PDF)",
+        "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_haikarasan.pdf"
+      }
+    ],
+    "anchors": [
+      {"label": "Dec 19 · Bus to Sazaedō", "href": "#dec-19-stop-13"},
+      {"label": "Dec 19 · Bus to Tsuruga Castle", "href": "#dec-19-stop-17"},
+      {"label": "Dec 22 · Bus to Takinoyu", "href": "#dec-22-stop-26"},
+      {"label": "Dec 23 · Bus back to JR", "href": "#dec-23-stop-6"}
+    ],
+    "notes": [
+      {
+        "title": "Dec 19 · Sazaedō and Tsuruga Castle",
+        "items": [
+          "12:45–12:50 on red Akabe 385. Board at bay 4 outside JR Aizu-Wakamatsu Station (会津若松駅前). Get off at Iimoriyama-shita (飯盛山下) for Sazaedō.",
+          "13:50–14:09 on red Akabe 385. Board at Iimoriyama-shita in the same direction and get off at Tsurugajō Iriguchi (鶴ヶ城入口), the entrance stop for Tsuruga Castle.",
+          "Use the weekend timetable on page 2 of the Akabe PDF."
+        ]
+      },
+      {
+        "title": "Dec 22 · JR station to Takinoyu",
+        "items": [
+          "15:00–15:35 on green Haikara-san 383. Board at JR Aizu-Wakamatsu Station bay 4. Get off at Takinoyu-mae (瀧の湯前) in Higashiyama Onsen for the inn.",
+          "Your alternate red Akabe 386 rides from bay 4 are 14:45–15:02 or 15:45–16:02. If you miss the 13:52 Kitakata return, aim for green Haikara-san 383 at 17:00–17:35. Green Haikara-san 384 at 18:05–18:27 is the later option. Contact the inn if your dinner timing changes.",
+          "Use the weekday timetables on page 1. Check that the bus serves Takinoyu-mae, since some departures skip the onsen stops."
+        ]
+      },
+      {
+        "title": "Dec 23 · Takinoyu to JR station",
+        "items": [
+          "10:35–10:55 on green Haikara-san 383, after a slow morning and checkout. Wait at Takinoyu-mae (瀧の湯前) by 10:25 and ride to JR Aizu-Wakamatsu Station (会津若松駅前).",
+          "This leaves 35 minutes before the 11:30 JR rapid to Kōriyama. Use the weekday Haikara-san timetable. Ask reception for a taxi if the bus is disrupted and you want to keep the afternoon Ōya visit."
+        ]
+      }
+    ]
+  },
+  {
     "id": "timetables",
     "title": "Transport timetables",
     "intro": "Daily notes include alternate departures, bus pickup rules, timetables and operator links from the itinerary.",
     "anchors": [
+      {"label": "Aizu Bus routes in English", "href": "#aizu-bus"},
       {
         "label": "Dec 19 · Kōriyama and Aizu",
         "href": "#dec-19-notes"
@@ -452,11 +510,11 @@ window.tripResources = [
         "href": "#dec-20-notes"
       },
       {
-        "label": "Dec 21 · Kitakata",
+        "label": "Dec 21 · Tadami and Mishima",
         "href": "#dec-21-notes"
       },
       {
-        "label": "Dec 22 · Tadami and Mishima",
+        "label": "Dec 22 · Kitakata and Higashiyama Onsen",
         "href": "#dec-22-notes"
       },
       {

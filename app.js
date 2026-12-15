@@ -126,7 +126,7 @@ function addGallery(panel, photos) {
 function activityKey(event, day) {
   const nextDay = day === 28 && /^≈?00:\d{2}/.test(event.time) && days.find(entry => entry.day === 29)?.timeline.some(item =>
     item.time === event.time && item.title === event.title);
-  return JSON.stringify([nextDay ? 29 : day, event.time, event.title]);
+  return JSON.stringify([event.progressDay ?? (nextDay ? 29 : day), event.progressTime || event.time, event.title]);
 }
 
 function readProgress() {
@@ -436,25 +436,6 @@ function glanceCard(title, type, entries, id) {
       row.append(relatedLink);
     }
 
-    if (entry.backups?.length) {
-      const backups = element('div', 'glance-backups');
-      backups.append(element('p', 'glance-backup-label', entry.backups.length === 1 ? 'Backup' : 'Backups'));
-      const choices = element('ul', 'glance-backup-list');
-      for (const backup of entry.backups) {
-        const choice = element('li');
-        if (backup.stop && backup.stop !== entry.stop) {
-          const backupLink = glanceStopLink(id, backup.stop, 'glance-backup-link');
-          backupLink.textContent = backup.title;
-          choice.append(backupLink);
-        } else {
-          choice.append(element('strong', '', backup.title));
-        }
-        if (backup.detail) choice.append(element('span', 'glance-detail', backup.detail));
-        choices.append(choice);
-      }
-      backups.append(choices);
-      row.append(backups);
-    }
     list.append(row);
   }
   card.append(list);
@@ -487,6 +468,7 @@ function dailyPriorities(day, id) {
   section.id = `${id}-must-do`;
   const title = element('h3', '', 'Must do');
   title.id = `${section.id}-title`;
+  title.tabIndex = -1;
   section.setAttribute('aria-labelledby', title.id);
   const list = element('ul', 'daily-priority-list');
   for (const priority of priorities) {
@@ -515,6 +497,27 @@ function dailyPriorities(day, id) {
   return section;
 }
 
+function todayButton() {
+  const button = element('button', 'today-button', 'Today');
+  button.type = 'button';
+  button.title = 'Open the Must do list for today in Japan';
+  button.addEventListener('click', () => {
+    const japanDate = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    const day = days.find(entry => japanDate <= `2026-12-${entry.day}`) || days.at(-1);
+    if (!day) return;
+    const hash = `#dec-${day.day}-must-do`;
+    const focusPriorities = () => document.getElementById(`${hash.slice(1)}-title`)?.focus({ preventScroll: true });
+    if (window.location.hash === hash) {
+      applyHash();
+      focusPriorities();
+    } else {
+      window.addEventListener('hashchange', focusPriorities, { once: true });
+      window.location.hash = hash;
+    }
+  });
+  return button;
+}
+
 function itineraryPanel(day, index) {
   const id = `dec-${day.day}`;
   const panel = element('article', 'day-panel');
@@ -522,7 +525,9 @@ function itineraryPanel(day, index) {
   panel.setAttribute('aria-labelledby', `${id}-title`);
   panel.hidden = true;
   const header = element('header', 'day-header');
-  header.append(element('p', 'section-kicker', `${tripDate(day.day)} · Day ${index + 1} of ${days.length}`));
+  const dateRow = element('div', 'day-heading-date');
+  dateRow.append(element('p', 'section-kicker', `${tripDate(day.day)} · Day ${index + 1} of ${days.length}`), todayButton());
+  header.append(dateRow);
   const title = element('h2', 'day-title', day.title);
   title.id = `${id}-title`;
   title.tabIndex = -1;
@@ -648,7 +653,7 @@ function openTripMenu() {
   if (priorities) {
     const link = element('a', '', 'Must do');
     link.href = `#${priorities.id}`;
-    menuDayLinks.prepend(link);
+    menuDayLinks.prepend(todayButton(), link);
   }
   const airportRoute = /^#haneda-route($|-stop-)/.test(location.hash);
   const section = airportRoute ? document.querySelector('#haneda-route') : panel;

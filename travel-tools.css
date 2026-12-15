@@ -102,6 +102,7 @@
   font-weight: 700;
   line-height: 1.6;
   line-break: strict;
+  white-space: pre-line;
   overflow-wrap: anywhere;
 }
 
@@ -116,14 +117,16 @@
   background: var(--paper);
 }
 
-.travel-route-label {
+.travel-route-label,
+.travel-option-label {
   display: block;
   color: var(--ink);
   font-weight: 740;
   margin: 4px 0;
 }
 
-.travel-route-select {
+.travel-route-select,
+.travel-option-select {
   width: 100%;
   max-width: 24rem;
   min-height: 48px;

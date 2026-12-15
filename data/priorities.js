@@ -17,20 +17,26 @@ window.tripPriorities = {
   ],
   20: [
     { stop: 9, time: '10:30', title: 'Take the shuttle to Ōuchi-juku', type: 'Main stop', detail: 'Show your confirmation at Yunokami Onsen. See the thatched main street while you are there.' },
-    { stop: 16, time: '12:35', title: 'Take the return shuttle', type: 'Connection', detail: 'Protect the return to Yunokami Onsen for the 13:30 train.' }
+    { stop: 16, time: '12:35', title: 'Take the return shuttle', type: 'Connection', detail: 'Protect the return to Yunokami Onsen for the 13:30 train.' },
+    { stop: 25, time: '16:40–16:55', title: 'Buy the Dec 21 Tadami tickets', type: 'For Dec 21', detail: 'Ask for one dated one-way ticket in each direction at the Aizu-Wakamatsu JR counter.' }
   ],
   21: [
-    { stop: 25, time: '14:10–14:25 JST', title: 'Buy the Dec 22 Tadami tickets', type: 'For Dec 22', detail: 'After the 14:08 arrival, get two dated one-way tickets at the Aizu-Wakamatsu JR counter.' },
-    { stop: 32, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' }
+    { stop: 3, time: '06:08', title: 'Take the Tadami Line to Aizu-Miyashita', type: 'Main stop', detail: 'Board at Aizu-Wakamatsu platform 4. Your train crosses the first bridge at about 07:23.' },
+    { stop: 6, time: 'By 09:00', title: 'Reserve the ≈10:20 return bus', type: 'Deadline', detail: 'Book at the Mishima-juku counter first. Continue to the bridge viewpoint if the trail is safe.' },
+    { stop: 18, time: 'Afternoon', title: 'Confirm dinner at Takinoyu', type: 'For Dec 22', detail: 'If your booking is room-only, ask the inn to add dinner during reception hours.' },
+    { stop: 24, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' }
   ],
   22: [
-    { stop: 3, time: '06:08', title: 'Take the Tadami Line to Aizu-Miyashita', type: 'Main stop' },
-    { stop: 6, time: 'By 09:00', title: 'Reserve the ≈10:20 return bus', type: 'Deadline', detail: 'Book at the Mishima-juku counter first. Continue to the bridge viewpoint if the trail is safe.' },
-    { stop: 22, time: '15:55–16:35', title: 'Take the waterfall-view bath at Takinoyu', type: 'Main stop' }
+    { stop: 4, time: 'Before 08:14', title: 'Check out and leave bags at Washington Hotel', type: 'Hotel checkout' },
+    { stop: 23, time: '13:52', title: 'Return from Kitakata on time', type: 'If visiting Kitakata', detail: 'Arrive at 14:08 and collect your bags before heading to the bus bay.' },
+    { stop: 26, time: '15:00', title: 'Take the bus to Takinoyu', type: 'Connection', detail: 'Board green Haikara-san 383 at Aizu-Wakamatsu Station bay 4.' },
+    { stop: 29, time: '15:55–16:35', title: 'Take the waterfall-view bath at Takinoyu', type: 'Main stop' }
   ],
   23: [
-    { stop: 20, time: 'By 13:55', title: 'Buy the Ōya and Wakayama Farm passes', type: 'Deadline', detail: 'Pick them up at the JR Utsunomiya West Exit tourist office.' },
-    { stop: 23, time: 'Before 16:00', title: 'Get to the Ōya underground quarry', type: 'Main stop', detail: 'The quarry takes priority if the transfer to Utsunomiya runs late.' }
+    { stop: 4, time: 'Until 10:00', title: 'Enjoy Takinoyu until checkout', type: 'Main stop', detail: 'Take a morning soak, leave time for your breakfast sitting, and confirm the checkout time on your booking.' },
+    { stop: 12, time: '13:06', title: 'Take Yamabiko 54 to keep the Ōya afternoon', type: 'If visiting Ōya', detail: 'Platform 13 at Kōriyama. Use the Shinkansen supplement with your through-ticket.' },
+    { stop: 14, time: 'After arrival', title: 'Buy the Wakayama Farm pass', type: 'For Dec 26', detail: 'Pick it up at the JR Utsunomiya tourist office. Buy the Ōya pass if you can make the bus.' },
+    { stop: 23, time: 'Before 16:00', title: 'Visit the Ōya underground quarry', type: 'If on schedule', detail: 'The 14:20 bus is the main plan. Take the 14:55 backup for the quarry alone.' }
   ],
   24: [
     { stop: 10, time: '≈09:48', title: 'Visit Nikkō Tōshōgū Shrine', type: 'If on schedule', detail: 'Leave enough time to reach the steam platform by 12:50.' },
@@ -50,7 +56,7 @@ window.tripPriorities = {
     { stop: 18, time: '12:50–13:18', title: 'Browse figures and cards at Radio Kaikan', type: 'Main stop' }
   ],
   28: [
-    { stop: 18, time: 'By 16:25', title: 'Collect your bags and leave Gracery', type: 'Deadline' },
+    { stop: 18, time: 'By 16:25', title: 'Collect your bags and leave Gracery', type: 'Deadline', detail: 'Keep your airport pouch handy with your passport, boarding pass and charger.' },
     { stop: 20, time: '16:58', title: 'Start the Haneda transfer from Mita', type: 'Connection', detail: 'If you fall behind, use your direct backup from Mita at 20:46 to Haneda T3 at 21:13.' }
   ],
   29: [

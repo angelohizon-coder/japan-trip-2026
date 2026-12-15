@@ -2,73 +2,69 @@
 window.tripDays = (window.tripDays || []).concat([
   {
     "day": 22,
-    "title": "Tadami River Bridge and Higashiyama Onsen",
+    "title": "Kitakata and Higashiyama Onsen",
     "glance": {
       "route": [
         {
-          "time": "06:08–07:29",
-          "title": "Aizu-Wakamatsu → Aizu-Miyashita",
-          "detail": "JR Tadami 423D from platform 4."
+          "time": "08:14–08:30",
+          "title": "Optional train to Kitakata",
+          "detail": "Leave bags at Washington Hotel. Board the JR Ban-etsu West Line at Aizu-Wakamatsu platform 3."
         },
         {
-          "time": "08:10–08:15",
-          "title": "Town bus to Mishima-juku",
-          "detail": "Board at Aizu-Miyashita Ekimae. Book the ≈10:20 return bus at the roadside station."
+          "time": "13:52–14:08",
+          "title": "Kitakata → Aizu-Wakamatsu",
+          "detail": "Return on this train to platform 2 if you visit Kitakata. Collect your bags and reach bus bay 4 by 14:50."
         },
         {
-          "time": "12:57 · 15:00",
-          "title": "Aizu-Miyashita → Takinoyu",
-          "detail": "JR 428D reaches Aizu-Wakamatsu at 14:15. Green bus 383 leaves bay 4 at 15:00 and reaches Takinoyu-mae at 15:35."
+          "time": "15:00–15:35",
+          "title": "Aizu-Wakamatsu → Takinoyu-mae",
+          "detail": "Green Haikara-san 383 from JR station bay 4. Preserve this bus and the waterfall-view bath if you shorten or skip Kitakata."
         }
       ],
       "timed": [
         {
-          "time": "By 09:00",
-          "title": "Reserve the return bus",
-          "detail": "Request the ≈10:20 departure in person before climbing.",
-          "status": "Planned",
-          "stop": 6
+          "time": "09:45",
+          "title": "Kura no Sato storehouses",
+          "status": "Optional",
+          "stop": 11
         },
         {
-          "time": "≈09:01 & ≈09:20",
-          "title": "Tadami bridge crossings",
-          "detail": "Watch from viewpoint B if the steps are safe.",
-          "status": "Conditional",
-          "stop": 8
-        },
-        {
-          "time": "11:30",
-          "title": "Yakisoba ramen at Futaba",
-          "stop": 14,
+          "time": "11:45",
+          "title": "Hand-cut soba at Kikusui",
+          "status": "Optional",
+          "stop": 16,
           "backups": [
             {
-              "title": "Nakanoya",
-              "detail": "If Futaba is full, try the Aizu chicken-and-egg rice by the town hall."
-            },
-            {
-              "title": "Packed sandwich",
-              "detail": "If you’re still waiting at noon, eat your packed sandwich. Reach the platform by 12:40."
+              "title": "Renga Coffee",
+              "detail": "If still waiting at noon, try pizza toast near JR Kitakata. Leave your last stop by 13:05 and reach the platform by 13:42."
             }
           ]
         },
         {
+          "time": "13:52",
+          "title": "JR return from Kitakata",
+          "detail": "Take this train if you visit Kitakata. Arrive at Aizu-Wakamatsu at 14:08.",
+          "status": "Conditional",
+          "stop": 23
+        },
+        {
           "time": "15:55–16:35",
           "title": "Waterfall-view bath",
-          "stop": 22
+          "stop": 29
         },
         {
           "time": "18:00",
           "title": "Takinoyu kaiseki",
           "detail": "Use the assigned sitting once the inn confirms dinner.",
           "status": "Conditional",
-          "stop": 27
+          "stop": 34
         },
         {
           "time": "21:00",
           "title": "Riverfront Noh projection",
           "detail": "Confirm at check-in and reach the fourth-floor lounge by 20:50.",
           "status": "Conditional",
-          "stop": 31
+          "stop": 38
         }
       ],
       "reservations": [
@@ -76,28 +72,16 @@ window.tripDays = (window.tripDays || []).concat([
           "status": "Booked",
           "title": "Takinoyu ryokan",
           "detail": "One night in Higashiyama Onsen.",
-          "stop": 20
-        },
-        {
-          "status": "Planned",
-          "title": "Mishima-juku return bus",
-          "detail": "Ask the counter by 09:00 for the ≈10:20 bus. Pay ¥500 cash aboard.",
-          "stop": 6,
-          "related": [
-            {
-              "stop": 12,
-              "label": "Take the return bus"
-            }
-          ]
+          "stop": 27
         },
         {
           "status": "Conditional",
           "title": "Kaiseki and Noh projection",
           "detail": "Confirm both at check-in. If the room is booked without meals, arrange dinner before arrival.",
-          "stop": 27,
+          "stop": 34,
           "related": [
             {
-              "stop": 31,
+              "stop": 38,
               "label": "Noh projection"
             }
           ]
@@ -105,23 +89,42 @@ window.tripDays = (window.tripDays || []).concat([
       ],
       "stops": [
         {
-          "title": "First Tadami River Bridge",
-          "detail": "Use viewpoint B if the trail is safe. If icy, view the gorge from the roadside station.",
-          "status": "Conditional",
-          "stop": 8
+          "title": "Kura no Sato and art museum",
+          "detail": "Storehouses, with the Hasegawa exhibit next door if time allows.",
+          "status": "Optional",
+          "stop": 11,
+          "related": [
+            {
+              "stop": 13,
+              "label": "Hasegawa exhibition"
+            }
+          ]
         },
         {
-          "title": "Futaba Shokudō",
-          "detail": "Lunch near Aizu-Miyashita Station.",
-          "stop": 14
+          "title": "Wakaki Shoten and Kikusui",
+          "detail": "Barrel-aged soy sauce and hand-cut soba in Kitakata.",
+          "status": "Optional",
+          "stop": 14,
+          "related": [
+            {
+              "stop": 16,
+              "label": "Kikusui lunch"
+            }
+          ]
+        },
+        {
+          "title": "Aizu Peanuts Mart",
+          "detail": "Try local peanut sweets only if you have time for the 13:52 return.",
+          "status": "Optional",
+          "stop": 18
         },
         {
           "title": "Takinoyu waterfall baths",
           "detail": "Barley tea and soft-serve afterward, then the Kotemari lounge.",
-          "stop": 22,
+          "stop": 29,
           "related": [
             {
-              "stop": 24,
+              "stop": 31,
               "label": "Tea and lounge"
             }
           ]
@@ -130,12 +133,56 @@ window.tripDays = (window.tripDays || []).concat([
     },
     "timeline": [
       {
-        "time": "04:55 wake · 05:15 breakfast",
-        "title": "Early breakfast and checkout",
-        "mode": "Breakfast",
+        "time": "06:30 wake · 07:00 breakfast",
+        "title": "Restroom, wash up and breakfast",
+        "mode": "Personal",
         "status": "Planned",
         "details": [
-          "Arrange early checkout and luggage storage the night before. Use the restroom and wash up 05:00–05:12. At 05:15, have the bread and coffee bought last night. Bring both tickets, gloves and spare socks. Ticket machines open at 05:00."
+          "06:35–06:55 hotel restroom. Get a roll and coffee from the 7-Eleven next door. If visiting Kitakata, be ready to leave the hotel by 07:50 for platform 3 by 08:00."
+        ],
+        "links": [],
+        "progressDay": 21
+      },
+      {
+        "time": "≈06:58–07:00",
+        "title": "Washington Hotel to 7-Eleven",
+        "mode": "Walk · 1–3 min",
+        "status": "Planned",
+        "details": [
+          "Washington Hotel → 7-Eleven Aizu Byakkomachi Pick up a roll and coffee."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=7-Eleven+Aizu+Byakkomachi%2C+213-3+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈07:07–07:09",
+        "title": "7-Eleven to Washington Hotel",
+        "mode": "Walk · 1–3 min",
+        "status": "Planned",
+        "details": [
+          "7-Eleven Aizu Byakkomachi → Washington Hotel Optional 07:40 laundry drop at reception."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=7-Eleven+Aizu+Byakkomachi%2C+213-3+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈07:40–07:50",
+        "title": "Check out and store bags at Washington Hotel",
+        "mode": "Hotel",
+        "status": "Planned",
+        "details": [
+          "Arrange luggage storage in advance. If visiting Kitakata, check out and leave your bags at reception before you leave by 07:50.",
+          "If you skip Kitakata, check out and leave your bags at reception. Keep the afternoon free for bag pickup and the 15:00 bus to Takinoyu."
         ],
         "links": [
           {
@@ -145,269 +192,410 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈05:45–05:55",
-        "title": "Washington Hotel → Aizu-Wakamatsu platform 4",
-        "mode": "Walk (5–10 min)",
-        "status": "Planned",
+        "time": "≈07:50–07:55",
+        "title": "Washington Hotel to Aizu-Wakamatsu Station",
+        "mode": "Walk · 3–6 min",
+        "status": "Optional",
         "details": [
-          "Washington Hotel → Aizu-Wakamatsu P4. Store bags at reception and leave by 05:45 for P4 by 05:55."
+          "Washington Hotel → Aizu-Wakamatsu Station Enter JR and follow departures."
         ],
         "links": [
           {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "progressDay": 21
       },
       {
-        "time": "06:08–07:29",
-        "title": "Aizu-Wakamatsu → Aizu-Miyashita",
+        "time": "≈07:55–08:00",
+        "title": "Aizu-Wakamatsu gates to platform 3",
+        "mode": "Walk · 5 min",
+        "status": "Optional",
+        "details": [
+          "Aizu-Wakamatsu ticket gates → Aizu-Wakamatsu P3 Check the Nozawa train."
+        ],
+        "links": [
+          {
+            "label": "Station",
+            "url": "https://www.jreast.co.jp/estation/stations/18.html"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "08:14–08:30",
+        "title": "Ban-etsu West Line to Kitakata",
         "mode": "Train",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Aizu-Wakamatsu P4 → Aizu-Miyashita. JR Tadami 423D toward Koide."
+          "Aizu-Wakamatsu P3 → Kitakata. Take the JR Ban-etsu West train for Nozawa."
         ],
         "links": [
           {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&destination=Aizu-Miyashita%20Station%2C%20Mishima%2C%20Fukushima%2C%20Japan&travelmode=transit"
-          }
-        ]
-      },
-      {
-        "time": "≈07:29–07:34",
-        "title": "Aizu-Miyashita platform → station bus stop",
-        "mode": "Walk (2–5 min)",
-        "status": "Planned",
-        "details": [
-          "Aizu-Miyashita platform → Aizu-Miyashita Ekimae stop Exit the station and turn left."
-        ],
-        "links": [
-          {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
-          }
-        ]
-      },
-      {
-        "time": "08:10–08:15",
-        "title": "Aizu-Miyashita → Mishima-juku",
-        "mode": "Bus",
-        "status": "Planned",
-        "details": [
-          "Aizu-Miyashita Ekimae (会津宮下駅前) → Mishima-juku (道の駅 尾瀬街道みしま宿). Find the stop left of the JR exit by 07:55. Only outward town bus, Mon–Sat. Pay ¥500 cash on exit. Stop photo · Town timetable"
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%E5%89%8D%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&destination=%E9%81%93%E3%81%AE%E9%A7%85%20%E5%B0%BE%E7%80%AC%E8%A1%97%E9%81%93%E3%81%BF%E3%81%97%E3%81%BE%E5%AE%BF%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&travelmode=transit"
+            "label": "Google Maps · transit",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&destination=Kitakata%20Station%2C%20Kitakata%2C%20Fukushima%2C%20Japan&travelmode=transit"
           },
           {
-            "label": "Google Maps",
-            "url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+1417+%E5%AE%AE%E4%B8%8B+%E4%B8%89%E5%B3%B6%E7%94%BA+%E7%A6%8F%E5%B3%B6%E7%9C%8C"
-          },
-          {
-            "label": "Stop photo",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4182.html"
-          },
-          {
-            "label": "Town timetable",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/2353.pdf"
+            "label": "Ban-etsu West for Nozawa",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/080/080091.html"
           }
-        ]
+        ],
+        "progressDay": 21
       },
       {
-        "time": "≈08:15–08:18",
-        "title": "Mishima-juku bus reservation counter",
-        "mode": "Walk / Reservation",
-        "status": "Planned",
+        "time": "≈08:30–08:45",
+        "title": "Kitakata Station to Bannai Shokudō",
+        "mode": "Walk · 15–20 min",
+        "status": "Optional",
         "details": [
-          "Mishima-juku stop → reservation counter. Before climbing, reserve the ≈10:20 return by 09:00. If full, book the ≈13:20 by noon for Miyashita ≈13:30 and the 16:03 JR. If the 08:10 bus is cancelled, lunch in Miyashita and take the 12:57 JR."
+          "Kitakata Station → Bannai Shokudō Optional morning ramen. Leave by 09:25."
         ],
         "links": [
           {
-            "label": "Site",
-            "url": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/11010_3_mishima.pdf"
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kitakata+Station+%E5%96%9C%E5%A4%9A%E6%96%B9%E9%A7%85%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Bannai+Shokudo+%E5%9D%82%E5%86%85%E9%A3%9F%E5%A0%82%2C+7230+Hosoda%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
-      },
-      {
-        "time": "≈08:25–08:40",
-        "title": "Mishima-juku → viewpoint B",
-        "mode": "Walk (10–15 min)",
-        "status": "Planned",
-        "details": [
-          "Mishima-juku counter → First Tadami Bridge viewpoint B via the Kawai Tunnel steps."
         ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          }
-        ]
+        "progressDay": 21
       },
       {
-        "time": "08:40",
-        "title": "First Tadami River Bridge crossings",
-        "mode": "Visit",
-        "status": "Planned",
-        "details": [
-          "Watch trains cross the First Tadami River Bridge (第1只見川橋梁) at ≈09:01 and ≈09:20. Your morning train crosses at ≈07:23. If the trail is icy, view the gorge from the roadside station."
-        ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          }
-        ]
-      },
-      {
-        "time": "≈09:21–09:35",
-        "title": "Viewpoint B → Mishima-juku",
-        "mode": "Walk (10–15 min)",
-        "status": "Planned",
-        "details": [
-          "Viewpoint B → Mishima-juku roadside station. Retrace the steps."
-        ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          }
-        ]
-      },
-      {
-        "time": "≈09:35–10:05",
-        "title": "Restroom and warm-up",
-        "mode": "Restroom / Break",
-        "status": "Planned",
-        "details": [
-          "Use the roadside station restroom and warm up indoors. Get a hot drink if the shop is open. Reach the pickup by 10:10."
-        ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          }
-        ]
-      },
-      {
-        "time": "≈10:05–10:08",
-        "title": "Walk to the reserved bus pickup",
-        "mode": "Walk (1–3 min)",
-        "status": "Conditional",
-        "details": [
-          "Mishima-juku → reserved bus pickup Confirm the exact bay at the reservation counter."
-        ],
-        "links": [
-          {
-            "label": "Site",
-            "url": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/11010_3_mishima.pdf"
-          }
-        ]
-      },
-      {
-        "time": "≈10:20–10:30",
-        "title": "Mishima-juku → Aizu-Miyashita",
-        "mode": "Bus",
-        "status": "Conditional",
-        "details": [
-          "Mishima-juku (道の駅 尾瀬街道みしま宿) → Aizu-Miyashita Station (会津宮下駅). Be at the agreed pickup by 10:10. Pay ¥500 cash on the reserved town bus. Route and service days"
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%81%93%E3%81%AE%E9%A7%85%20%E5%B0%BE%E7%80%AC%E8%A1%97%E9%81%93%E3%81%BF%E3%81%97%E3%81%BE%E5%AE%BF%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&destination=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%E5%89%8D%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&travelmode=transit"
-          },
-          {
-            "label": "Google Maps",
-            "url": "https://www.google.com/maps?cid=10252826772852122981"
-          },
-          {
-            "label": "Route and service days",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/bus.html"
-          }
-        ]
-      },
-      {
-        "time": "≈11:25–11:30",
-        "title": "Aizu-Miyashita → Futaba Shokudō",
-        "mode": "Walk (2–5 min)",
-        "status": "Planned",
-        "details": [
-          "Aizu-Miyashita → lunch at Futaba Shokudō Wait near station until lunch opens."
-        ],
-        "links": [
-          {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E5%8F%8C%E8%91%89%E9%A3%9F%E5%A0%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%A4%A7%E6%B2%BC%E9%83%A1%E4%B8%89%E5%B3%B6%E7%94%BA%E5%AE%AE%E4%B8%8B%E5%AE%AE%E4%B8%8B209&travelmode=walking"
-          },
-          {
-            "label": "Coffee",
-            "url": "https://www.google.com/maps/search/?api=1&query=Karankoron%2C+214-5+Miyashita%2C+Mishima%2C+Fukushima"
-          }
-        ]
-      },
-      {
-        "time": "11:30",
-        "title": "Yakisoba ramen at Futaba Shokudō",
+        "time": "08:45",
+        "title": "Morning ramen at Bannai Shokudō",
         "mode": "Meal",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Try yakisoba ramen at Futaba. If full, try Nakanoya by the town hall for Aizu chicken-and-egg rice. Still waiting at noon? Eat your packed sandwich. Reach the platform by 12:40."
+          "Optional chashu ramen at Bannai Shokudō. Bring cash and leave by 09:25.",
+          "If the wait exceeds 10 min, skip ramen and continue to Kura no Sato. The original Menya Gen backup is closed on Tuesdays.",
+          "For the Dec 17–Feb 17 stamp rally, register on your phone and scan at checkout."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kitakata+Station+%E5%96%9C%E5%A4%9A%E6%96%B9%E9%A7%85%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Bannai+Shokudo+%E5%9D%82%E5%86%85%E9%A3%9F%E5%A0%82%2C+7230+Hosoda%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Bannai Shokudo",
+            "url": "https://tabelog.com/en/fukushima/A0706/A070601/7000007/"
+          },
+          {
+            "label": "Menya Gen Tuesday hours",
+            "url": "https://tabelog.com/en/fukushima/A0706/A070601/7011399/"
+          },
+          {
+            "label": "stamp rally",
+            "url": "https://www.city.kitakata.fukushima.jp/soshiki/syoukan/59403.html"
+          }
+        ],
+        "orders": [
+          {
+            "label": "Bannai Shokudō · chashu ramen",
+            "phrase": "ちゃあしゅうめんをひとつおねがいします。",
+            "meaning": "One bowl of chashu ramen, please."
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈09:25–09:44",
+        "title": "Bannai Shokudō to Kura no Sato",
+        "mode": "Walk · 12–20 min",
+        "status": "Optional",
+        "details": [
+          "Bannai Shokudō → Kura no Sato Cross town to the storehouses."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Bannai+Shokudo+%E5%9D%82%E5%86%85%E9%A3%9F%E5%A0%82%2C+7230+Hosoda%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Kitakata+Kura+no+Sato+%E5%96%9C%E5%A4%9A%E6%96%B9%E8%94%B5%E3%81%AE%E9%87%8C%2C+2-109+Oshikiri%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "09:45",
+        "title": "Kura no Sato storehouses",
+        "mode": "Visit",
+        "status": "Optional",
+        "details": [
+          "Explore the Kura no Sato storehouses (¥400) until 10:20."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Bannai+Shokudo+%E5%9D%82%E5%86%85%E9%A3%9F%E5%A0%82%2C+7230+Hosoda%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Kitakata+Kura+no+Sato+%E5%96%9C%E5%A4%9A%E6%96%B9%E8%94%B5%E3%81%AE%E9%87%8C%2C+2-109+Oshikiri%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈10:20–10:24",
+        "title": "Kura no Sato to the city art museum",
+        "mode": "Walk · 2–5 min",
+        "status": "Optional",
+        "details": [
+          "Kura no Sato → Kitakata City Museum of Art Next door. Optional Hasegawa exhibition."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kitakata+Kura+no+Sato+%E5%96%9C%E5%A4%9A%E6%96%B9%E8%94%B5%E3%81%AE%E9%87%8C%2C+2-109+Oshikiri%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Kitakata+City+Museum+of+Art+%E5%96%9C%E5%A4%9A%E6%96%B9%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8%2C+2-2+Oshikiri%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "10:25–10:50",
+        "title": "Yūichi Hasegawa woodblock retrospective",
+        "mode": "Visit",
+        "status": "Optional",
+        "details": [
+          "Optional Yūichi Hasegawa woodblock retrospective at Kitakata City Museum of Art (¥400, Dec 19–Jan 17). Stop at Wakaki Shoten afterward for barrel-aged soy sauce."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kitakata+Kura+no+Sato+%E5%96%9C%E5%A4%9A%E6%96%B9%E8%94%B5%E3%81%AE%E9%87%8C%2C+2-109+Oshikiri%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Kitakata+City+Museum+of+Art+%E5%96%9C%E5%A4%9A%E6%96%B9%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8%2C+2-2+Oshikiri%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Dec 19–Jan 17 exhibition",
+            "url": "https://www.kcmofa.com/exhibit/5811/"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈10:50–11:07",
+        "title": "City art museum to Wakaki Shoten",
+        "mode": "Walk · 12–20 min",
+        "status": "Optional",
+        "details": [
+          "Kitakata City Museum of Art → Wakaki Shoten Browse the soy-sauce store."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kitakata+City+Museum+of+Art+%E5%96%9C%E5%A4%9A%E6%96%B9%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8%2C+2-2+Oshikiri%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Wakaki+Shoten+%E8%8B%A5%E5%96%9C%E5%95%86%E5%BA%97%2C+4786+Sanchome%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈11:37–11:44",
+        "title": "Wakaki Shoten to Kikusui",
+        "mode": "Walk · 3–8 min",
+        "status": "Optional",
+        "details": [
+          "Wakaki Shoten → Kikusui Hand-cut soba for lunch."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Wakaki+Shoten+%E8%8B%A5%E5%96%9C%E5%95%86%E5%BA%97%2C+4786+Sanchome%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Kikusui+%E3%81%8D%E3%81%8F%E3%81%99%E3%81%84%2C+5062-22+Teramachiminami%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "11:45",
+        "title": "Hand-cut soba at Kikusui",
+        "mode": "Meal",
+        "status": "Optional",
+        "details": [
+          "Hand-cut zaru soba at Kikusui. Scan the rally QR code. Still waiting at noon? Try Renga’s pizza toast near the station. The peanut shop is a 5-minute walk from JR."
         ],
         "links": [
           {
             "label": "Google Maps",
-            "url": "https://www.google.com/maps/search/?api=1&query=Futaba+Shokudo%2C+209+Miyashita%2C+Mishima%2C+Fukushima"
+            "url": "https://www.google.com/maps/search/?api=1&query=Kikusui+%E3%81%8D%E3%81%8F%E3%81%99%E3%81%84%2C+5062-22+Teramachiminami%2C+Kitakata%2C+Fukushima"
           },
           {
-            "label": "Futaba",
-            "url": "https://tabelog.com/fukushima/A0706/A070602/7005354/"
+            "label": "Kikusui",
+            "url": "https://tabelog.com/fukushima/A0706/A070601/7000940/"
           },
           {
-            "label": "Nakanoya",
-            "url": "https://tabelog.com/fukushima/A0706/A070602/7003896/"
+            "label": "Renga",
+            "url": "https://tabelog.com/en/fukushima/A0706/A070601/7000130/"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Kikusui · zaru soba",
+            "phrase": "ざるそばをひとつおねがいします。",
+            "meaning": "One order of zaru soba, please."
+          },
+          {
+            "label": "Renga Coffee · pizza toast",
+            "phrase": "ぴざとおすとをひとつおねがいします。",
+            "meaning": "One order of pizza toast, please."
+          }
+        ],
+        "progressDay": 21
       },
       {
-        "time": "≈12:33–12:40",
-        "title": "Futaba Shokudō → Aizu-Miyashita platform",
-        "mode": "Walk (3–7 min)",
-        "status": "Planned",
+        "time": "≈12:16–12:29",
+        "title": "Kikusui to Aizu Peanuts Mart",
+        "mode": "Walk · 8–15 min",
+        "status": "Optional",
         "details": [
-          "Futaba Shokudō → Aizu-Miyashita platform Allow time for the platform and winter footing."
+          "Kikusui → Aizu Peanuts Mart Walk toward the station for sweets."
         ],
         "links": [
           {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%8C%E8%91%89%E9%A3%9F%E5%A0%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%A4%A7%E6%B2%BC%E9%83%A1%E4%B8%89%E5%B3%B6%E7%94%BA%E5%AE%AE%E4%B8%8B%E5%AE%AE%E4%B8%8B209&destination=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kikusui+%E3%81%8D%E3%81%8F%E3%81%99%E3%81%84%2C+5062-22+Teramachiminami%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Aizu+Peanuts+Mart%2C+8930+Tenmanmae%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "progressDay": 21
       },
       {
-        "time": "12:57–14:15",
-        "title": "Aizu-Miyashita → Aizu-Wakamatsu",
+        "time": "12:30",
+        "title": "Peanut sweets at Aizu Peanuts Mart",
+        "mode": "Meal",
+        "status": "Optional",
+        "details": [
+          "Aizu Peanuts Mart. Try local peanut soft serve (about ¥450) or packaged peanut sweets."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · directions",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kikusui%2C+5062-22+Teramachiminami%2C+Kitakata%2C+Fukushima&destination=Aizu+Peanuts+Mart%2C+8930+Tenmanmae%2C+Kitakata%2C+Fukushima&travelmode=walking"
+          },
+          {
+            "label": "Aizu Peanuts Mart",
+            "url": "https://tabelog.com/en/fukushima/A0706/A070601/7009690/"
+          }
+        ],
+        "orders": [
+          {
+            "label": "Aizu Peanuts Mart · peanut soft serve",
+            "phrase": "ぴいなっつのそふとくりいむをひとつおねがいします。",
+            "meaning": "One peanut soft serve, please."
+          },
+          {
+            "label": "Aizu Peanuts Mart · packaged peanut sweets",
+            "phrase": "ふくろいりのぴいなっつのおかしはありますか？",
+            "meaning": "Do you have any bagged peanut sweets?"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈13:05–13:13",
+        "title": "Aizu Peanuts Mart to Renga Coffee",
+        "mode": "Walk · 5–10 min",
+        "status": "Optional",
+        "details": [
+          "Aizu Peanuts Mart → Renga Coffee, opposite JR Kitakata. Allow up to 10 min in winter. Leave the café by 13:35 for the platform by 13:42."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu+Peanuts+Mart%2C+8930+Tenmanmae%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Renga+Coffee+%E7%8F%88%E7%90%B2%E5%B0%82%E9%96%80%E5%BA%97+%E7%85%89%E7%93%A6%2C+8200-69-1+Machida%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Google Maps · directions",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu+Peanuts+Mart%2C+8930+Tenmanmae%2C+Kitakata%2C+Fukushima&destination=Kitakata+Station%2C+Fukushima&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈13:15–13:35",
+        "title": "Renga Coffee and station restroom",
+        "mode": "Visit",
+        "status": "Optional",
+        "details": [
+          "Optional seated break at Renga Coffee opposite JR Kitakata. Use the station restroom and reach the platform by 13:42."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu+Peanuts+Mart%2C+8930+Tenmanmae%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Renga+Coffee+%E7%8F%88%E7%90%B2%E5%B0%82%E9%96%80%E5%BA%97+%E7%85%89%E7%93%A6%2C+8200-69-1+Machida%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "orders": [
+          {
+            "label": "Renga Coffee · seated break",
+            "phrase": "ひとりです。あいているせきはありますか？\nおすすめののみものはなんですか？",
+            "meaning": "Just one person. Is a seat available? What drink do you recommend?"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈13:35–13:37",
+        "title": "Renga Coffee to Kitakata Station",
+        "mode": "Walk · 1–3 min",
+        "status": "Optional",
+        "details": [
+          "Renga Coffee → Kitakata Station entrance Cross to JR."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Renga+Coffee+%E7%8F%88%E7%90%B2%E5%B0%82%E9%96%80%E5%BA%97+%E7%85%89%E7%93%A6%2C+8200-69-1+Machida%2C+Kitakata%2C+Fukushima%2C+Japan&destination=Kitakata+Station+%E5%96%9C%E5%A4%9A%E6%96%B9%E9%A7%85%2C+Kitakata%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "≈13:37–13:42",
+        "title": "Kitakata Station entrance to the platform",
+        "mode": "Walk · 5 min",
+        "status": "Optional",
+        "details": [
+          "Kitakata Station entrance → Platform Use station restroom and check departure board."
+        ],
+        "links": [
+          {
+            "label": "Station",
+            "url": "https://www.jreast.co.jp/estation/stations/560.html"
+          }
+        ],
+        "progressDay": 21
+      },
+      {
+        "time": "13:52–14:08",
+        "title": "Ban-etsu West Line to Aizu-Wakamatsu",
         "mode": "Train",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Aizu-Miyashita → Aizu-Wakamatsu P4. Confirm the platform by 12:40 for JR Tadami 428D."
+          "Kitakata → Aizu-Wakamatsu P2. Check the board for the JR Ban-etsu West train to Aizu.",
+          "If you visit Kitakata, take this return to collect your bags and reach bay 4 by 14:50 for the 15:00 Takinoyu bus."
         ],
         "links": [
           {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Miyashita%20Station%2C%20Mishima%2C%20Fukushima%2C%20Japan&destination=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&travelmode=transit"
+            "label": "Google Maps · transit",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kitakata%20Station%2C%20Kitakata%2C%20Fukushima%2C%20Japan&destination=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&travelmode=transit"
+          },
+          {
+            "label": "Ban-etsu West for Aizu",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/080/080221.html"
           }
-        ]
+        ],
+        "progressDay": 21
       },
       {
-        "time": "≈14:15–14:25",
-        "title": "Aizu-Wakamatsu platform 4 → Washington Hotel",
+        "time": "≈14:08–14:18",
+        "title": "Aizu-Wakamatsu platform 2 → Washington Hotel",
         "mode": "Walk (5–10 min)",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Terminal Café backup · wappa-meshi bento",
+            "phrase": "わっぱめしのおべんとうをひとつおねがいします。",
+            "meaning": "One wappa-meshi bento, please."
+          },
+          {
+            "label": "Aizu Yamajio Shokudo backup · recommendation",
+            "phrase": "おすすめはなんですか？",
+            "meaning": "What do you recommend?"
+          }
+        ],
         "details": [
-          "Aizu-Wakamatsu P4 → Washington Hotel reception. Collect your bags. If the inn cannot provide dinner, use the station meal option below."
+          "After returning from Kitakata at 14:08, walk from Aizu-Wakamatsu platform 2 to Washington Hotel and collect your bags. If you skip Kitakata, still collect your bags in time to reach bay 4 by 14:50.",
+          "If Takinoyu cannot add dinner, eat at Terminal Café around 14:45 or try Aizu Yamajio Shokudo inside the station. Finish by 15:30 and take the 15:45 red Akabe 386 from bay 4."
         ],
         "links": [
           {
@@ -422,7 +610,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (5–10 min)",
         "status": "Planned",
         "details": [
-          "Washington Hotel → Aizu-Wakamatsu bay 4. With dinner arranged, buy tomorrow’s ¥3,520 JR ticket if time allows. Reach bay 4 by 14:50."
+          "Washington Hotel → Aizu-Wakamatsu bay 4. If time allows, buy tomorrow’s ¥3,520 JR through-ticket and ask for the separate Kōriyama–Utsunomiya Shinkansen supplement for the 13:06 Yamabiko 54. The unreserved supplement is ¥2,640. Reach bay 4 by 14:50."
         ],
         "links": [
           {
@@ -441,6 +629,10 @@ window.tripDays = (window.tripDays || []).concat([
         ],
         "links": [
           {
+            "label": "Aizu Bus route map in English (PDF)",
+            "url": "https://www.aizubus.com/rosen/pdf/machinaka-shuyu-bus_map_en.pdf?20261130_20_32_43="
+          },
+          {
             "label": "Transit map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&destination=%E7%80%A7%E3%81%AE%E6%B9%AF%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E6%9D%B1%E5%B1%B1%E6%B8%A9%E6%B3%89%2C%20%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&travelmode=transit"
           }
@@ -452,7 +644,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (1–3 min)",
         "status": "Planned",
         "details": [
-          "Takinoyu-mae → Takinoyu ryokan reception Check in. Confirm kaiseki sitting and evening show."
+          "Check in at Takinoyu. Confirm your kaiseki sitting, evening show, Dec 23 breakfast time and the checkout deadline for your booked plan."
         ],
         "links": [
           {
@@ -496,6 +688,13 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Tea, soft-serve and time to rest",
         "mode": "Tea / Lounge",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Barley tea and soft-serve",
+            "phrase": "むぎちゃとそふとくりいむをおねがいします。",
+            "meaning": "Barley tea and soft-serve, please."
+          }
+        ],
         "details": [
           "16:40–17:10 barley tea and soft-serve at the 1F tea corner, served until 19:00. Then relax in the 4F Kotemari lounge overlooking Fushimi Falls. Inn facilities"
         ],
@@ -531,6 +730,18 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Takinoyu kaiseki dinner",
         "mode": "Dinner",
         "status": "Conditional",
+        "orders": [
+          {
+            "label": "Confirm your dinner sitting",
+            "phrase": "ゆうしょくのじかんをおしえてください。",
+            "meaning": "Could you tell me what time dinner is?"
+          },
+          {
+            "label": "Optional add-on · Aizu jidori chicken",
+            "phrase": "あいづじどりのほおばやきをついかでおねがいします。",
+            "meaning": "I'd like to add Aizu jidori chicken grilled on a magnolia leaf, please."
+          }
+        ],
         "details": [
           "Takinoyu kaiseki at your assigned sitting. Optional Aizu jidori chicken grilled on a magnolia leaf, ¥1,100 extra. Room-only guests must arrange dinner before arrival. Ryokan menu"
         ],
@@ -604,48 +815,112 @@ window.tripDays = (window.tripDays || []).concat([
     ],
     "notes": [
       {
-        "title": "Tadami tickets and boarding",
+        "title": "Optional Kitakata morning",
         "items": [
-          "06:08 — Tadami Line, ¥910 each way. Take the two Dec 22 tickets requested yesterday. If the counter could not issue the outbound fare, buy it at the station machine before the 06:08 train. For a missing return fare, take a numbered boarding slip at Aizu-Miyashita and pay on arrival in Aizu-Wakamatsu. Carry cash. JR boarding guide Aizu-Wakamatsu JR ticket office"
+          "Leave your luggage at Washington Hotel. Take the 08:14 JR train from Aizu-Wakamatsu platform 3 to Kitakata at 08:30 and come back on the 13:52 to Aizu-Wakamatsu platform 2 at 14:08. Skip the excursion if the train connection puts the 15:00 Takinoyu bus at risk.",
+          "Leave your last Kitakata stop by 13:05 and be on the JR platform by 13:42. Keep the 13:52 train as the return even if you shorten lunch or skip the café.",
+          "If JR is disrupted, the original bus alternatives are 08:31 bus 61 to Kitakata at 09:21 and 13:25 bus 304 back to Aizu-Wakamatsu at 14:17. Confirm Tuesday service before choosing the buses. The 14:15 return bus arrives at 15:04 and misses the main Takinoyu bus.",
+          "If you miss the 13:52 train, the 15:53 arrives at 16:16 and requires a later onsen bus."
         ],
         "links": [
           {
-            "label": "JR boarding guide",
-            "url": "https://media.jreast.co.jp/articles/6249"
+            "label": "08:14 JR to Kitakata",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/080/080091.html"
           },
           {
-            "label": "Aizu-Wakamatsu JR ticket office",
-            "url": "https://media.jreast.co.jp/articles/6596"
+            "label": "13:52 JR to Aizu-Wakamatsu",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/080/080221.html"
+          },
+          {
+            "label": "15:53 backup train",
+            "url": "https://timetables.jreast.co.jp/2612/train/080/080231.html"
+          },
+          {
+            "label": "Google Maps",
+            "url": "https://www.google.com/maps/search/?api=1&query=37.507638,139.931742"
+          },
+          {
+            "label": "Platform diagram",
+            "url": "https://www.fukushima-koutu.co.jp/route/platform/aizuwakamatsu.html"
+          },
+          {
+            "label": "Weekday timetable",
+            "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_shiokawa-kitakata.pdf#page=1"
+          },
+          {
+            "label": "Google Maps",
+            "url": "https://www.google.com/maps/search/?api=1&query=37.644099,139.868424"
+          },
+          {
+            "label": "Google Maps",
+            "url": "https://www.google.com/maps/search/?api=1&query=37.507625,139.931263"
+          },
+          {
+            "label": "Ban-etsu West live status",
+            "url": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=ban-etsu-westline"
+          },
+          {
+            "label": "Area map",
+            "url": "https://www.aizukanko.com/downloads/media/44946#page=2"
           }
         ]
       },
       {
-        "title": "Mishima town-bus tickets and reservation",
+        "title": "Kitakata meals, storehouses and Tuesday hours",
         "items": [
-          "08:10 — Mishima town bus, ¥500 cash each way. Reserve the 10:20 return in person at the roadside counter by 09:00. The 13:20 backup must be reserved by noon. Mishima bus instructions",
-          "Other bookings can change the return route and time. Confirm the pickup point at the counter.",
-          "Mishima Town trail sign Town bus timetable Viewpoint access and map Boarding stop photo"
+          "If the Bannai wait exceeds 10 min, skip ramen and continue to Kura no Sato. Menya Gen closes on Tuesdays.",
+          "Kura no Sato is ¥400. The optional Yūichi Hasegawa woodblock exhibition at the neighboring art museum is also ¥400. The art museum normally closes Wednesday.",
+          "At 11:45 try Kikusui’s hand-cut soba. If you are still waiting at noon, go to Renga Coffee near Kitakata Station for pizza toast. Use the optional peanut sweets or café stop only if the 13:52 return is comfortable.",
+          "Ohara Shuzo is an optional brewery stop instead of sweets. Leave the last stop by 13:05."
         ],
         "links": [
           {
-            "label": "Mishima bus instructions",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
+            "label": "Bannai opening days",
+            "url": "https://www.bannaisyokudou.jp/"
           },
           {
-            "label": "Mishima Town trail sign",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/image/5577.JPG"
+            "label": "Menya Gen Tuesday closure",
+            "url": "https://tabelog.com/fukushima/A0706/A070601/7011399/"
           },
           {
-            "label": "Town bus timetable",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/2353.pdf"
+            "label": "Kura no Sato hours",
+            "url": "https://www.furusatosinkou.co.jp/sato/"
           },
           {
-            "label": "Viewpoint access and map",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4824.html"
+            "label": "Kitakata City Museum of Art",
+            "url": "https://www.kcmofa.com/"
           },
           {
-            "label": "Boarding stop photo",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/bus.html"
+            "label": "Aizu Peanuts Mart weekday hours",
+            "url": "https://sukusukuhiroba.com/shop/%E3%82%A2%E3%82%A4%E3%83%85%E3%83%94%E3%83%BC%E3%83%8A%E3%83%84%E3%83%9E%E3%83%BC%E3%83%88"
+          },
+          {
+            "label": "Museum exhibition",
+            "url": "https://www.kcmofa.com/exhibit/5811/"
+          },
+          {
+            "label": "Bannai hours",
+            "url": "https://www.bannaisyokudou.jp/calander/"
+          },
+          {
+            "label": "Kikusui hours",
+            "url": "https://www.city.kitakata.fukushima.jp/soshiki/hoken/737.html"
+          },
+          {
+            "label": "Google Maps · café map",
+            "url": "https://www.google.com/maps/search/?api=1&query=Renga+Coffee+%E7%8F%88%E7%90%B2%E5%B0%82%E9%96%80%E5%BA%97+%E7%85%89%E7%93%A6%2C+8200-69-1+Machida%2C+Kitakata%2C+Fukushima"
+          },
+          {
+            "label": "Ohara Shuzo",
+            "url": "https://tabelog.com/fukushima/A0706/A070601/7012345/"
+          },
+          {
+            "label": "Google Maps · walking route",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Ohara+Shuzo%2C+2846+Minamimachi%2C+Kitakata&destination=Kitakata+Station%2C+Fukushima&travelmode=walking"
+          },
+          {
+            "label": "Renga Coffee hours",
+            "url": "https://tabelog.com/fukushima/A0706/A070601/7000130/"
           }
         ]
       },
@@ -654,7 +929,7 @@ window.tripDays = (window.tripDays || []).concat([
         "items": [
           "Overnight at Shousuke no Yado Takinoyu, Higashiyama Onsen · Room-only? Ask the inn to add dinner during reception hours on Dec 21. Meal arrangements",
           "Dec 22, 21:00 · Higashiyama Onsen. After your second soak, watch the inn’s riverfront Noh-stage projection from Takinoyu’s fourth-floor lounge. Confirm that evening’s program at check-in. Takinoyu lounge",
-          "Estimated spend ¥4,500–¥6,300, including ¥2,820 for the Tadami trip. Assumes half-board. For a room-only booking, arrange dinner with Takinoyu before arrival."
+          "Arrange dinner with Takinoyu before arrival if your room is booked without meals. Phone during reception hours on Dec 21."
         ],
         "links": [
           {
@@ -670,11 +945,16 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "Earlier or later buses to Takinoyu",
         "items": [
-          "Earlier onsen bus — Early option if you are already at bay 4 with bags by 14:35. Take the 14:45 red Akabe 386 → Takinoyu 15:02. If you take the 16:03 train from Aizu-Miyashita → Aizu 17:24, collect bags, then take the 18:05 green bus 384 → Takinoyu 18:27. Call ahead for a later dinner. Weekday bus timetable",
+          "If you have your bags at bay 4 by 14:35, take the 14:45 red Akabe 386 to Takinoyu-mae at 15:02. The usual bus is the 15:00 green 383. If using the station-meal fallback, take the 15:45 red Akabe 386.",
+          "If you miss the 13:52 Kitakata return, the 15:53 train reaches Aizu-Wakamatsu at 16:16. Collect your bags and use the 17:00 green bus 383 to Takinoyu-mae at 17:35. If dinner is arranged, let the inn know you are arriving later.",
           "Public bus ¥250. For the free 18:00 hotel shuttle, reserve by 19:00 Dec 21 and ask when it reaches the ryokan.",
-          "Earlier 14:45 all stops Red timetable Green timetable English route map Hotel shuttle"
+          "The 14:45 Akabe is the earlier option if you reach bay 4 in time."
         ],
         "links": [
+          {
+            "label": "15:53 JR backup from Kitakata",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/080/080231.html"
+          },
           {
             "label": "Weekday bus timetable",
             "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_haikarasan.pdf#page=1"
@@ -694,22 +974,6 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Hotel shuttle",
             "url": "https://shousuke.com/access/"
-          }
-        ]
-      },
-      {
-        "title": "Winter backup in Aizu",
-        "items": [
-          "Winter backup — If Tadami is snowed out. Start at 07:00 in Aizu. Choose the 09:45 Akabe to Sazaedo or the 11:00 Suehiro Kaeigura brewery tour (30 minutes, individual walk-ins welcome). At noon, try Takino’s wappa-meshi. If full, walk toward the station for Marumo Shokudo and take the 15:00 green 383 to the inn. Winter tour times"
-        ],
-        "links": [
-          {
-            "label": "Marumo Shokudo",
-            "url": "https://tabelog.com/en/fukushima/A0705/A070501/7000128/"
-          },
-          {
-            "label": "Winter tour times",
-            "url": "https://sake-suehiro.co.jp/museum/"
           }
         ]
       },
@@ -736,65 +1000,6 @@ window.tripDays = (window.tripDays || []).concat([
             "url": "https://shousuke.com/dining/"
           }
         ]
-      },
-      {
-        "title": "Train departures and trail links",
-        "items": [
-          "Timetables 06:08 JR · Bridge crossings · 12:57 JR · Akabe timetable · Check-in",
-          "Aizu-Wakamatsu → Aizu-Miyashita Dec 22 · Tue · Full timetable Station timetable",
-          "Tadami Line. Planned 06:08 from platform 4 → 07:29 for the 08:10 town bus.",
-          "Departures — 06:08, 07:41, 13:05, 17:00, 19:42, 21:46",
-          "Aizu-Miyashita → Aizu-Wakamatsu Dec 22 · Tue · Full timetable Station timetable",
-          "Tadami Line. Planned 12:57 → 14:15. Fallback 16:03 → 17:24.",
-          "Departures — 06:00, 07:36, 09:15, 12:57, 16:03, 19:36"
-        ],
-        "links": [
-          {
-            "label": "06:08 JR",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/085/087401.html"
-          },
-          {
-            "label": "Bridge crossings",
-            "url": "https://tadami-line.jp/en/zekkei/"
-          },
-          {
-            "label": "12:57 JR",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/010/011631.html"
-          },
-          {
-            "label": "Akabe timetable",
-            "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_akabe.pdf#page=1"
-          },
-          {
-            "label": "Check-in",
-            "url": "https://shousuke.com/faq/"
-          },
-          {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/262d1p.html"
-          },
-          {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0018/0018010.html"
-          },
-          {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/262u1p.html"
-          },
-          {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0015/0015020.html"
-          }
-        ]
-      },
-      {
-        "title": "Town bus departures",
-        "items": [
-          "Direction Station → roadside · Depart 08:10 · Arrive 08:15 · Reserve by Fixed service",
-          "Direction Roadside → station · Depart ~10:20 · Arrive ~10:30 · Reserve by 09:00",
-          "Direction Roadside → station · Depart ~13:20 · Arrive ~13:30 · Reserve by 12:00"
-        ],
-        "links": []
       },
       {
         "title": "Aizu city loops and the earlier Akabe bus stops",
@@ -839,67 +1044,60 @@ window.tripDays = (window.tripDays || []).concat([
   },
   {
     "day": 23,
-    "title": "Utsunomiya and Ōya",
+    "title": "Takinoyu morning and Utsunomiya",
     "glance": {
       "route": [
         {
-          "time": "07:46–08:10",
+          "time": "10:35–10:55",
           "title": "Takinoyu-mae → Aizu-Wakamatsu",
-          "detail": "Red Akabe 387. If taking the inn breakfast, arrange it at check-in and use the 09:01 backup bus."
+          "detail": "Stay until your checkout deadline. Standard checkout is 10:00. Then take green Haikara-san 383."
         },
         {
-          "time": "08:30–12:40",
+          "time": "11:30–13:34",
           "title": "Aizu-Wakamatsu → Utsunomiya",
-          "detail": "Board at platform 1. Change at Kōriyama, Shin-Shirakawa and Kuroiso. Arrive at platform 9."
+          "detail": "JR Rapid 3236M leaves platform 1 at 11:30 and reaches Kōriyama platform 1 at 12:36. Take the 13:06 Yamabiko 54 from platform 13, with a separate supplement."
         },
         {
-          "time": "14:20 · 16:36",
-          "title": "Ōya quarry buses",
-          "detail": "Board at Utsunomiya West Exit bay 6 at 14:20. Return from Ōya Kannon-mae at 16:36."
+          "time": "14:20 or 14:55",
+          "title": "Optional bus to the Ōya quarry",
+          "detail": "Utsunomiya West Exit bay 6. Use 14:55 for the quarry only. Last entry is 16:00."
         }
       ],
       "timed": [
         {
-          "time": "13:40–13:55",
-          "title": "Buy the Ōya day pass",
-          "detail": "The ¥2,200 pass covers the bus, quarry and temple. Buy the Dec 26 Wakayama Farm pass at the same counter.",
-          "status": "Planned",
-          "stop": 20
+          "time": "≈07:00",
+          "title": "Morning bath at Takinoyu",
+          "detail": "Shared baths are normally open 05:30–09:30.",
+          "stop": 1
         },
         {
-          "time": "≈15:00–15:05",
-          "title": "Reach the underground quarry",
-          "detail": "Last entry is 16:00.",
-          "stop": 23
+          "time": "≈08:00",
+          "title": "Takinoyu breakfast",
+          "detail": "Confirm your assigned sitting at check-in.",
+          "stop": 2
         },
         {
-          "time": "By 16:10",
-          "title": "Ōya Kannon last admission",
-          "detail": "Reach the citybound bus stop by 16:25.",
-          "stop": 24
+          "time": "10:00",
+          "title": "Standard checkout at Takinoyu",
+          "detail": "Stay until the checkout time for your booked plan.",
+          "stop": 4
+        },
+        {
+          "time": "On arrival",
+          "title": "Buy the Wakayama Farm pass",
+          "detail": "Buy the separate Ōya pass only if going to the quarry.",
+          "stop": 14
         },
         {
           "time": "17:45",
           "title": "Aogen gyoza dinner",
           "status": "Walk-in",
-          "stop": 28,
-          "backups": [
-            {
-              "title": "Gyōtendō",
-              "detail": "If the wait at Aogen exceeds 20 min, walk to Atlas Tower 1F for round pan-fried gyoza."
-            }
-          ]
+          "stop": 28
         },
         {
-          "time": "20:15–21:00",
-          "title": "Miya Bridge lights",
-          "detail": "Watch the free Tagawa display from the north sidewalk.",
-          "stop": 31
-        },
-        {
-          "time": "21:10–22:40",
-          "title": "Laundry and shower",
-          "detail": "Self-service laundry is on the hotel’s second floor.",
+          "time": "After check-in",
+          "title": "Laundry, shower and rest",
+          "detail": "Allow about 90 min for the second-floor self-service laundry and keep the rest of the evening free.",
           "stop": 33
         }
       ],
@@ -907,69 +1105,122 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "status": "Booked",
           "title": "Smile Hotel Utsunomiya",
-          "detail": "Bag drop after arriving at JR Utsunomiya. Check in after dinner.",
+          "detail": "Drop bags on arrival. Check in later after dinner, or earlier if the room is ready and you are skipping Ōya.",
           "stop": 29,
           "related": [
             {
-              "stop": 14,
+              "stop": 16,
               "label": "Hotel bag drop"
             }
           ]
         },
         {
           "status": "Planned",
-          "title": "Ōya and Wakayama Farm passes",
-          "detail": "Buy at the JR West Exit tourist office by 13:55. The Ōya day pass costs ¥2,200 and the Wakayama Farm bus and entry pass costs ¥1,720.",
-          "stop": 20
+          "title": "Dec 23 JR tickets",
+          "detail": "The ¥3,520 base fare is separate from the ¥2,640 unreserved Shinkansen supplement for the main route.",
+          "stop": 8
         },
         {
-          "status": "Walk-in",
-          "title": "Aogen PASEO",
-          "detail": "Try Gyōtendō if the wait exceeds 20 minutes.",
-          "stop": 28
+          "status": "Planned",
+          "title": "Wakayama Farm pass for Dec 26",
+          "detail": "Buy for ¥1,720 at the JR West Exit tourist office. The separate Ōya pass is optional.",
+          "stop": 14
         }
       ],
       "stops": [
         {
-          "title": "Ōya History Museum",
-          "detail": "The underground quarry is the priority. The exhibit room is closed for repairs.",
+          "title": "Takinoyu morning bath and breakfast",
+          "detail": "Keep the room until checkout.",
+          "stop": 1,
+          "related": [
+            {
+              "stop": 2,
+              "label": "Breakfast"
+            }
+          ]
+        },
+        {
+          "title": "Ōya underground quarry",
+          "detail": "Only if you can get there comfortably before last entry at 16:00.",
+          "status": "Conditional",
           "stop": 23
         },
         {
           "title": "Ōya Kannon at Ōya-ji",
-          "detail": "Heiwa Kannon is the alternative.",
+          "detail": "Only if the earlier bus leaves enough time after the quarry.",
+          "status": "Conditional",
           "stop": 24
         },
         {
           "title": "Aogen PASEO",
-          "detail": "Scallion-miso gyoza at JR Utsunomiya.",
+          "detail": "Scallion-miso gyoza, then hotel check-in and rest.",
           "stop": 28
-        },
-        {
-          "title": "Miya Bridge",
-          "detail": "The last night of the Tagawa lights is Dec 25.",
-          "stop": 31
         }
       ]
     },
     "timeline": [
       {
-        "time": "06:25 wake",
-        "title": "Wash up and check out",
-        "mode": "Restroom / Checkout",
+        "time": "≈07:00–07:45",
+        "title": "First morning bath at Takinoyu",
+        "mode": "Bath",
         "status": "Planned",
         "details": [
-          "06:30–06:50 restroom and wash-up, then check out for the 07:46 bus. Breakfast at Aizu-Wakamatsu Station. For the inn’s 07:30 breakfast, arrange it at check-in and take the 09:01 bus and backup trains."
+          "Enjoy a slow morning soak before breakfast. The inn publishes shared indoor and open-air bath hours of 05:30–09:30, subject to seasonal conditions and cleaning."
+        ],
+        "links": [
+          {
+            "label": "Takinoyu bath hours",
+            "url": "https://shousuke.com/faq/"
+          }
+        ]
+      },
+      {
+        "time": "≈08:00–08:45",
+        "title": "Takinoyu breakfast",
+        "mode": "Breakfast",
+        "status": "Planned",
+        "details": [
+          "Take the breakfast sitting assigned at check-in. The inn serves breakfast from 07:30 to 09:30, usually in Ohara-tei on 2F, with local offerings such as fresh mochi and Aizu imoni. Confirm breakfast is included or ask at check-in if on a room-only plan."
+        ],
+        "links": [
+          {
+            "label": "Takinoyu breakfast",
+            "url": "https://shousuke.com/dining/"
+          }
+        ]
+      },
+      {
+        "time": "After breakfast",
+        "title": "Relax and pack at Takinoyu",
+        "mode": "Personal",
+        "status": "Planned",
+        "details": [
+          "Spend the rest of the morning at the inn. Pack at an easy pace and keep the room until your checkout deadline."
         ],
         "links": []
       },
       {
-        "time": "≈07:35–07:38",
+        "time": "10:00",
+        "title": "Check out at Takinoyu",
+        "mode": "Hotel",
+        "status": "Planned",
+        "details": [
+          "10:00 is the inn’s published standard checkout. Confirm the deadline for your booked plan at check-in and stay until that time. If your plan checks out later, use a later transfer."
+        ],
+        "links": [
+          {
+            "label": "Takinoyu checkout",
+            "url": "https://shousuke.com/faq/"
+          }
+        ]
+      },
+      {
+        "time": "≈10:25–10:28",
         "title": "Takinoyu → Takinoyu-mae",
         "mode": "Walk (1–3 min)",
         "status": "Planned",
         "details": [
-          "Takinoyu reception → Takinoyu-mae Check out. Take all luggage."
+          "Walk from Takinoyu reception to the Takinoyu-mae stop after checkout. Allow 1–3 min and reach the stop by about 10:28."
         ],
         "links": [
           {
@@ -979,27 +1230,39 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "07:46–08:10",
+        "time": "10:35–10:55",
         "title": "Takinoyu-mae → Aizu-Wakamatsu Station",
         "mode": "Bus",
         "status": "Planned",
         "details": [
-          "Takinoyu-mae (瀧の湯前) → Aizu-Wakamatsu Station. Be outside by 07:38. Red Akabe 387, ¥250."
+          "From Takinoyu-mae, take the green Haikara-san 383 to JR Aizu-Wakamatsu Station. Public fare ¥250. If the 10:35 bus is too early for your confirmed checkout, use a later public bus or the 11:30 reserved inn shuttle."
         ],
         "links": [
           {
+            "label": "Aizu Bus route map in English (PDF)",
+            "url": "https://www.aizubus.com/rosen/pdf/machinaka-shuyu-bus_map_en.pdf?20261130_20_32_43="
+          },
+          {
             "label": "Transit map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E7%80%A7%E3%81%AE%E6%B9%AF%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E6%9D%B1%E5%B1%B1%E6%B8%A9%E6%B3%89%2C%20%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&destination=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&travelmode=transit"
+          },
+          {
+            "label": "Haikara-san timetable",
+            "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_haikarasan.pdf"
+          },
+          {
+            "label": "Inn shuttle reservation",
+            "url": "https://shousuke.com/access/"
           }
         ]
       },
       {
-        "time": "≈08:10–08:12",
-        "title": "Station bus stop → NewDays or kiosk",
+        "time": "≈10:55–11:05",
+        "title": "Station bus stop → JR concourse",
         "mode": "Walk (2–5 min)",
         "status": "Planned",
         "details": [
-          "station bus stop → NewDays or station kiosk Outside gates. Pick up breakfast."
+          "Enter Aizu-Wakamatsu Station with your bags. Use the JR ticket counter if you still need the base fare or Shinkansen supplement."
         ],
         "links": [
           {
@@ -1009,12 +1272,12 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈08:12–08:15",
-        "title": "Bread and coffee at Aizu-Wakamatsu",
-        "mode": "Breakfast",
+        "time": "≈11:05–11:20",
+        "title": "JR tickets and a bento to carry",
+        "mode": "Errand",
         "status": "Planned",
         "details": [
-          "Buy bread and bottled coffee at NewDays or the concourse kiosk by 08:15. If you missed buying the ¥3,520 through-ticket on Dec 22, buy it first. Reach P1 by 08:20 and eat on the train."
+          "If needed, buy the ¥3,520 JR through-ticket and a separate Kōriyama to Utsunomiya Shinkansen supplement. The published unreserved supplement is ¥2,640. Pick up a bento if there is time, so you can eat during the connection or aboard Yamabiko and keep the Utsunomiya transfer relaxed."
         ],
         "links": [
           {
@@ -1028,16 +1291,20 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Station",
             "url": "https://www.jreast.co.jp/estation/stations/18.html"
+          },
+          {
+            "label": "Shinkansen supplement fare",
+            "url": "https://transit.yahoo.co.jp/search/result/%E9%83%A1%E5%B1%B1%28%E7%A6%8F%E5%B3%B6%29-%E5%AE%87%E9%83%BD%E5%AE%AE/"
           }
         ]
       },
       {
-        "time": "≈08:15–08:20",
-        "title": "Kiosk → Aizu-Wakamatsu platform 1",
+        "time": "≈11:20–11:25",
+        "title": "JR concourse → Aizu-Wakamatsu platform 1",
         "mode": "Walk (2–5 min)",
         "status": "Planned",
         "details": [
-          "NewDays or station kiosk → Aizu-Wakamatsu P1. Use your through-ticket."
+          "Reach platform 1 with your bags for the 11:30 Rapid."
         ],
         "links": [
           {
@@ -1047,27 +1314,31 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "08:30–09:34",
+        "time": "11:30–12:36",
         "title": "Aizu-Wakamatsu → Kōriyama",
         "mode": "Train",
         "status": "Planned",
         "details": [
-          "Aizu-Wakamatsu P1 → Kōriyama P1. JR Ban-etsu West Rapid Aizu 2 (3232M). Use the non-reserved section (自由席)."
+          "Aizu-Wakamatsu platform 1 → Kōriyama platform 1. JR Ban-etsu West Rapid 3236M."
         ],
         "links": [
           {
             "label": "Transit map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&destination=Koriyama%20Station%2C%20Koriyama%2C%20Fukushima%2C%20Japan&travelmode=transit"
+          },
+          {
+            "label": "11:30 JR Rapid 3236M",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/025/025911.html"
           }
         ]
       },
       {
-        "time": "≈09:34–09:40",
-        "title": "Kōriyama platform 1 → platform 2",
+        "time": "≈12:36–12:50",
+        "title": "Kōriyama platform 1 → Shinkansen platform 13",
         "mode": "Walk (3–7 min)",
         "status": "Planned",
         "details": [
-          "Kōriyama P1 → P2. Check the board and stay inside the gates for this 16-minute transfer. Save Fukumameya for a longer stop and have lunch in Utsunomiya. Koriyama station map"
+          "Allow 30 min between trains. Follow the Shinkansen signs, use the restroom or buy the supplement if needed, and confirm platform 13 on the board. If you brought lunch, eat while waiting or aboard Yamabiko."
         ],
         "links": [
           {
@@ -1085,87 +1356,71 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "09:50–10:30",
-        "title": "Kōriyama → Shin-Shirakawa",
-        "mode": "Train",
+        "time": "13:06–13:34",
+        "title": "Kōriyama → Utsunomiya on Yamabiko 54",
+        "mode": "Shinkansen",
         "status": "Planned",
         "details": [
-          "Kōriyama P2 → Shin-Shirakawa (新白河) P7. JR Tōhoku Main Line local 2130M. Stay inside the gates."
+          "Kōriyama platform 13 → Utsunomiya platform 4. This train is planned and requires a Shinkansen supplement. Buy an unreserved ticket or choose a reserved seat if available.",
+          "If you miss this train, Yamabiko 140 leaves Kōriyama platform 13 at 13:30 and reaches Utsunomiya platform 4 at 13:57. Its coupled Tsubasa cars are reserved only."
         ],
         "links": [
           {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Koriyama%20Station%2C%20Koriyama%2C%20Fukushima%2C%20Japan&destination=Shin-Shirakawa%20Station%2C%20Nishigo%2C%20Fukushima%2C%20Japan&travelmode=transit"
+            "label": "13:06 Yamabiko 54",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/010/013611.html"
+          },
+          {
+            "label": "13:30 Yamabiko 140",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/030/030251.html"
+          },
+          {
+            "label": "Google Maps · transit",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Koriyama+Station%2C+Fukushima&destination=JR+Utsunomiya+Station%2C+Tochigi&travelmode=transit"
           }
         ]
       },
       {
-        "time": "≈10:30–10:35",
-        "title": "Shin-Shirakawa platform 7 → platform 6",
+        "time": "≈13:34–13:40",
+        "title": "Utsunomiya platform 4 → West Exit",
         "mode": "Walk (2–5 min)",
         "status": "Planned",
         "details": [
-          "Shin-Shirakawa P7 → Shin-Shirakawa P6 Follow Kuroiso signs. 25-minute connection."
+          "Follow the JR West Exit signs with your bags. Go to the tourist office before walking to the hotel."
         ],
         "links": [
           {
             "label": "Station",
-            "url": "https://www.jreast.co.jp/estation/stations/869.html"
+            "url": "https://www.jreast.co.jp/estation/stations/248.html"
           }
         ]
       },
       {
-        "time": "10:55–11:18",
-        "title": "Shin-Shirakawa → Kuroiso",
-        "mode": "Train",
+        "time": "≈13:40–13:50",
+        "title": "Buy the Ōya and Wakayama Farm passes",
+        "mode": "Tickets",
         "status": "Planned",
         "details": [
-          "Shin-Shirakawa P6 → Kuroiso (黒磯) P4. JR Tōhoku local 4132M. Stay inside the JR gates."
+          "At the JR West Exit tourist office, buy the ¥1,720 Wakayama Farm bus and entry pass for Dec 26 even if you skip Ōya.",
+          "Buy the separate ¥2,200 Ōya day pass only if going to the quarry. It includes the bus, quarry and temple. The 14:20 trip is possible only if the pass and bag drop go smoothly. Keep the 14:55 bus as the quarry-only fallback."
         ],
         "links": [
           {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Shin-Shirakawa%20Station%2C%20Nishigo%2C%20Fukushima%2C%20Japan&destination=Kuroiso%20Station%2C%20Nasushiobara%2C%20Tochigi%2C%20Japan&travelmode=transit"
-          }
-        ]
-      },
-      {
-        "time": "≈11:18–11:23",
-        "title": "Kuroiso platform 4 → platform 3",
-        "mode": "Walk (2–5 min)",
-        "status": "Planned",
-        "details": [
-          "Kuroiso P4 → Kuroiso P3 Check the boards. 28-minute connection."
-        ],
-        "links": [
+            "label": "Ōya day pass",
+            "url": "https://www.kantobus.co.jp/topics/topics.php?id=1390"
+          },
           {
-            "label": "Station",
-            "url": "https://www.jreast.co.jp/estation/stations/638.html"
+            "label": "Wakayama Farm pass",
+            "url": "https://www.kantobus.co.jp/topics/topics.php?id=1464"
           }
         ]
       },
       {
-        "time": "11:46–12:40",
-        "title": "Kuroiso → Utsunomiya",
-        "mode": "Train",
-        "status": "Planned",
-        "details": [
-          "Kuroiso P3 → Utsunomiya P9. Reach P3 by 11:36 for JR Utsunomiya Line local 654M."
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Kuroiso%20Station%2C%20Nasushiobara%2C%20Tochigi%2C%20Japan&destination=JR%20Utsunomiya%20Station%2C%20Utsunomiya%2C%20Tochigi%2C%20Japan&travelmode=transit"
-          }
-        ]
-      },
-      {
-        "time": "≈12:40–12:47",
-        "title": "Utsunomiya platform 9 → hotel bag drop",
+        "time": "≈13:50–13:55",
+        "title": "Utsunomiya West Exit → Smile Hotel",
         "mode": "Walk (5–10 min)",
         "status": "Planned",
         "details": [
-          "Utsunomiya P9 → Smile Hotel Nishiguchi Ekimae Exit west, then south. Leave bags at reception."
+          "Walk to Smile Hotel Utsunomiya Nishiguchi Ekimae with your luggage."
         ],
         "links": [
           {
@@ -1175,12 +1430,27 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈12:52–12:56",
-        "title": "Hotel → Matsunoya in the station concourse",
+        "time": "≈13:55–14:00",
+        "title": "Leave luggage at Smile Hotel",
+        "mode": "Hotel",
+        "status": "Planned",
+        "details": [
+          "Leave your bags at reception and confirm check-in for later. If check-in is available and you are skipping Ōya, you can settle in now."
+        ],
+        "links": [
+          {
+            "label": "Walking map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=JR%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A7%85+%E8%A5%BF%E5%8F%A3%2C+%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C+%E6%A0%83%E6%9C%A8%E7%9C%8C&destination=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E5%AE%87%E9%83%BD%E5%AE%AE%E8%A5%BF%E5%8F%A3%E9%A7%85%E5%89%8D%2C+%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C+%E6%A0%83%E6%9C%A8%E7%9C%8C&travelmode=walking"
+          }
+        ]
+      },
+      {
+        "time": "≈14:00–14:07",
+        "title": "Smile Hotel → JR Utsunomiya concourse",
         "mode": "Walk (3–8 min)",
         "status": "Planned",
         "details": [
-          "Smile Hotel → Matsunoya, JR Utsunomiya concourse outside the gates."
+          "Return to the JR West Exit for the Ōya bus or PASEO for lunch. Head straight to bay 6 if taking the 14:20 bus."
         ],
         "links": [
           {
@@ -1190,12 +1460,25 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈12:56–13:12",
+        "time": "If there is time for lunch",
         "title": "Bento lunch at Matsunoya",
         "mode": "Lunch",
-        "status": "Planned",
+        "status": "Optional",
+        "orders": [
+          {
+            "label": "Matsunoya · chicken and pickled ginger bento",
+            "phrase": "とりにくとしょうがのつけものがはいったおべんとうをひとつおねがいします。",
+            "meaning": "One bento with chicken and pickled ginger, please."
+          },
+          {
+            "label": "Tagosaku backup · sticky-rice bento",
+            "phrase": "おこわのおべんとうをひとつおねがいします。",
+            "meaning": "One sticky-rice bento, please."
+          }
+        ],
         "details": [
-          "Matsunoya chicken and pickled ginger bento, about ¥1,000–¥1,350. If sold out, try a sticky-rice bento at Tagosaku, PASEO 1F."
+          "If you already ate a bento, go straight to bay 6 for Ōya. Otherwise get a quick Matsunoya chicken and pickled ginger bento, about ¥1,000–¥1,350. If sold out, try a sticky-rice bento at Tagosaku, PASEO 1F.",
+          "If the queue or lunch needs more time, use the 14:55 quarry-only option or enjoy lunch in town and skip Ōya."
         ],
         "links": [
           {
@@ -1213,27 +1496,19 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈13:12–13:15",
-        "title": "Station concourse → Tully’s",
-        "mode": "Walk (2–5 min)",
-        "status": "Optional",
-        "details": [
-          "station concourse → Tully’s, PASEO 2F Optional seated break if on time."
-        ],
-        "links": [
-          {
-            "label": "Floors",
-            "url": "https://www.utsunomiya-sk.com/paseo/floor/?f=2"
-          }
-        ]
-      },
-      {
-        "time": "13:15–13:35",
+        "time": "If time allows",
         "title": "Tully’s coffee and station restroom",
         "mode": "Café",
         "status": "Optional",
+        "orders": [
+          {
+            "label": "Ask for a drink recommendation",
+            "phrase": "おすすめののみものをおしえてください。",
+            "meaning": "What drink do you recommend?"
+          }
+        ],
         "details": [
-          "Rest at Tully’s, PASEO 2F, and use the station restroom. If time is short, head straight to buy the Ōya pass and reach bay 6 by 14:05. Tully’s PASEO"
+          "Rest at Tully’s, PASEO 2F, and use the station restroom if your planned bus leaves enough time. Skip the café if taking the 14:20 bus or if the 14:55 departure would be tight."
         ],
         "links": [
           {
@@ -1247,46 +1522,27 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈13:35–13:40",
-        "title": "PASEO → JR West Exit tourist office",
-        "mode": "Walk (2–5 min)",
-        "status": "Planned",
+        "time": "Before the Ōya bus",
+        "title": "Choose the Ōya visit after arrival",
+        "mode": "Decision",
+        "status": "Conditional",
         "details": [
-          "PASEO 2F or lunch counter → JR West Exit tourist office. Buy the Ōya day pass 13:40–13:55, then leave for bay 6."
+          "Take the 14:20 bus if you have the pass, have dropped your bags and can reach bay 6 comfortably. Take the 14:55 only if you are happy visiting just the quarry. If that feels rushed or the train arrives too late, skip Ōya and keep the gyoza, check-in and laundry plan."
         ],
         "links": [
           {
-            "label": "Station",
-            "url": "https://www.jreast.co.jp/estation/stations/248.html"
+            "label": "Winter museum hours",
+            "url": "https://www.oya909.co.jp/"
           }
         ]
       },
       {
-        "time": "13:40–13:55",
-        "title": "Buy the Ōya and Wakayama Farm passes",
-        "mode": "Tickets",
-        "status": "Planned",
-        "details": [
-          "At the JR Utsunomiya West Exit tourist office, buy the ¥2,200 Ōya day pass. It covers the bus, quarry and temple. Buy the Dec 26 Wakayama Farm bus and entry pass at the same time (¥1,720). Reach bay 6 by 14:05."
-        ],
-        "links": [
-          {
-            "label": "Ōya day pass",
-            "url": "https://www.kantobus.co.jp/topics/topics.php?id=1390"
-          },
-          {
-            "label": "Wakayama Farm pass",
-            "url": "https://www.kantobus.co.jp/topics/topics.php?id=1464"
-          }
-        ]
-      },
-      {
-        "time": "≈13:55–14:00",
-        "title": "Tourist office → West Exit bay 6",
+        "time": "≈14:07–14:12",
+        "title": "Utsunomiya West Exit → bus bay 6",
         "mode": "Walk (3–5 min)",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "tourist office → Utsunomiya West Exit bay 6 Be at bay 6 by 14:05 for the 14:20 bus."
+          "Go to bay 6 for the Ōya bus. Aim to be there around 14:10 for 14:20. If that is too close, use 14:55 for the quarry only."
         ],
         "links": [
           {
@@ -1299,14 +1555,19 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "14:20–14:50",
         "title": "Utsunomiya → Shiryōkan Iriguchi",
         "mode": "Bus",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "JR Utsunomiya West Exit (西口), bay 6 → Shiryōkan Iriguchi (資料館入口). Kanto bus 45 toward Tateiwa (立岩)."
+          "JR Utsunomiya West Exit (西口), bay 6 → Shiryōkan Iriguchi (資料館入口). Kanto bus 45 toward Tateiwa (立岩).",
+          "The quarry-only backup is 14:55–15:25. Skip Ōya if you cannot take either bus comfortably."
         ],
         "links": [
           {
             "label": "Transit map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A7%85%E8%A5%BF%E5%8F%A3%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&destination=%E8%B3%87%E6%96%99%E9%A4%A8%E5%85%A5%E5%8F%A3%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E5%A4%A7%E8%B0%B7%E7%94%BA%2C%20%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&travelmode=transit"
+          },
+          {
+            "label": "Ōya weekday departures",
+            "url": "https://www.navitime.co.jp/bus/diagram/timelist?arrival=00270935&date=2026-12-09&departure=00062614&hour=04&line=00051953"
           }
         ]
       },
@@ -1314,9 +1575,10 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈14:50–15:05",
         "title": "Bus stop → Ōya History Museum quarry",
         "mode": "Walk (10–15 min)",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Shiryōkan Iriguchi → Ōya History Museum. Reach the underground quarry ≈15:00–15:05, last entry 16:00. The exhibit room is closed for repairs. Choose one temple or statue stop and reach the return bus stop by 16:25. Quarry notice"
+          "Walk 10–15 min from Shiryōkan Iriguchi to the Ōya History Museum. Expect roughly 15:00–15:05 on the 14:20 bus or 15:35–15:40 on the 14:55 bus.",
+          "Last entry is 16:00 and closing is 16:30. The underground quarry is open, while the exhibit room is closed for repairs. If you took the 14:55 bus, visit the quarry only."
         ],
         "links": [
           {
@@ -1326,6 +1588,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Quarry notice",
             "url": "https://www.oya909.co.jp/release/2026/10/20/2225/"
+          },
+          {
+            "label": "Winter hours",
+            "url": "https://www.oya909.co.jp/"
           }
         ]
       },
@@ -1333,9 +1599,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈15:48–16:00",
         "title": "Ōya History Museum → Ōya Kannon",
         "mode": "Walk (10–15 min)",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "After quarry, Ōya History Museum → Ōya Kannon at Ōya-ji Temple last entry 16:10. Heiwa Kannon is alternative."
+          "If you took the 14:20 bus and have time after the quarry, walk to Ōya Kannon at Ōya-ji. Last admission is 16:10. Choose the temple or Heiwa Kannon, or skip both to keep the return easy."
         ],
         "links": [
           {
@@ -1352,9 +1618,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈16:20–16:25",
         "title": "Ōya Kannon → citybound bus stop",
         "mode": "Walk (3–5 min)",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Ōya-ji / Ōya Kannon → Ōya Kannon-mae stop Find the citybound side."
+          "Walk to the citybound Ōya Kannon-mae stop. Aim for 16:25 if taking the 16:36 bus. The 17:31 bus is a backup for a later dinner."
         ],
         "links": [
           {
@@ -1367,7 +1633,7 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "16:36–17:06",
         "title": "Ōya Kannon-mae → Utsunomiya",
         "mode": "Bus",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
           "Ōya Kannon-mae → Utsunomiya Station West Exit. Kanto bus 01. The 17:31–18:01 backup leaves time for a later dinner."
         ],
@@ -1402,6 +1668,23 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Scallion-miso gyoza at Aogen PASEO",
         "mode": "Dinner",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Ask about the wait for one",
+            "phrase": "ひとりですが、どのくらいまちますか？",
+            "meaning": "I'm dining alone. How long is the wait?"
+          },
+          {
+            "label": "Aogen · scallion-miso gyoza with rice and miso soup",
+            "phrase": "ねぎみそぎょうざと、ごはんとみそしるをおねがいします。",
+            "meaning": "Scallion-miso gyoza, rice and miso soup, please."
+          },
+          {
+            "label": "Gyōtendō backup · round pan-fried gyoza",
+            "phrase": "まるいやきぎょうざをおねがいします。",
+            "meaning": "Round pan-fried gyoza, please."
+          }
+        ],
         "details": [
           "Aogen PASEO, 1F. Scallion-miso gyoza with rice and miso soup, ¥800–¥1,500. If the wait exceeds 20 min, walk to Gyōtendō, Atlas Tower 1F, for round pan-fried gyoza."
         ],
@@ -1426,7 +1709,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (3–8 min)",
         "status": "Planned",
         "details": [
-          "Aogen PASEO → Smile Hotel Nishiguchi Ekimae Collect bags and check in."
+          "Collect your bags and check in at Smile Hotel Nishiguchi Ekimae. Stay in for laundry, a shower and rest after dinner."
         ],
         "links": [
           {
@@ -1439,9 +1722,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈20:05–20:15",
         "title": "Smile Hotel → Miya Bridge",
         "mode": "Walk (5–10 min)",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Smile Hotel → Miya Bridge, north sidewalk."
+          "Use this walk only if Dec 25 no longer works for the lights. Walk from Smile Hotel to the north sidewalk of Miya Bridge."
         ],
         "links": [
           {
@@ -1454,9 +1737,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "20:15–21:00",
         "title": "Miya Bridge Christmas lights",
         "mode": "Visit",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Miya Bridge Christmas lights. View the free Tagawa display from the north sidewalk, lit 17:00–21:00 through Dec 25. Event"
+          "Dec 25 is the planned final-night visit. If that evening no longer works, view the free Tagawa display from the north sidewalk tonight. The display is lit 17:00–21:00 through Dec 25."
         ],
         "links": [
           {
@@ -1473,9 +1756,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈21:00–21:10",
         "title": "Miya Bridge → Smile Hotel",
         "mode": "Walk (5–10 min)",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Miya Bridge → Smile Hotel Return for laundry, shower and overnight."
+          "If you took the optional lights outing, return to Smile Hotel for laundry, a shower and rest."
         ],
         "links": [
           {
@@ -1485,18 +1768,16 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "21:10–22:40",
+        "time": "After check-in",
+        "progressTime": "21:10–22:40",
         "title": "Laundry and shower",
         "mode": "Laundry / Shower",
         "status": "Planned",
         "details": [
-          "Smile Hotel laundry, 2F by the elevators. Wash socks, underwear and base layers for ¥300 including detergent. Dry at ¥100 per 30 min. Allow 90 min and ¥400–500 total. Shower 21:45–22:15 during the dryer cycle, then collect clothes. If skipping laundry, shower on return."
+          "Start after check-in. The Smile Hotel laundry is open 24 hours on 2F by the elevators. Wash socks, underwear and base layers for ¥300 including detergent. Dry at ¥100 per 30 min. Allow 90 min and ¥400–500 total. Shower during the dryer cycle, collect your clothes, then rest.",
+          "If you took the optional lights outing, use the later 21:10–22:40 laundry slot and shower from 21:45–22:15 during the dryer cycle. If skipping laundry, shower after you get back to the hotel."
         ],
         "links": [
-          {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E5%AE%AE%E3%81%AE%E6%A9%8B+%E7%94%B0%E5%B7%9D%2C+%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C+%E6%A0%83%E6%9C%A8%E7%9C%8C&destination=%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E5%AE%87%E9%83%BD%E5%AE%AE%E8%A5%BF%E5%8F%A3%E9%A7%85%E5%89%8D%2C+%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C+%E6%A0%83%E6%9C%A8%E7%9C%8C&travelmode=walking"
-          },
           {
             "label": "Hotel laundry",
             "url": "https://www.jalan.net/yad346554/qa/0005679292.html"
@@ -1506,10 +1787,11 @@ window.tripDays = (window.tripDays || []).concat([
     ],
     "notes": [
       {
-        "title": "JR through-ticket and Ōya day pass",
+        "title": "Tickets for Dec 23 and Dec 26",
         "items": [
-          "08:30 — JR through-ticket to Utsunomiya, ¥3,520 Buy Dec 22 at Aizu-Wakamatsu. Route via Kōriyama. JR station",
-          "13:40–13:55 — Ōya day pass, ¥2,200 Buy at the West Exit tourist office, then reach bay 6 by 14:05. Bus, quarry and temple included. Pass details"
+          "Buy a ¥3,520 JR through-ticket to Utsunomiya via Kōriyama. Add the separate Kōriyama–Utsunomiya Shinkansen supplement for Yamabiko 54 if taking the main route. The unreserved supplement is ¥2,640. Reserved fares vary.",
+          "Buy the ¥1,720 Wakayama Farm bus and entry pass at the Utsunomiya West Exit tourist office for Dec 26 even if you skip Ōya.",
+          "The separate ¥2,200 Ōya pass covers the bus, quarry and temple. Buy it only if you can visit Ōya comfortably."
         ],
         "links": [
           {
@@ -1519,16 +1801,24 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Pass details",
             "url": "https://www.kantobus.co.jp/topics/topics.php?id=1390"
+          },
+          {
+            "label": "Shinkansen supplement fare",
+            "url": "https://transit.yahoo.co.jp/search/result/%E9%83%A1%E5%B1%B1%28%E7%A6%8F%E5%B3%B6%29-%E5%AE%87%E9%83%BD%E5%AE%AE/"
+          },
+          {
+            "label": "Wakayama Farm pass",
+            "url": "https://www.kantobus.co.jp/topics/topics.php?id=1464"
           }
         ]
       },
       {
-        "title": "Dinner options and the lights",
+        "title": "Dinner and evening plans",
         "items": [
           "17:45 — Aogen PASEO Walk in at the station for Utsunomiya miso gyoza.",
           "Gyōtendō. One minute from JR West Exit. The house condiment for the dumplings is chili and mayonnaise.",
-          "Later dinner. Aogen lists last entry at 20:00. Visit before the Miya Bridge lights.",
-          "Dec 23–25 · Utsunomiya evening walks. On Dec 23 or on the final night, Dec 25, see the Tagawa River lights from Miya Bridge, 20:15–21:00. On Dec 24, follow the Kamagawa lights to Orion-dōri and Banba Square after dinner, from 19:30. Tagawa lights Downtown lights"
+          "Aogen lists last entry at 20:00. Return to the hotel after dinner for laundry and rest.",
+          "The planned Miya Bridge visit is Dec 25, the final night of the Tagawa lights, 20:15–21:00. Keep Dec 23 at the same time as a backup only if Dec 25 no longer works. The Dec 24 lights walk starts at 19:30 via Kamagawa, Orion-dōri and Banba Square."
         ],
         "links": [
           {
@@ -1545,112 +1835,74 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Laundry instructions and budget",
         "items": [
           "At reception. 「コインランドリーはどこですか？」 (Where is the coin laundry?)",
-          "Estimated spend ¥8,200–¥9,600 by local train, including ¥5,970 for transport and the Oya pass. With the backup Shinkansen, allow ¥10,750–¥12,150. Laundry is extra."
+          "Laundry is separate from transport and meals. The washer costs ¥300 with detergent and the dryer is ¥100 per 30 min. Allow ¥400–¥500 for about 90 min."
         ],
         "links": []
       },
       {
-        "title": "Transfers, tickets and timetable links",
+        "title": "Takinoyu morning and your checkout",
         "items": [
-          "At Kuroiso, allow 28 min to go from P4 at 11:18 to P3 for the 11:46 departure. · Kuroiso station map Route alternatives",
-          "From the 12:40 arrival, allow 85 min for bag drop, lunch, the Ōya pass and the walk to bay 6 by 14:05. The bus leaves at 14:20.",
-          "Tickets and timetables Winter Akabe · ¥250 bus fare · 08:30 JR · 09:50 JR · 10:55 JR · 11:23 earlier JR · 11:46 planned JR · Oya pass · Oya bus times · Oya return · 12:06 Yamabiko"
+          "The inn publishes morning shared bath hours of 05:30–09:30 and breakfast service from 07:30–09:30. The usual breakfast room is Ohara-tei (2F). Confirm your breakfast sitting and whether it is included when checking in.",
+          "Standard checkout is 10:00, but your plan can differ. Keep the room until your confirmed deadline. The 10:35 green bus arrives at Aizu-Wakamatsu at 10:55.",
+          "The free 11:30 station shuttle requires advance reservation by 19:00 the day before the stay. Confirm availability, the station arrival time and where you can wait after checkout. If it reaches the station in time, the 12:20 JR local reaches Kōriyama at 13:36 and 14:06 Yamabiko 56 reaches Utsunomiya at 14:34. Skip Ōya on this relaxed fallback."
         ],
         "links": [
           {
-            "label": "Kuroiso station map",
-            "url": "https://www.jreast.co.jp/estation/stations/638.html"
+            "label": "Takinoyu hours and checkout",
+            "url": "https://shousuke.com/faq/"
           },
           {
-            "label": "Winter Akabe",
-            "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_akabe.pdf"
+            "label": "Breakfast details",
+            "url": "https://shousuke.com/dining/"
           },
           {
-            "label": "¥250 bus fare",
-            "url": "https://www.e-aizu.jp/docs/2025092900029/"
+            "label": "Shuttle and public transport",
+            "url": "https://shousuke.com/access/"
           },
           {
-            "label": "08:30 JR",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/010/010181.html"
+            "label": "Haikara-san timetable",
+            "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/01_haikarasan.pdf"
           },
           {
-            "label": "09:50 JR",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/090/090121.html"
+            "label": "12:20 JR local",
+            "url": "https://timetables.jreast.co.jp/2612/train/000/001781.html"
           },
           {
-            "label": "10:55 JR",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/055/055081.html"
-          },
-          {
-            "label": "11:23 earlier JR",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/040/041971.html"
-          },
-          {
-            "label": "11:46 planned JR",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/040/041981.html"
-          },
-          {
-            "label": "Oya pass",
-            "url": "https://www.kantobus.co.jp/topics/topics.php?id=1390"
-          },
-          {
-            "label": "Oya bus times",
-            "url": "https://www.navitime.co.jp/bus/diagram/timelist?arrival=00270935&departure=00062614&line=00051953"
-          },
-          {
-            "label": "Oya return",
-            "url": "https://kantobus.info/timetable/print/?de=1&no=276&week=1"
-          },
-          {
-            "label": "12:06 Yamabiko",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/010/013241.html"
+            "label": "14:06 Yamabiko 56",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/010/013861.html"
           }
         ]
       },
       {
-        "title": "Delay backup and optional Shinkansen",
+        "title": "Later train and optional Ōya",
         "items": [
-          "If delayed — If you miss an earlier train, check the JR board. If you miss the 14:20 bus, the 14:55 arrives 15:25. Go straight to the quarry before the 16:00 last entry.",
-          "09:01 bus + rail — Akabe 09:01 → station 09:25. JR 10:20 P1 → Koriyama 11:36. Allow 30 min to buy/collect the Shinkansen ticket and find P13 for 12:06 Yamabiko 52 → Utsunomiya 12:34 P4. Take the 14:20 Oya bus.",
-          "Backup Shinkansen. Check the 12:06 Yamabiko when you purchase. If you already hold the through-ticket, ask JR for the Shinkansen supplement only. Klook rail",
-          "Koriyama → Utsunomiya Dec 23 · Wed · Full timetable Station timetable",
-          "Optional Tohoku/Yamagata Shinkansen. Yamabiko 52 at 12:06 platform 13 → 12:34 platform 4. Separate Shinkansen ticket.",
-          "06:00 hour — 06:13, 06:47",
-          "07:00 hour — 07:02, 07:32, 07:54",
-          "08:00 hour — 08:20, 08:50, 08:56",
-          "09:00 hour — 09:30, 09:37",
-          "10:00 hour — 10:04, 10:28, 10:37",
-          "11:00 hour — 11:00, 11:30, 11:37",
-          "12:00 hour — 12:06, 12:30, 12:37",
-          "13:00 hour — 13:06, 13:30, 13:37",
-          "14:00 hour — 14:06, 14:30, 14:37",
-          "15:00 hour — 15:06, 15:30, 15:37",
-          "16:00 hour — 16:06, 16:30, 16:38",
-          "17:00 hour — 17:06, 17:16, 17:31, 17:37",
-          "18:00 hour — 18:06, 18:30",
-          "19:00 hour — 19:00, 19:31, 19:49",
-          "20:00 hour — 20:06, 20:42",
-          "21:00 hour — 21:05, 21:15, 21:45",
-          "22:00 hour — 22:10, 22:25"
+          "If the 13:06 Yamabiko 54 is missed, use 13:30 Yamabiko 140 to Utsunomiya at 13:57. Use a Yamabiko car for an unreserved ticket, as the coupled Tsubasa cars are reserved only. Keep the 14:55 bus as a quarry-only possibility after bag drop.",
+          "The 14:20 bus from Utsunomiya West Exit bay 6 reaches Shiryōkan Iriguchi at 14:50. The 14:55 reaches it at 15:25. Allow 10–15 min on foot, and aim to arrive before last entry at 16:00. The quarry closes at 16:30. The exhibit room is closed for repairs.",
+          "Skip the excursion if the transfer feels rushed. Keep 17:45 gyoza, then hotel check-in, laundry and a quiet evening."
         ],
         "links": [
           {
-            "label": "Klook rail",
-            "url": "https://www.klook.com/en-PH/japan-rail/shinkansen/"
+            "label": "13:06 Yamabiko 54",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/010/013611.html"
           },
           {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/003u1p.html"
+            "label": "13:30 Yamabiko 140",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/030/030251.html"
           },
           {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0675/0675030.html"
+            "label": "Quarry hours",
+            "url": "https://www.oya909.co.jp/"
+          },
+          {
+            "label": "Exhibit room notice",
+            "url": "https://www.oya909.co.jp/release/2026/10/20/2225/"
           }
         ]
       },
       {
         "title": "Takinoyu bus departures and Akabe stops",
         "items": [
+          "Main public transfer after checkout: 10:35 green Haikara-san 383 from Takinoyu-mae, arriving at Aizu-Wakamatsu at 10:55. Other listed buses are alternatives if your checkout timing allows.",
           "Depart 07:46 · Arrive 08:10 · Bus Red 387",
           "Depart 09:01 · Arrive 09:25 · Bus Red 387",
           "Depart 09:35 · Arrive 09:55 · Bus Green 383",
@@ -1706,7 +1958,7 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "Ōya bus departures",
         "items": [
-          "Main outward ride: 14:20 JR Utsunomiya → 14:50 Shiryokan Iriguchi. The diagram pairs the earlier 13:11 option with the planned 16:36 return.",
+          "If you choose the quarry, the preferred outward bus is 14:20–14:50. The 14:55–15:25 bus is the quarry-only backup. The diagram shows a separate earlier 13:11 option.",
           "JR Utsunomiya → Shiryokan Iriguchi",
           "Depart 06:59 · Arrive 07:22",
           "Depart 07:51 · Arrive 08:21",
@@ -1840,66 +2092,44 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "title": "Local rail departures",
+        "title": "All-local JR alternative",
         "items": [
-          "Read across each hour for the departure minutes. 00:xx is after midnight on the next calendar day.",
-          "Aizu-Wakamatsu → Koriyama Dec 23 · Wed · Full timetable Station timetable",
-          "Ban-etsu West. Planned 08:30 platform 1 → 09:34. Backup 10:20 → 11:36.",
-          "Departures — 05:53, 06:36, 07:35, 08:30, 09:30, 10:20, 11:30, 12:20, 13:30, 14:20, 15:30, 16:21, 17:30, 18:18, 19:23, 20:18, 21:01",
-          "Koriyama → Shin-Shirakawa Dec 23 · Wed · Full timetable Station timetable",
-          "Tohoku Main Line. Planned 09:50 from platform 2 → 10:30.",
-          "Departures — 06:20, 06:53, 07:45, 09:02, 09:50, 10:52, 11:50, 12:50, 13:50, 14:51, 15:50, 16:30, 17:05, 17:50, 18:32, 19:49, 20:42, 21:29",
-          "Shin-Shirakawa → Kuroiso Dec 23 · Wed · Full timetable Station timetable",
-          "Tohoku Main Line. Planned 10:55 from platform 6 → Kuroiso platform 4 at 11:18.",
-          "Departures — 05:25, 06:20, 07:04, 07:40, 08:38, 09:51, 10:55, 12:35, 13:55, 15:47, 17:12, 18:32, 19:55, 21:23",
-          "Kuroiso → Utsunomiya Dec 23 · Wed · Full timetable Station timetable",
-          "Planned 11:46 from P3 → 12:40. Earlier 11:23 gives only 5 min at Kuroiso. Weekday Nasu return times for Dec 25 are also shown here.",
-          "05:00 hour — 05:27, 05:53",
-          "06:00 hour — 06:17, 06:31, 06:49",
-          "07:00 hour — 07:08, 07:32, 07:57",
-          "08:00 hour — 08:16, 08:47",
-          "09:00 hour — 09:15, 09:48",
-          "10:00 hour — 10:21, 10:48",
-          "11:00 hour — 11:23, 11:46",
-          "12:00 hour — 12:23, 12:48",
-          "13:00 hour — 13:21, 13:47",
-          "14:00 hour — 14:23, 14:45",
-          "15:00 hour — 15:14, 15:42",
-          "16:00 hour — 16:16, 16:47",
-          "17:00 hour — 17:15, 17:42",
-          "18:00 hour — 18:15, 18:34",
-          "19:00 hour — 19:00, 19:13, 19:36",
-          "20:00 hour — 20:00, 20:29, 20:53",
-          "21:00 hour — 21:16, 21:51"
+          "After the same 11:30 Rapid reaches Kōriyama at 12:36, take 12:50 Kōriyama platform 4 → 13:30 Shin-Shirakawa platform 7.",
+          "From Shin-Shirakawa platform 6, take 13:55 → 14:18 Kuroiso platform 4.",
+          "Allow ample time to change in Kuroiso and take 14:45 from platform 1 → 15:38 Utsunomiya platform 8. Skip Ōya, buy the Wakayama Farm pass separately if the tourist office is open, and continue with gyoza, hotel check-in and laundry."
         ],
         "links": [
           {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/261u1p.html"
+            "label": "12:50 JR to Shin-Shirakawa",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/050/050931.html"
           },
           {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0018/0018030.html"
+            "label": "Transit map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Koriyama%20Station%2C%20Koriyama%2C%20Fukushima%2C%20Japan&destination=Shin-Shirakawa%20Station%2C%20Nishigo%2C%20Fukushima%2C%20Japan&travelmode=transit"
           },
           {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/247u1p.html"
+            "label": "13:55 JR to Kuroiso",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/060/064991.html"
           },
           {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0675/0675060.html"
+            "label": "Transit map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Shin-Shirakawa%20Station%2C%20Nishigo%2C%20Fukushima%2C%20Japan&destination=Kuroiso%20Station%2C%20Nasushiobara%2C%20Tochigi%2C%20Japan&travelmode=transit"
           },
           {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0869/0869040.html"
+            "label": "14:45 JR to Utsunomiya",
+            "url": "https://timetables.jreast.co.jp/en/2612/train/040/042041.html"
           },
           {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/239u1p.html"
+            "label": "Transit map",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kuroiso%20Station%2C%20Nasushiobara%2C%20Tochigi%2C%20Japan&destination=JR%20Utsunomiya%20Station%2C%20Utsunomiya%2C%20Tochigi%2C%20Japan&travelmode=transit"
           },
           {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0638/0638020.html"
+            "label": "Station",
+            "url": "https://www.jreast.co.jp/estation/stations/869.html"
+          },
+          {
+            "label": "Station",
+            "url": "https://www.jreast.co.jp/estation/stations/638.html"
           }
         ]
       }
@@ -1931,13 +2161,7 @@ window.tripDays = (window.tripDays || []).concat([
           "time": "11:20",
           "title": "Yuba ramen at Asaya",
           "status": "Walk-in",
-          "stop": 15,
-          "backups": [
-            {
-              "title": "Inari sushi or a bento",
-              "detail": "If unseated at Asaya by 11:35, use the Shinkyō restroom around 11:55 and buy food at Tobu-Nikkō."
-            }
-          ]
+          "stop": 15
         },
         {
           "time": "By 12:50",
@@ -2267,6 +2491,18 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Yuba ramen at Asaya Rest House",
         "mode": "Lunch",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Asaya · yuba ramen",
+            "phrase": "ゆばらあめんをひとつおねがいします。",
+            "meaning": "One yuba ramen, please."
+          },
+          {
+            "label": "Tobu-Nikkō backup · inari sushi or a bento",
+            "phrase": "いなりずしかおべんとうはありますか？",
+            "meaning": "Do you have inari sushi or a bento?"
+          }
+        ],
         "details": [
           "Yuba ramen at Asaya Rest House, ¥1,300. If unseated by 11:35, use the Shinkyō restroom around 11:55 and buy inari sushi or a bento at Tobu-Nikkō. Finish lunch and restroom by 12:05."
         ],
@@ -2366,6 +2602,13 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Hachiya Café and station restroom",
         "mode": "Café",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Hachiya Café · coffee and baumkuchen",
+            "phrase": "こおひいとばうむくうへんをおねがいします。",
+            "meaning": "Coffee and baumkuchen, please."
+          }
+        ],
         "details": [
           "Rest over coffee and baumkuchen at Hachiya Café. Optional locomotive turntable around 14:30. Use the station restroom and reach the platform by 14:55. Turntable time"
         ],
@@ -2521,6 +2764,18 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Hamburg steak at Zonjiyasu",
         "mode": "Dinner",
         "status": "Optional",
+        "orders": [
+          {
+            "label": "Zonjiyasu · Tochigi wagyu and Yashio pork hamburg steak",
+            "phrase": "とちぎわぎゅうとやしおぽおくのはんばあぐをおねがいします。",
+            "meaning": "The Tochigi wagyu and Yashio pork hamburg steak, please."
+          },
+          {
+            "label": "Kirasse Honten backup · gyoza",
+            "phrase": "ぎょうざをおねがいします。",
+            "meaning": "Gyoza, please."
+          }
+        ],
         "details": [
           "Try the Tochigi wagyu and Yashio pork hamburg steak at Zonjiyasu, ¥2,640. If full, try Kirasse Honten for gyoza."
         ],
@@ -2975,14 +3230,7 @@ window.tripDays = (window.tripDays || []).concat([
           "title": "Ginger pork at Jinya",
           "detail": "Café Madoka is the lunch backup.",
           "status": "Walk-in",
-          "stop": 15,
-          "backups": [
-            {
-              "title": "Café Madoka",
-              "detail": "If Jinya is full by noon, walk uphill for an egg hot sandwich. Allow about 25–35 min.",
-              "stop": 16
-            }
-          ]
+          "stop": 15
         },
         {
           "time": "16:15",
@@ -3000,7 +3248,7 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "20:15–21:00",
           "title": "Final Tagawa lights",
-          "detail": "Miya Bridge north sidewalk.",
+          "detail": "After Shichirinbo dinner, see the final-night display from Miya Bridge’s north sidewalk. The lights go off at 21:00.",
           "stop": 31
         }
       ],
@@ -3274,6 +3522,13 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Icy-route lunch at Café Madoka",
         "mode": "Walk (5–10 min)",
         "status": "Conditional",
+        "orders": [
+          {
+            "label": "Café Madoka · egg hot sandwich",
+            "phrase": "たまごのほっとさんどをおねがいします。",
+            "meaning": "An egg hot sandwich, please."
+          }
+        ],
         "details": [
           "If icy, Shika no Yu / footbath → Café Madoka by the terminus Take lunch here from 11:00."
         ],
@@ -3289,6 +3544,23 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Ginger pork at Jinya",
         "mode": "Lunch",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Jinya · ginger pork set",
+            "phrase": "ぶたのしょうがやきていしょくをおねがいします。",
+            "meaning": "The ginger pork set, please."
+          },
+          {
+            "label": "Café Madoka backup · egg hot sandwich",
+            "phrase": "たまごのほっとさんどをおねがいします。",
+            "meaning": "An egg hot sandwich, please."
+          },
+          {
+            "label": "Optional Juraku Honten lunch · diced Nasu wagyu",
+            "phrase": "なすわぎゅうのさいころすてえきをおねがいします。",
+            "meaning": "The diced Nasu wagyu steak, please."
+          }
+        ],
         "details": [
           "Try the ginger pork set at Jinya in Nakamachi. If full by noon, walk uphill to Café Madoka for an egg hot sandwich. Finish at Jinya around 12:45 for the main return, or board at Nakamachi at 13:46."
         ],
@@ -3489,6 +3761,18 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Christmas barbecue at Shichirinbo",
         "mode": "Dinner",
         "status": "Booked",
+        "orders": [
+          {
+            "label": "Check in for the 17:45 reservation",
+            "phrase": "17じ45ふんのよやくです。ひとりです。",
+            "meaning": "I have a 17:45 reservation for one."
+          },
+          {
+            "label": "Short rib, loin and rice",
+            "phrase": "かるびとろおすとごはんをおねがいします。",
+            "meaning": "Short rib, loin and rice, please."
+          }
+        ],
         "details": [
           "Reserved Christmas BBQ at Shichirinbo Shukugō. Order short rib, loin and rice."
         ],
@@ -3550,7 +3834,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Visit",
         "status": "Planned",
         "details": [
-          "Watch the final night of the Tagawa river lights from Miya Bridge until 21:00. If needed, the hotel's 2F laundry is open 24 hours. Tagawa lights"
+          "After Shichirinbo dinner, watch the free final-night Tagawa lights from Miya Bridge’s north sidewalk. The lights go off at 21:00."
         ],
         "links": [
           {
@@ -3867,14 +4151,7 @@ window.tripDays = (window.tripDays || []).concat([
           "time": "13:00",
           "title": "Herring soba at Nakagawa",
           "status": "Walk-in",
-          "stop": 17,
-          "backups": [
-            {
-              "title": "Dainichi Chaya",
-              "detail": "If the wait exceeds 15–20 min or herring soba has sold out, walk about 5 min for potato yakisoba and onion shumai. The café normally serves until 16:00.",
-              "stop": 18
-            }
-          ]
+          "stop": 17
         },
         {
           "time": "14:05–14:30",
@@ -3907,9 +4184,9 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "status": "Planned",
           "title": "Wakayama Farm bus and entry pass",
-          "detail": "Buy for ¥1,720 with the Ōya day pass on Dec 23.",
+          "detail": "Buy for ¥1,720 on Dec 23 at the JR Utsunomiya West Exit tourist office, even if you skip Ōya.",
           "stop": 3,
-          "related": [{"day": 23, "stop": 20, "label": "Buy the pass on Dec 23"}]
+          "related": [{"day": 23, "stop": 14, "label": "Buy the pass on Dec 23"}]
         },
         {
           "status": "Planned",
@@ -4077,6 +4354,13 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Matcha served in a bamboo cup",
         "mode": "Tea",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Matcha in a bamboo cup",
+            "phrase": "たけのうつわのまっちゃをおねがいします。",
+            "meaning": "Matcha in a bamboo cup, please."
+          }
+        ],
         "details": [
           "Take the ¥900 matcha break in the grove. Leave by 10:23 for the citybound bus stop by 10:31."
         ],
@@ -4231,6 +4515,18 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Herring soba at Nakagawa",
         "mode": "Lunch",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Nakagawa · herring soba",
+            "phrase": "にしんそばをひとつおねがいします。",
+            "meaning": "One herring soba, please."
+          },
+          {
+            "label": "Dainichi Chaya backup · potato yakisoba and onion shumai",
+            "phrase": "じゃがいもいりのやきそばと、たまねぎしゅうまいをおねがいします。",
+            "meaning": "Potato yakisoba and onion shumai, please."
+          }
+        ],
         "details": [
           "Order the herring soba at Nakagawa, a favorite of local poet Mitsuo Aida. If full, try potato yakisoba and onion shumai at Dainichi Chaya. Tabelog"
         ],
@@ -4269,6 +4565,13 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Tea and restroom at Dainichi Chaya",
         "mode": "Tea / Restroom",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Dainichi Chaya · tea",
+            "phrase": "おちゃをおねがいします。",
+            "meaning": "Tea, please."
+          }
+        ],
         "details": [
           "Tea and restroom break at Dainichi Chaya, in the Bannaji temple grounds. If you ate lunch here, stay and rest."
         ],
@@ -4420,6 +4723,23 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Dinner at Wisteria",
         "mode": "Dinner",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Wisteria · Shimotsuke beef hamburg steak",
+            "phrase": "しもつけぎゅうのはんばあぐをおねがいします。",
+            "meaning": "The Shimotsuke beef hamburg steak, please."
+          },
+          {
+            "label": "Wisteria · black-truffle omelet rice gratin",
+            "phrase": "くろとりゅふのおむらいすぐらたんをおねがいします。",
+            "meaning": "The black-truffle omelet rice gratin, please."
+          },
+          {
+            "label": "Soup & Food Corner backup · Sano ramen",
+            "phrase": "さのらあめんをひとつおねがいします。",
+            "meaning": "One Sano ramen, please."
+          }
+        ],
         "details": [
           "At Wisteria opposite the Flower Stage, choose Shimotsuke beef hamburg steak (¥2,420) or black-truffle omelet rice gratin (¥1,958). Still waiting at 17:50? Get Sano ramen at the Soup & Food Corner, ¥850. Park menu"
         ],
@@ -4593,7 +4913,7 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "Farm pass, admission and official park tickets",
         "items": [
-          "08:25 — Wakayama Farm bus + entry pass, ¥1,720 Buy with the Ōya pass on Dec 23 at JR Utsunomiya. Pass details",
+          "08:25 — Wakayama Farm bus and entry pass, ¥1,720. Buy it on Dec 23 at the JR Utsunomiya West Exit tourist office. The Ōya day pass is separate.",
           "15:00 — Ashikaga Gakkō, ¥480 Optional. Pay on site. School access",
           "16:22 — Ashikaga Flower Park lights ¥1,450 ahead at 7-Eleven or Lawson. Gate ¥1,500. Lawson evening ticket",
           "Dec 26, evening · Ashikaga Flower Park. Buy an evening ticket after arrival at a Lawson or 7-Eleven before your visit, or pay ¥1,500 at the gate. The advance adult fare is ¥1,450. For Lawson, use L-code 34459. Lawson ticket Flower Park event",

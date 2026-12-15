@@ -31,31 +31,19 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "11:00",
           "title": "Seafood at Tsukiji",
-          "stop": 11,
-          "backups": [{
-            "title": "Yamachō rolled omelette skewer",
-            "detail": "Go if still waiting at 11:05. Leave the market by 11:25."
-          }]
+          "stop": 11
         },
         {
           "time": "13:30",
           "title": "Beef cutlet",
-          "stop": 20,
-          "backups": [{
-            "title": "Niku no Mansei, AKIBA PLACE 3F",
-            "detail": "If there is no seat by 13:35, walk 8–10 min for a pork-cutlet sandwich, about ¥1,000."
-          }]
+          "stop": 20
         },
         {"time": "15:05", "title": "Café and restroom", "stop": 24},
         {"time": "16:30–17:15", "title": "Hokkaido food fair", "status": "Optional", "stop": 29},
         {
           "time": "19:45",
           "title": "Dinner",
-          "stop": 35,
-          "backups": [{
-            "title": "Kōshū Ichiba, Musubu Tamachi Station Tower S 1F",
-            "detail": "If there is no seat by 19:55, walk 3–5 min for wonton noodles, ¥1,000–¥1,500."
-          }]
+          "stop": 35
         }
       ],
       "stops": [
@@ -239,6 +227,23 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Meal",
         "title": "Seafood at Kanno Honten",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Kanno tuna and seafood bowl",
+            "phrase": "まぐろが はいった かいせんどんを おねがいします。",
+            "meaning": "The seafood bowl with tuna, please."
+          },
+          {
+            "label": "Yamachō backup · Rolled omelette skewer",
+            "phrase": "たまごやきの くしを 1ぽん おねがいします。",
+            "meaning": "One rolled omelette skewer, please."
+          },
+          {
+            "label": "Tenfuku detour · Anago tempura rice bowl",
+            "phrase": "あなごてんどんを おねがいします。",
+            "meaning": "The conger eel tempura rice bowl, please."
+          }
+        ],
         "details": [
           "Tsukiji’s special open Sunday. Try Kanno’s tuna-and-seafood bowl. Still waiting at 11:05? Get Yamachō’s rolled omelette skewer. Leave by 11:25. Dec 27 market calendar"
         ],
@@ -423,6 +428,28 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Meal",
         "title": "Beef-cutlet lunch",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Ask for one seat",
+            "phrase": "ひとりです。せきは ありますか。",
+            "meaning": "Just one person. Is there a seat available?"
+          },
+          {
+            "label": "Motomura 130 g beef-cutlet set",
+            "phrase": "130ぐらむの ぎゅうかつていしょくを おねがいします。",
+            "meaning": "The 130-gram beef-cutlet set, please."
+          },
+          {
+            "label": "Mansei backup · Pork-cutlet sandwich",
+            "phrase": "まんかつさんどを ひとつ、おもちかえりで おねがいします。",
+            "meaning": "One Man-katsu pork-cutlet sandwich to take away, please."
+          },
+          {
+            "label": "Curry Rodin detour · Loin cutlet curry",
+            "phrase": "ろおすかつかれえを おねがいします。",
+            "meaning": "The pork-loin cutlet curry, please."
+          }
+        ],
         "details": [
           "Motomura’s hot-stone beef cutlet (130 g, ¥2,110). No seat by 13:35? Walk 8–10 min to Mansei, AKIBA PLACE 3F, for a pork-cutlet sandwich (~¥1,000)."
         ],
@@ -503,6 +530,13 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Café",
         "title": "Yanaka Coffee and restroom",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Ask to sit in",
+            "phrase": "ひとりです。てんないで おねがいします。",
+            "meaning": "Just one person. For here, please."
+          }
+        ],
         "details": [
           "Sit down at Yanaka Coffee and use the 2k540 restrooms. Café ASAN is closed Dec 27. Browse a craft studio if early. Leave by 15:25. Shop hours · Dec 27 holiday chart"
         ],
@@ -728,6 +762,23 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Meal",
         "title": "Yakiniku dinner",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Yakiniku LIKE kalbi set",
+            "phrase": "かるびせっとを おねがいします。",
+            "meaning": "The kalbi set, please."
+          },
+          {
+            "label": "Kōshū Ichiba backup · Wonton noodles",
+            "phrase": "わんたんめんを おねがいします。",
+            "meaning": "The wonton noodles, please."
+          },
+          {
+            "label": "Torikizoku option · Counter seat and yakitori",
+            "phrase": "ひとりです。かうんたあせきは ありますか。とりももと ねぎの やきとりを、たれで おねがいします。",
+            "meaning": "Just one person. Is there a counter seat? Chicken thigh and leek skewers with tare sauce, please."
+          }
+        ],
         "details": [
           "Grill the kalbi set at Yakiniku LIKE (~¥990). No seat by 19:55? Walk 3–5 min to Kōshū Ichiba, Musubu Tamachi Station Tower S 1F, for wonton noodles (¥1,000–¥1,500)."
         ],
@@ -1005,21 +1056,13 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "≈12:40",
           "title": "Vermicular takeaway lunch",
-          "stop": 9,
-          "backups": [{
-            "title": "Seijo Ishii bento, NEWoMan South 1F",
-            "detail": "If the curry bun is sold out or you are still waiting at 12:45, get a ¥700–¥1,200 bento for Gateway Park."
-          }]
+          "stop": 9
         },
         {"time": "By 16:25", "title": "Leave Gracery with bags", "stop": 19},
         {
           "time": "17:30",
           "title": "Tonkatsu Aoki dinner",
-          "stop": 22,
-          "backups": [{
-            "title": "Tenya takeaway, Wing Kitchen 1F",
-            "detail": "If there is no seat by 17:35, get a tempura rice bowl. Leave for platform 4 by 18:05."
-          }]
+          "stop": 22
         },
         {"time": "Aim for 20:10", "title": "Haneda shower", "stop": 30}
       ],
@@ -1174,6 +1217,23 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Meal",
         "title": "Takeaway lunch and picnic",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Vermicular curry bun to take away",
+            "phrase": "かれえぱんを ひとつ、おもちかえりで おねがいします。",
+            "meaning": "One curry bun to take away, please."
+          },
+          {
+            "label": "Seijo Ishii backup · Find the bento",
+            "phrase": "おべんとうは どこですか。",
+            "meaning": "Where are the bento boxes?"
+          },
+          {
+            "label": "Rain or cold backup · Hirugao EX shio ramen",
+            "phrase": "しおらあめんを ひとつ おねがいします。",
+            "meaning": "One shio ramen, please."
+          }
+        ],
         "details": [
           "Vermicular curry bun, about ¥580. If sold out or still waiting at 12:45, get a bento at Seijo Ishii, South 1F (¥700–¥1,200). Eat at Gateway Park. Bakery · Benches"
         ],
@@ -1231,6 +1291,13 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Café",
         "title": "Yame tea at OCHA STREET",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Try Yame tea",
+            "phrase": "やめちゃを のんでみたいです。",
+            "meaning": "I'd like to try Yame tea."
+          }
+        ],
         "details": [
           "Try Yame tea at OCHA STREET (+Lab 2), NEWoMan South 4F."
         ],
@@ -1261,6 +1328,13 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Café",
         "title": "Café Ensemble and restroom",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Ask about the lounge",
+            "phrase": "ひとりです。らうんじを つかいたいです。りょうきんは いくらですか。",
+            "meaning": "Just one person. I'd like to use the lounge. How much is the charge?"
+          }
+        ],
         "details": [
           "Browse Bunkitsu Tokyo (South 5F). Sit at Café Ensemble (lounge charge) and use the mall restroom. Leave by 14:30 for the 15:03 train. Tea pop-up · Bookshop & café"
         ],
@@ -1334,7 +1408,8 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Collect and repack luggage",
         "status": "Planned",
         "details": [
-          "Collect your suitcase and sort purchases at Gracery. Leave by 16:25."
+          "Collect your suitcase and sort purchases at Gracery. Leave by 16:25.",
+          "Put your passport, boarding pass and charger in your airport pouch. Keep a change of clothes accessible if you plan to shower at Haneda."
         ],
         "links": [
           {
@@ -1406,6 +1481,23 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Meal",
         "title": "Tonkatsu dinner",
         "status": "Planned",
+        "orders": [
+          {
+            "label": "Ask for one counter seat",
+            "phrase": "ひとりです。かうんたあせきは ありますか。",
+            "meaning": "Just one person. Is there a counter seat available?"
+          },
+          {
+            "label": "Tonkatsu Aoki pork-loin set",
+            "phrase": "ろおすかつていしょくを おねがいします。",
+            "meaning": "The pork-loin cutlet set, please."
+          },
+          {
+            "label": "Tenya backup · Tempura rice bowl to take away",
+            "phrase": "てんどんを ひとつ、おもちかえりで おねがいします。",
+            "meaning": "One tempura rice bowl to take away, please."
+          }
+        ],
         "details": [
           "Tonkatsu Aoki loin set, ¥1,500–¥2,500. No seat by 17:35? Get a takeaway tempura rice bowl at Tenya (Wing Kitchen 1F). Leave for P4 by 18:05."
         ],
@@ -1720,6 +1812,18 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (5 min)",
         "title": "Late-night food if airside",
         "status": "Conditional",
+        "orders": [
+          {
+            "label": "Rokurinsha dipping noodles",
+            "phrase": "つけめんを ひとつ おねがいします。",
+            "meaning": "One serving of dipping noodles, please."
+          },
+          {
+            "label": "Udon Stand Tokyo backup · Rice ball",
+            "phrase": "おにぎりを ひとつ おねがいします。",
+            "meaning": "One rice ball, please."
+          }
+        ],
         "details": [
           "airside (optional) → Tokyo Sky Kitchen near your gate Rokurinsha or Udon Stand. Leave by 00:10."
         ],
@@ -2084,6 +2188,13 @@ window.tripHaneda = [
     "mode": "Meal",
     "title": "Rain or cold backup lunch",
     "status": "Conditional",
+    "orders": [
+      {
+        "label": "Hirugao EX shio ramen",
+        "phrase": "しおらあめんを ひとつ おねがいします。",
+        "meaning": "One shio ramen, please."
+      }
+    ],
     "details": [
       "After the aquarium, try Hirugao EX shio ramen (Shinagawa Prince Hotel, Annex Tower 2F). Food-court seating. If skipping NEWoMan, take the 15:01 train from Shinagawa P1. Tabelog"
     ],
@@ -2156,6 +2267,23 @@ window.tripHaneda = [
     "mode": "Meal",
     "title": "Tonkatsu dinner",
     "status": "Planned",
+    "orders": [
+      {
+        "label": "Ask for one counter seat",
+        "phrase": "ひとりです。かうんたあせきは ありますか。",
+        "meaning": "Just one person. Is there a counter seat available?"
+      },
+      {
+        "label": "Tonkatsu Aoki pork-loin set",
+        "phrase": "ろおすかつていしょくを おねがいします。",
+        "meaning": "The pork-loin cutlet set, please."
+      },
+      {
+        "label": "Tenya backup · Tempura rice bowl to take away",
+        "phrase": "てんどんを ひとつ、おもちかえりで おねがいします。",
+        "meaning": "One tempura rice bowl to take away, please."
+      }
+    ],
     "details": [
       "Tonkatsu Aoki loin set, ¥1,500–¥2,500. No seat by 17:35? Get a takeaway tempura rice bowl at Tenya (Wing Kitchen 1F). Leave for P4 by 18:05."
     ],
@@ -2455,6 +2583,18 @@ window.tripHaneda = [
     "mode": "Walk (5 min)",
     "title": "Late-night food if airside",
     "status": "Conditional",
+    "orders": [
+      {
+        "label": "Rokurinsha dipping noodles",
+        "phrase": "つけめんを ひとつ おねがいします。",
+        "meaning": "One serving of dipping noodles, please."
+      },
+      {
+        "label": "Udon Stand Tokyo backup · Rice ball",
+        "phrase": "おにぎりを ひとつ おねがいします。",
+        "meaning": "One rice ball, please."
+      }
+    ],
     "details": [
       "airside (optional) → Tokyo Sky Kitchen near your gate Rokurinsha or Udon Stand. Leave by 00:10."
     ],

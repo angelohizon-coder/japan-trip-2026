@@ -196,6 +196,78 @@ window.tripGalleries = {
   ],
   "21": [
     {
+      "src": "assets/first-tadami-river-bridge-february-2020.jpg",
+      "alt": "A Tadami Line train on the First Tadami River Bridge in snowy February 2020.",
+      "caption": "First Tadami River Bridge, February 2020.",
+      "author": "MaedaAkihiko",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tadami-Line-First-Bridge-Winter.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "crop": "Resized"
+    },
+    {
+      "src": "assets/lake-inawashiro-from-nagahama-regional-photo-outside-the-dec-22.jpg",
+      "alt": "Lake Inawashiro from Nagahama",
+      "caption": "Lake Inawashiro from Nagahama (regional photo, outside the Dec 21 route)",
+      "author": "Breakover",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Nagahama_Iwanashiroko.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "crop": "Cropped",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake+Inawashiro+Nagahama+%E9%95%B7%E6%B5%9C%2C+Inawashiro%2C+Fukushima",
+      "mapLabel": "Map"
+    },
+    {
+      "src": "assets/suehiro-sake-brewery.jpg",
+      "alt": "Suehiro Sake Brewery",
+      "caption": "Suehiro Sake Brewery",
+      "description": "Dec 21 winter backup if snow cancels the Tadami outing. Winter tours at 11:00, 13:00 and 15:00. Closed on the second Wednesday.",
+      "author": "皓月旗",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:%E6%9C%AB%E5%BB%A3%E9%85%92%E9%80%A0_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "crop": "Cropped",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Suehiro+Sake+Brewery+Kaeigura%2C+Aizuwakamatsu",
+      "mapLabel": "Map"
+    },
+    {
+      "src": "assets/five-topping-wappa-meshi-at-takino.jpg",
+      "alt": "Five-topping wappa-meshi at Takino",
+      "caption": "Five-topping wappa-meshi at Takino",
+      "description": "Dec 21 lunch backup if snow cancels the Tadami outing. Aizu’s steamed rice dish in a wooden box.",
+      "author": "くろふね (Kurofune)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E7%A8%AE%E8%BC%AA%E7%AE%B1%EF%BC%88%E7%94%B0%E5%AD%A3%E9%87%8E%E3%83%BB%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%EF%BC%8920230702-P1027970.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "crop": "Cropped",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Takino+Wappa+Meshi%2C+Aizuwakamatsu",
+      "mapLabel": "Map",
+      "links": [
+        {
+          "label": "Tabelog",
+          "url": "https://tabelog.com/fukushima/A0705/A070501/7000102/"
+        }
+      ]
+    },
+    {
+      "src": "assets/photo-shows-yakitori.jpg",
+      "alt": "Japanese yakitori cooked over a grill. Dish example.",
+      "caption": "Photo shows yakitori.",
+      "description": "Grilled option. At Tsuru Ga, try the lava-grilled short rib (¥1,100).",
+      "author": "Yoshiko Kikuraku",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:BEST_YAKITORI_in_local_Japan.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "links": [
+        {
+          "label": "Menu",
+          "url": "https://tabelog.com/en/fukushima/A0705/A070501/7019267/dtlmenu/"
+        }
+      ]
+    }
+  ],
+  "22": [
+    {
       "src": "assets/traditional-storehouse-at-kitakata-kura-no-sato.jpg",
       "alt": "Traditional storehouse at Kitakata Kura no Sato",
       "caption": "Traditional storehouse at Kitakata Kura no Sato",
@@ -223,78 +295,6 @@ window.tripGalleries = {
         {
           "label": "Tabelog",
           "url": "https://tabelog.com/en/fukushima/A0706/A070601/7000007/"
-        }
-      ]
-    },
-    {
-      "src": "assets/photo-shows-yakitori.jpg",
-      "alt": "Japanese yakitori cooked over a grill. Dish example.",
-      "caption": "Photo shows yakitori.",
-      "description": "Grilled option. At Tsuru Ga, try the lava-grilled short rib (¥1,100).",
-      "author": "Yoshiko Kikuraku",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:BEST_YAKITORI_in_local_Japan.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "links": [
-        {
-          "label": "Menu",
-          "url": "https://tabelog.com/en/fukushima/A0705/A070501/7019267/dtlmenu/"
-        }
-      ]
-    }
-  ],
-  "22": [
-    {
-      "src": "assets/first-tadami-river-bridge-february-2020.jpg",
-      "alt": "A Tadami Line train on the First Tadami River Bridge in snowy February 2020.",
-      "caption": "First Tadami River Bridge, February 2020.",
-      "author": "MaedaAkihiko",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tadami-Line-First-Bridge-Winter.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "crop": "Resized"
-    },
-    {
-      "src": "assets/lake-inawashiro-from-nagahama-regional-photo-outside-the-dec-22.jpg",
-      "alt": "Lake Inawashiro from Nagahama",
-      "caption": "Lake Inawashiro from Nagahama (regional photo, outside the Dec 22 route)",
-      "author": "Breakover",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Nagahama_Iwanashiroko.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "crop": "Cropped",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lake+Inawashiro+Nagahama+%E9%95%B7%E6%B5%9C%2C+Inawashiro%2C+Fukushima",
-      "mapLabel": "Map"
-    },
-    {
-      "src": "assets/suehiro-sake-brewery.jpg",
-      "alt": "Suehiro Sake Brewery",
-      "caption": "Suehiro Sake Brewery",
-      "description": "Winter tours at 11:00, 13:00 and 15:00. Closed on the second Wednesday.",
-      "author": "皓月旗",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:%E6%9C%AB%E5%BB%A3%E9%85%92%E9%80%A0_2020.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "crop": "Cropped",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Suehiro+Sake+Brewery+Kaeigura%2C+Aizuwakamatsu",
-      "mapLabel": "Map"
-    },
-    {
-      "src": "assets/five-topping-wappa-meshi-at-takino.jpg",
-      "alt": "Five-topping wappa-meshi at Takino",
-      "caption": "Five-topping wappa-meshi at Takino",
-      "description": "Aizu’s steamed rice dish in a wooden box.",
-      "author": "くろふね (Kurofune)",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E7%A8%AE%E8%BC%AA%E7%AE%B1%EF%BC%88%E7%94%B0%E5%AD%A3%E9%87%8E%E3%83%BB%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%EF%BC%8920230702-P1027970.jpg",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "crop": "Cropped",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Takino+Wappa+Meshi%2C+Aizuwakamatsu",
-      "mapLabel": "Map",
-      "links": [
-        {
-          "label": "Tabelog",
-          "url": "https://tabelog.com/fukushima/A0705/A070501/7000102/"
         }
       ]
     }

@@ -14,22 +14,25 @@
       { time: '17:50', title: 'Arrive at Shibukawa Donya', detail: 'Dinner is reserved for 18:00.' }
     ],
     20: [
-      { time: '15:30', title: 'Last entry at Fukunishi Honten', detail: 'Final day of the Four Seasons scroll exhibition.' }
+      { time: '15:30', title: 'Last entry at Fukunishi Honten', detail: 'Final day of the Four Seasons scroll exhibition.' },
+      { time: '19:00', title: 'JR ticket counter closes', detail: 'Buy the Dec 21 Tadami tickets near the station around 16:40.' }
     ],
     21: [
-      { time: '14:25', title: 'Finish the planned Tadami ticket purchase', detail: 'Use the Aizu-Wakamatsu JR counter from 14:10. If the line is long, return before dinner.' },
+      { time: '09:00', title: 'Reserve the Mishima-juku return bus', detail: 'Request the ≈10:20 bus at the counter in person.' },
+      { time: '10:10', title: 'Reach the reserved bus pickup', detail: 'Confirm the exact bay with the counter.' },
+      { time: '12:40', title: 'Reach the Aizu-Miyashita platform', detail: 'The Tadami return train leaves at 12:57.' },
       { time: '17:50', title: 'Arrive at Tsuru Ga Aizu Honten', detail: 'Dinner is reserved for 18:00.' }
     ],
     22: [
-      { time: '09:00', title: 'Reserve the Mishima-juku return bus', detail: 'Request the ≈10:20 bus at the counter in person.' },
-      { time: '10:10', title: 'Reach the reserved bus pickup', detail: 'Confirm the exact bay with the counter.' },
-      { time: '12:40', title: 'Reach the Aizu-Miyashita platform', detail: 'The Tadami return train leaves at 12:57.' }
+      { time: '13:42', title: 'Reach the Kitakata platform', detail: 'The 13:52 train reaches Aizu-Wakamatsu at 14:08.' },
+      { time: '14:50', title: 'Reach Aizu-Wakamatsu bus bay 4', detail: 'Collect bags first. Haikara-san for Takinoyu leaves at 15:00.' }
     ],
     23: [
-      { time: '13:55', title: 'Buy the Ōya day pass', detail: 'The JR West Exit tourist office sells the pass. Reach bay 6 by 14:05.' },
-      { time: '14:05', title: 'Reach Utsunomiya West Exit bay 6', detail: 'The Ōya bus leaves at 14:20.' },
-      { time: '16:00', title: 'Last entry at the Ōya quarry' },
-      { time: '16:10', title: 'Last entry at Ōya Kannon' }
+      { time: '09:30', title: 'Morning baths close at Takinoyu' },
+      { time: '10:00', title: 'Standard checkout at Takinoyu', detail: 'Enjoy the room until your booked checkout time. The planned station bus is at 10:35.' },
+      { time: '13:06', title: 'Yamabiko 54 leaves Kōriyama', detail: 'Take it from platform 13 to keep time for Ōya. It requires a separate Shinkansen ticket.' },
+      { time: '14:20', title: 'Ōya bus from Utsunomiya West Exit bay 6', detail: 'If needed, the 14:55 bus still works for the quarry. Buy the pass only if you can make the trip.' },
+      { time: '16:00', title: 'Last entry at the Ōya quarry', detail: 'Visit Ōya Kannon only if there is time before its last entry at 16:10.' }
     ],
     24: [
       { time: '12:50', title: 'Reach the Tobu-Nikkō steam train platform', detail: 'SL Taiju Futara 72 departs at 13:03 for Kinugawa-Onsen.' },
@@ -100,13 +103,21 @@
   };
 
   const staffCards = {
-    21: {
+    19: {
+      id: 'ekitabi-staff-dialog',
+      title: 'Directions to the Ekitabi Desk',
+      activity: 'Aizu-Wakamatsu platform 2 to the Ekitabi Desk',
+      action: 'Show staff the directions question',
+      phrase: 'すみません。\nにばんせんから、えきたびですくまで どうやって いけば いいですか？\nじゅうにがつ はつかに つかう おおうちじゅくの わりびききっぷを かいたいです。',
+      meaning: 'Excuse me. How do I get from platform 2 to the Ekitabi Desk? I would like to buy the Ōuchi-juku discount pass for December 20.'
+    },
+    20: {
       id: 'tadami-staff-dialog',
       title: 'Tadami Line tickets',
-      activity: 'Buy the December 22 Tadami Line tickets',
-      action: 'Show staff the ticket request',
-      phrase: '12月22日の会津若松から会津宮下までと、会津宮下から会津若松までの片道切符を、それぞれ1枚お願いします。',
-      meaning: 'For Dec 22, one one-way ticket Aizu-Wakamatsu to Aizu-Miyashita and one in the reverse direction, please.'
+      activity: 'Buy Dec 21 Tadami Line tickets',
+      action: 'Show ticket request in Japanese',
+      phrase: 'すみません。じゅうにがつ にじゅういちにちに つかう ただみせんの きっぷを おねがいします。\nあいづわかまつから あいづみやしたまでの かたみちを いちまい。\nあいづみやしたから あいづわかまつまでの かたみちも いちまい おねがいします。\n\nどちらも じゅうにがつ にじゅういちにちに つかえますか？',
+      meaning: 'Excuse me. I’d like Tadami Line tickets for December 21. One one-way ticket from Aizu-Wakamatsu to Aizu-Miyashita, and one one-way ticket from Aizu-Miyashita to Aizu-Wakamatsu, please. Can I use both tickets on December 21?'
     },
     24: {
       id: 'nikko-staff-dialog',
@@ -158,43 +169,85 @@
     else container.prepend(card);
   }
 
-  function createStaffDialog(card) {
+  function createPhraseDialog(card) {
     const dialog = element('dialog', 'travel-staff-dialog');
     dialog.id = card.id;
     const title = element('h2', '', card.title);
     title.id = `${card.id}-title`;
     dialog.setAttribute('aria-labelledby', title.id);
-    const phrase = element('p', 'travel-staff-phrase', card.phrase);
+    const options = card.orders || [card];
+    const phrase = element('p', 'travel-staff-phrase', options[0].phrase);
     phrase.lang = 'ja';
-    const meaning = element('p', 'travel-aid-detail', card.meaning);
+    const meaning = element('p', 'travel-aid-detail', options[0].meaning);
+    dialog.append(title);
+
+    if (options.length > 1) {
+      const label = element('label', 'travel-option-label', 'Meal option');
+      const select = element('select', 'travel-option-select');
+      select.id = `${card.id}-option`;
+      label.htmlFor = select.id;
+      for (const [index, option] of options.entries()) {
+        const choice = element('option', '', option.label);
+        choice.value = index;
+        select.append(choice);
+      }
+      select.addEventListener('change', () => {
+        const selected = options[Number(select.value)];
+        phrase.textContent = selected.phrase;
+        meaning.textContent = selected.meaning;
+      });
+      dialog.append(label, select);
+    }
+
     const form = element('form', 'travel-staff-close');
     form.method = 'dialog';
     const close = element('button', 'travel-action', 'Close');
     close.type = 'submit';
-    close.autofocus = true;
+    if (card.orders) {
+      title.tabIndex = -1;
+      title.autofocus = true;
+    } else {
+      close.autofocus = true;
+    }
     form.append(close);
-    dialog.append(title, phrase, meaning, form);
+    dialog.append(phrase, meaning, form);
     document.body.append(dialog);
     return dialog;
   }
 
-  function staffButton(card, label) {
+  function phraseButton(card, label) {
     const button = element('button', 'travel-action', label);
     button.type = 'button';
     button.setAttribute('aria-haspopup', 'dialog');
     button.addEventListener('click', () => {
-      const dialog = document.getElementById(card.id) || createStaffDialog(card);
+      const dialog = document.getElementById(card.id) || createPhraseDialog(card);
       dialog.showModal();
     });
     return button;
   }
 
   function addStaffTools(panel, container, staffCard) {
-    container.append(staffButton(staffCard, 'Show station staff'));
+    container.append(phraseButton(staffCard, 'Show station staff'));
     const name = [...panel.querySelectorAll('.event h4')].find(heading => heading.textContent === staffCard.activity);
     const progress = name?.closest('.event').querySelector('.activity-progress');
     if (progress) {
-      const button = staffButton(staffCard, staffCard.action);
+      const button = phraseButton(staffCard, staffCard.action);
+      button.classList.add('travel-staff-inline');
+      progress.before(button);
+    }
+  }
+
+  function addOrderTools(section, timeline) {
+    for (const [index, event] of timeline.entries()) {
+      if (!event.orders?.length) continue;
+      const stopId = `${section.id}-stop-${index + 1}`;
+      const progress = document.getElementById(stopId)?.querySelector('.activity-progress');
+      if (!progress) continue;
+      const button = phraseButton({
+        id: `${stopId}-order`,
+        title: event.title,
+        orders: event.orders
+      }, 'Order in Japanese');
       button.classList.add('travel-staff-inline');
       progress.before(button);
     }
@@ -212,6 +265,7 @@
       container = element('div', 'travel-day-tools');
       header.append(container);
       if (staffCards[day]) addStaffTools(panel, container, staffCards[day]);
+      addOrderTools(panel, window.tripDays.find(entry => entry.day === day)?.timeline || []);
       if (day === 28) {
         const link = element('a', 'travel-action', 'Choose a Haneda route');
         link.href = '#haneda-route';
@@ -268,6 +322,8 @@
   }
 
   addAirportChooser();
+  const airportRoute = document.getElementById('haneda-route');
+  if (airportRoute) addOrderTools(airportRoute, window.tripHaneda || []);
   travelPanel();
   window.addEventListener('hashchange', travelPanel);
   document.addEventListener('visibilitychange', () => {
