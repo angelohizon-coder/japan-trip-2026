@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3ec">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="A day-by-day winter itinerary for Japan, December 17–29, 2026.">
+  <title>Japan in winter · December 2026</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./data/early.js"></script>
+  <script defer src="./data/mid.js"></script>
+  <script defer src="./data/late.js"></script>
+  <script defer src="./data/appendices.js"></script>
+  <script defer src="./data/resources.js"></script>
+  <script defer src="./data/gallery.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#itinerary">Skip to itinerary</a>
+  <header class="masthead wrap">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span> Japan in winter</a>
+    <a class="masthead-map" id="masthead-map" target="_blank" rel="noopener noreferrer">My Maps <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="site-title">
+      <div class="hero-inner wrap">
+        <p class="hero-date"><span aria-hidden="true"></span> December 17–29, 2026</p>
+        <h1 id="site-title">Japan<br>in winter.</h1>
+        <p class="hero-route">Tokyo · Aizu · Nikkō · Nasu</p>
+        <div class="hero-credit" id="hero-credit"></div>
+      </div>
+    </section>
+
+    <nav class="quick wrap" id="quick-links" aria-label="Trip quick links"></nav>
+
+    <div class="itinerary-layout wrap" id="itinerary">
+      <aside class="calendar" aria-label="Itinerary dates">
+        <p class="section-kicker">Itinerary</p>
+        <h2>December 2026</h2>
+        <nav class="date-list" id="date-list" aria-label="Choose a date"></nav>
+      </aside>
+      <div class="day-list" id="day-list">
+        <noscript><p>Enable JavaScript to use the date picker and read the itinerary.</p></noscript>
+      </div>
+    </div>
+
+    <section class="resources wrap" id="trip-resources" aria-labelledby="resources-title">
+      <p class="section-kicker">Trip planning</p>
+      <h2 id="resources-title">Trip resources</h2>
+      <nav class="resource-menu" id="resource-menu" aria-label="Trip resources"></nav>
+      <div id="resource-content"></div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer"><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+
+  <nav class="date-dock" aria-label="Itinerary date controls" id="date-dock" hidden>
+    <button type="button" id="previous-date" aria-label="Previous date">‹</button>
+    <label class="dock-select"><span class="sr-only">Choose an itinerary date</span><select id="date-select"></select></label>
+    <button type="button" id="next-date" aria-label="Next date">›</button>
+  </nav>
+</body>
+</html>
