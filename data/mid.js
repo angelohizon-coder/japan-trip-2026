@@ -3,33 +3,91 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 22,
     "title": "Tadami River Bridge and Higashiyama Onsen",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "06:08 Aizu-Wakamatsu P4 → Aizu-Miyashita. Take the 08:10 bus to Mishima-juku, the 12:57 train back to Aizu and the 15:00 green bus 383 to Takinoyu."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "First Tadami River Bridge viewpoint B, Futaba Shokudō, and the waterfall-view bath at Takinoyu."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Planned: reserve the ≈10:20 return bus in person at Mishima-juku by 09:00.",
-          "Conditional: confirm the kaiseki sitting and the Noh-stage projection at check-in. Room-only guests should arrange dinner before arrival."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "≈09:01 and ≈09:20 bridge crossings, 15:55 bath, 18:00 kaiseki at the assigned sitting, and 21:00 projection if confirmed."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "06:08–07:29",
+          "title": "Aizu-Wakamatsu → Aizu-Miyashita",
+          "detail": "JR Tadami 423D from platform 4."
+        },
+        {
+          "time": "08:10–08:15",
+          "title": "Town bus to Mishima-juku",
+          "detail": "Board at Aizu-Miyashita Ekimae. Book the ≈10:20 return bus at the roadside station."
+        },
+        {
+          "time": "12:57 · 15:00",
+          "title": "Aizu-Miyashita → Takinoyu",
+          "detail": "JR 428D reaches Aizu-Wakamatsu at 14:15. Green bus 383 leaves bay 4 at 15:00 and reaches Takinoyu-mae at 15:35."
+        }
+      ],
+      "timed": [
+        {
+          "time": "By 09:00",
+          "title": "Reserve the return bus",
+          "detail": "Request the ≈10:20 departure in person before climbing.",
+          "status": "Planned"
+        },
+        {
+          "time": "≈09:01 & ≈09:20",
+          "title": "Tadami bridge crossings",
+          "detail": "Watch from viewpoint B if the steps are safe.",
+          "status": "Conditional"
+        },
+        {
+          "time": "11:30",
+          "title": "Yakisoba ramen at Futaba"
+        },
+        {
+          "time": "15:55–16:35",
+          "title": "Waterfall-view bath"
+        },
+        {
+          "time": "18:00",
+          "title": "Takinoyu kaiseki",
+          "detail": "Use the assigned sitting once the inn confirms dinner.",
+          "status": "Conditional"
+        },
+        {
+          "time": "21:00",
+          "title": "Riverfront Noh projection",
+          "detail": "Confirm at check-in and reach the fourth-floor lounge by 20:50.",
+          "status": "Conditional"
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "Takinoyu ryokan",
+          "detail": "One night in Higashiyama Onsen."
+        },
+        {
+          "status": "Planned",
+          "title": "Mishima-juku return bus",
+          "detail": "Ask the counter by 09:00 for the ≈10:20 bus. Pay ¥500 cash aboard."
+        },
+        {
+          "status": "Conditional",
+          "title": "Kaiseki and Noh projection",
+          "detail": "Confirm both at check-in. If the room is booked without meals, arrange dinner before arrival."
+        }
+      ],
+      "stops": [
+        {
+          "title": "First Tadami River Bridge",
+          "detail": "Use viewpoint B if the trail is safe. If icy, view the gorge from the roadside station.",
+          "status": "Conditional"
+        },
+        {
+          "title": "Futaba Shokudō",
+          "detail": "Lunch near Aizu-Miyashita Station."
+        },
+        {
+          "title": "Takinoyu waterfall baths",
+          "detail": "Barley tea and soft-serve afterward, then the Kotemari lounge."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "04:55 wake · 05:15 breakfast",
@@ -742,32 +800,93 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 23,
     "title": "Utsunomiya and Ōya",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "07:46 bus to Aizu-Wakamatsu. 08:30 rail via Kōriyama, Shin-Shirakawa and Kuroiso to Utsunomiya at 12:40. Ōya bus 14:20 and return bus 16:36."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Ōya History Museum underground quarry, Ōya Kannon at Ōya-ji, and Aogen gyoza."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Planned: buy the ¥2,200 Ōya pass by 13:55. Aogen is a walk-in. Arrange inn breakfast at check-in if taking the later route."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "Quarry arrival ≈15:00–15:05, temple last admission 16:10, gyoza 17:45, and Miya Bridge lights 20:15–21:00."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "07:46–08:10",
+          "title": "Takinoyu-mae → Aizu-Wakamatsu",
+          "detail": "Red Akabe 387. If taking the inn breakfast, arrange it at check-in and use the 09:01 backup bus."
+        },
+        {
+          "time": "08:30–12:40",
+          "title": "Aizu-Wakamatsu → Utsunomiya",
+          "detail": "Board at platform 1. Change at Kōriyama, Shin-Shirakawa and Kuroiso. Arrive at platform 9."
+        },
+        {
+          "time": "14:20 · 16:36",
+          "title": "Ōya quarry buses",
+          "detail": "Board at Utsunomiya West Exit bay 6 at 14:20. Return from Ōya Kannon-mae at 16:36."
+        }
+      ],
+      "timed": [
+        {
+          "time": "13:40–13:55",
+          "title": "Buy the Ōya day pass",
+          "detail": "The ¥2,200 pass covers the bus, quarry and temple. Buy the Dec 26 Wakayama Farm pass at the same counter.",
+          "status": "Planned"
+        },
+        {
+          "time": "≈15:00–15:05",
+          "title": "Reach the underground quarry",
+          "detail": "Last entry is 16:00."
+        },
+        {
+          "time": "By 16:10",
+          "title": "Ōya Kannon last admission",
+          "detail": "Reach the citybound bus stop by 16:25."
+        },
+        {
+          "time": "17:45",
+          "title": "Aogen gyoza dinner",
+          "status": "Walk-in"
+        },
+        {
+          "time": "20:15–21:00",
+          "title": "Miya Bridge lights",
+          "detail": "Watch the free Tagawa display from the north sidewalk."
+        },
+        {
+          "time": "21:10–22:40",
+          "title": "Laundry and shower",
+          "detail": "Self-service laundry is on the hotel’s second floor."
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "Smile Hotel Utsunomiya",
+          "detail": "Bag drop after arriving at JR Utsunomiya. Check in after dinner."
+        },
+        {
+          "status": "Planned",
+          "title": "Ōya and Wakayama Farm passes",
+          "detail": "Buy at the JR West Exit tourist office by 13:55. The Ōya day pass costs ¥2,200 and the Wakayama Farm bus and entry pass costs ¥1,720."
+        },
+        {
+          "status": "Walk-in",
+          "title": "Aogen PASEO",
+          "detail": "Try Gyōtendō if the wait exceeds 20 minutes."
+        }
+      ],
+      "stops": [
+        {
+          "title": "Ōya History Museum",
+          "detail": "The underground quarry is the priority. The exhibit room is closed for repairs."
+        },
+        {
+          "title": "Ōya Kannon at Ōya-ji",
+          "detail": "Heiwa Kannon is the alternative."
+        },
+        {
+          "title": "Aogen PASEO",
+          "detail": "Scallion-miso gyoza at JR Utsunomiya."
+        },
+        {
+          "title": "Miya Bridge",
+          "detail": "The last night of the Tagawa lights is Dec 25."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "06:25 wake",
@@ -1724,33 +1843,87 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 24,
     "title": "Nikkō shrines and Christmas steam train",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "07:38 Utsunomiya P5 → 08:20 JR Nikkō P1. After the steam train, take the 15:06 Tobu local to Shimo-Imaichi, walk 15–20 min to JR Imaichi and take the 16:26 JR train to Utsunomiya at 17:02."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Tōshōgū and Shinkyō, Asaya Rest House for yuba ramen, and Hachiya Café in Kinugawa-Onsen."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Booked: SL Taiju Futara 72 from Tobu-Nikkō at 13:03 to Kinugawa-Onsen at 14:06. Stay aboard at Shimo-Imaichi, 13:20–13:30.",
-          "Reach the Tobu-Nikkō steam platform by 12:50. The reserved seat is ¥1,150. The separate paper base fare is ¥330 (¥1,480 total)."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "11:20 yuba ramen, 14:15–14:45 Hachiya Café and 19:30 Kamagawa lights. The 15:35–15:45 Christmas display at Shimo-Imaichi is optional."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "07:38–08:20",
+          "title": "Utsunomiya → JR Nikkō",
+          "detail": "JR Nikkō Line from platform 5 to platform 1. Take the 08:42 shrine bus from bay 1A."
+        },
+        {
+          "time": "13:03–14:06",
+          "title": "Tobu-Nikkō → Kinugawa-Onsen",
+          "detail": "Booked SL Taiju Futara 72. Stay aboard at Shimo-Imaichi from 13:20 to 13:30."
+        },
+        {
+          "time": "15:06 · 16:26",
+          "title": "Return via Shimo-Imaichi",
+          "detail": "Take the 15:06 Tobu local. Walk 15–20 min from Tobu Shimo-Imaichi to the separate JR Imaichi station. The 16:26 JR train reaches Utsunomiya at 17:02."
+        }
+      ],
+      "timed": [
+        {
+          "time": "11:20",
+          "title": "Yuba ramen at Asaya",
+          "status": "Walk-in"
+        },
+        {
+          "time": "By 12:50",
+          "title": "Tobu-Nikkō steam platform",
+          "detail": "Have your reservation ready."
+        },
+        {
+          "time": "13:03–14:06",
+          "title": "SL Taiju Futara 72",
+          "detail": "Stay aboard at Shimo-Imaichi, 13:20–13:30.",
+          "status": "Booked"
+        },
+        {
+          "time": "14:15–14:45",
+          "title": "Hachiya Café and restroom"
+        },
+        {
+          "time": "15:35–15:45",
+          "title": "Christmas photo display",
+          "detail": "Inside Shimo-Imaichi's ticket gates, 2F.",
+          "status": "Optional"
+        },
+        {
+          "time": "19:30",
+          "title": "Kamagawa lights walk"
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "SL Taiju Futara 72",
+          "detail": "¥1,150 reserved seat + ¥330 paper base fare = ¥1,480."
+        },
+        {
+          "status": "Planned",
+          "title": "Tōshōgū admission",
+          "detail": "Pay ¥1,600 cash at the shrine gate or redeem the advance voucher at group counter ⑦."
+        }
+      ],
+      "stops": [
+        {
+          "title": "Nikkō Tōshōgū",
+          "detail": "Prioritize the shrine if queues build."
+        },
+        {
+          "title": "Shinkyō and Asaya Rest House",
+          "detail": "Bridge visit followed by yuba ramen."
+        },
+        {
+          "title": "Hachiya Café",
+          "detail": "Coffee and baumkuchen in Kinugawa-Onsen."
+        },
+        {
+          "title": "Kamagawa, Orion-dōri and Banba Square",
+          "detail": "Follow the illuminated evening route."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "06:25 wake · 06:50 breakfast",
@@ -2658,32 +2831,92 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 25,
     "title": "Nasu Yumoto and Christmas yakiniku",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "07:38 Utsunomiya P9 → Kuroiso P1, then the 08:50 bus to Nasu Yumoto. Return at 13:43 (13:46 at Nakamachi) and take the 14:45 train to Utsunomiya at 15:38."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Nasu Onsen Shrine if paths are open, Shika no Yu or the Konbairo footbath, and Miya Bridge."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Booked: 17:45 Shichirinbo Utsunomiya Shukugō. Bring the dinner confirmation. Jinya is a walk-in."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "10:40 bath or footbath, 11:45 lunch, 16:15 station market, and the final Tagawa lights at 20:15–21:00."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "07:38–08:31",
+          "title": "Utsunomiya → Kuroiso",
+          "detail": "JR Utsunomiya Line from platform 9 to platform 1."
+        },
+        {
+          "time": "08:50–09:25",
+          "title": "Kuroiso → Nasu Yumoto",
+          "detail": "Kanto bus from the West Exit to the onsen terminus."
+        },
+        {
+          "time": "13:43 · 14:45",
+          "title": "Return via Kuroiso",
+          "detail": "Board at the terminus at 13:43 or Nakamachi at 13:46. The 14:45 JR train reaches Utsunomiya at 15:38."
+        }
+      ],
+      "timed": [
+        {
+          "time": "10:40–11:10",
+          "title": "Bath or footbath",
+          "detail": "Shika no Yu or Konbairo. If icy, stick to the terminus area.",
+          "status": "Optional"
+        },
+        {
+          "time": "11:45",
+          "title": "Ginger pork at Jinya",
+          "detail": "Café Madoka is the lunch backup.",
+          "status": "Walk-in"
+        },
+        {
+          "time": "16:15",
+          "title": "Eki no Ichiba food market",
+          "detail": "PASEO 1F."
+        },
+        {
+          "time": "17:45",
+          "title": "Christmas barbecue",
+          "detail": "Shichirinbo Utsunomiya Shukugō.",
+          "status": "Booked"
+        },
+        {
+          "time": "20:15–21:00",
+          "title": "Final Tagawa lights",
+          "detail": "Miya Bridge north sidewalk."
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "Shichirinbo Shukugō",
+          "detail": "17:45 dinner. Bring the confirmation."
+        },
+        {
+          "status": "Walk-in",
+          "title": "Jinya lunch",
+          "detail": "Ginger pork set at 11:45. Café Madoka is the backup."
+        },
+        {
+          "status": "Optional",
+          "title": "Shika no Yu bath",
+          "detail": "¥500 cash. Bring a towel."
+        }
+      ],
+      "stops": [
+        {
+          "title": "Nasu Onsen Shrine",
+          "detail": "Continue via Sesshō-seki if paths are open.",
+          "status": "Conditional"
+        },
+        {
+          "title": "Shika no Yu or Konbairo",
+          "detail": "Choose the bath or footbath depending on conditions.",
+          "status": "Optional"
+        },
+        {
+          "title": "Eki no Ichiba",
+          "detail": "Browse the food stalls at JR Utsunomiya."
+        },
+        {
+          "title": "Miya Bridge",
+          "detail": "Final night of the Tagawa river lights."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "06:25 wake · 06:50 breakfast",
@@ -3461,32 +3694,99 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 26,
     "title": "Wakayama bamboo forest and Ashikaga lights",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "08:25 bus 56 to Wakayama Farm. Take the 11:20 Tobu from Tobu-Utsunomiya and change at Shin-Tochigi and Tochigi for Ashikaga. Return at 19:50 from Flower Park via Oyama, reaching Utsunomiya at 21:13."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Wakayama bamboo grove, herring soba at Nakagawa, Dainichi Chaya, Bannaji and Ashikaga Flower Park. Ashikaga Gakkō is optional."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Planned: buy the ¥1,720 farm pass with the Ōya pass on Dec 23. Flower Park is ¥1,450 in advance at 7-Eleven or Lawson, or ¥1,500 at the gate. Meals are walk-ins."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "10:00–10:20 bamboo-cup matcha, 14:05 tea, 15:10–15:35 library exhibition, lights from ≈16:30 and 19:00 drones, weather permitting."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "08:25–08:49",
+          "title": "Utsunomiya → Wakayama Farm",
+          "detail": "Kanto bus 56 from JR West Exit bay 8."
+        },
+        {
+          "time": "11:20–12:42",
+          "title": "Tobu-Utsunomiya → JR Ashikaga",
+          "detail": "Change at Shin-Tochigi and Tochigi."
+        },
+        {
+          "time": "19:50–21:13",
+          "title": "Flower Park → Utsunomiya",
+          "detail": "Change trains at Oyama. The earlier return leaves Flower Park at 19:18."
+        }
+      ],
+      "timed": [
+        {
+          "time": "10:00–10:20",
+          "title": "Bamboo-cup matcha",
+          "detail": "Wakayama Farm tea house, ¥900."
+        },
+        {
+          "time": "13:00",
+          "title": "Herring soba at Nakagawa",
+          "status": "Walk-in"
+        },
+        {
+          "time": "14:05–14:30",
+          "title": "Dainichi Chaya tea break",
+          "detail": "Restroom available in the Bannaji temple grounds."
+        },
+        {
+          "time": "15:10–15:35",
+          "title": "Ashikaga Gakkō library exhibition",
+          "detail": "Japan in early Chinese texts.",
+          "status": "Optional"
+        },
+        {
+          "time": "≈16:30",
+          "title": "Flower Fantasy lights",
+          "detail": "Enter by the West Gate."
+        },
+        {
+          "time": "19:00",
+          "title": "Wisteria drone show",
+          "detail": "Find a spot by 18:50. Weather permitting.",
+          "status": "Conditional"
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Planned",
+          "title": "Wakayama Farm bus and entry pass",
+          "detail": "Buy for ¥1,720 with the Ōya day pass on Dec 23."
+        },
+        {
+          "status": "Planned",
+          "title": "Flower Park evening ticket",
+          "detail": "Pay ¥1,450 in advance at 7-Eleven or Lawson, or ¥1,500 at the gate."
+        },
+        {
+          "status": "Walk-in",
+          "title": "Nakagawa and Wisteria",
+          "detail": "Herring soba for lunch and a park dinner opposite the Flower Stage."
+        }
+      ],
+      "stops": [
+        {
+          "title": "Wakayama bamboo grove",
+          "detail": "Explore the grove before the matcha break."
+        },
+        {
+          "title": "Nakagawa and Dainichi Chaya",
+          "detail": "Herring soba followed by tea."
+        },
+        {
+          "title": "Bannaji temple",
+          "detail": "Visit the temple hall before the school."
+        },
+        {
+          "title": "Ashikaga Gakkō",
+          "detail": "Historic school and library exhibition.",
+          "status": "Optional"
+        },
+        {
+          "title": "Ashikaga Flower Park",
+          "detail": "Illuminated wisteria and the weather-dependent drone show."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "06:30 wake · 07:00 breakfast",

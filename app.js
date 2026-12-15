@@ -6,6 +6,8 @@ const dateList = document.querySelector('#date-list');
 const dateSelect = document.querySelector('#date-select');
 const previousDate = document.querySelector('#previous-date');
 const nextDate = document.querySelector('#next-date');
+const tripMenu = document.querySelector('#trip-menu');
+const menuStop = document.querySelector('#menu-stop');
 const dayPanels = new Map();
 const dateAnchors = new Map();
 const progressControls = new Map();
@@ -66,7 +68,7 @@ function addLinks(parent, links) {
 }
 
 function statusBadge(status) {
-  return element('span', `status status-${status.toLowerCase()}`, status);
+  return element('span', `status status-${status.toLowerCase().replaceAll(' ', '-')}`, status);
 }
 
 function notePanel(note) {
@@ -95,6 +97,7 @@ function addCredit(parent, photo) {
 function addGallery(panel, photos) {
   if (!photos?.length) return;
   const gallery = element('section', 'day-section');
+  gallery.id = `${panel.id}-photos`;
   gallery.append(element('h3', '', 'Photos'));
   const grid = element('div', 'gallery');
   for (const photo of photos) {
@@ -119,10 +122,24 @@ function addGallery(panel, photos) {
   panel.append(gallery);
 }
 
+function activityKey(event, day) {
+  const nextDay = day === 28 && /^≈?00:\d{2}/.test(event.time) && days.find(entry => entry.day === 29)?.timeline.some(item =>
+    item.time === event.time && item.title === event.title);
+  return JSON.stringify([nextDay ? 29 : day, event.time, event.title]);
+}
+
 function readProgress() {
   try {
     const stored = JSON.parse(localStorage.getItem(progressStorage));
-    return new Map(Object.entries(stored || {}).filter(([, state]) => state === 'done' || state === 'skipped'));
+    const progress = new Map(Object.entries(stored || {}).filter(([, state]) => state === 'done' || state === 'skipped'));
+    for (const event of days.find(day => day.day === 29)?.timeline || []) {
+      const previousKey = JSON.stringify([28, event.time, event.title]);
+      const currentKey = activityKey(event, 28);
+      if (previousKey === currentKey || !progress.has(previousKey)) continue;
+      if (!progress.has(currentKey)) progress.set(currentKey, progress.get(previousKey));
+      progress.delete(previousKey);
+    }
+    return progress;
   } catch {
     return new Map();
   }
@@ -134,14 +151,13 @@ function showProgress(control, state) {
   control.skipped.setAttribute('aria-pressed', String(state === 'skipped'));
 }
 
-function addProgress(card, event, activityDay) {
-  const key = JSON.stringify([activityDay, event.time, event.title]);
+function addProgress(card, event, key, updateToolbar) {
   const group = element('div', 'activity-progress');
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', `Progress for ${event.title}`);
   const done = element('button', 'progress-button', 'Done');
   const skipped = element('button', 'progress-button', 'Skipped');
-  const control = { card, done, skipped };
+  const control = { card, done, skipped, updateToolbar };
   const controls = progressControls.get(key) || [];
   controls.push(control);
   progressControls.set(key, controls);
@@ -156,6 +172,7 @@ function addProgress(card, event, activityDay) {
       if (next) activityProgress.set(key, next);
       else activityProgress.delete(key);
       for (const matching of controls) showProgress(matching, next);
+      for (const update of new Set(controls.map(matching => matching.updateToolbar))) update();
       try {
         localStorage.setItem(progressStorage, JSON.stringify(Object.fromEntries(activityProgress)));
       } catch {
@@ -169,22 +186,153 @@ function addProgress(card, event, activityDay) {
   card.append(group);
 }
 
+function jumpToStop(id) {
+  const card = document.getElementById(id);
+  const hash = `#${id}`;
+  if (window.location.hash !== hash) window.location.hash = hash;
+  card.scrollIntoView({ block: 'start' });
+  card.focus({ preventScroll: true });
+}
+
+function timelineToolbar(stops, id) {
+  const toolbar = element('div', 'timeline-toolbar');
+  const jump = element('div', 'timeline-jump');
+  const label = element('label', '', 'Jump to a stop');
+  const select = element('select');
+  select.id = `${id}-stop-picker`;
+  label.htmlFor = select.id;
+  const prompt = element('option', '', 'Choose a stop');
+  prompt.value = '';
+  select.append(prompt);
+  for (const { event, stopId } of stops) {
+    const option = element('option', '', `${event.time} · ${event.title}`);
+    option.value = stopId;
+    select.append(option);
+  }
+  select.addEventListener('change', () => {
+    const stopId = select.value;
+    if (!stopId) return;
+    select.value = '';
+    jumpToStop(stopId);
+  });
+  jump.append(label, select);
+
+  const progress = element('div', 'timeline-progress');
+  const count = element('p', 'timeline-count');
+  count.setAttribute('role', 'status');
+  const firstUnmarked = element('button', 'timeline-first-unmarked', 'First unmarked');
+  firstUnmarked.type = 'button';
+  firstUnmarked.addEventListener('click', () => {
+    const stop = stops.find(({ key }) => !activityProgress.has(key));
+    if (stop) jumpToStop(stop.stopId);
+  });
+
+  function update() {
+    const done = stops.filter(({ key }) => activityProgress.get(key) === 'done').length;
+    const skipped = stops.filter(({ key }) => activityProgress.get(key) === 'skipped').length;
+    count.textContent = `${done} done · ${skipped} skipped · ${stops.length} stops`;
+    firstUnmarked.disabled = done + skipped === stops.length;
+  }
+
+  progress.append(count, firstUnmarked);
+  toolbar.append(jump, progress);
+  update();
+  return { toolbar, update };
+}
+
 function eventList(timeline, id, activityDay) {
+  const stops = timeline.map((event, index) => ({
+    event,
+    key: activityKey(event, activityDay),
+    stopId: `${id}-stop-${index + 1}`
+  }));
+  const { toolbar, update } = timelineToolbar(stops, id);
   const events = element('ol', 'timeline');
-  for (const [eventIndex, event] of timeline.entries()) {
+  for (const { event, key, stopId } of stops) {
     const card = element('li', 'event');
-    card.id = `${id}-stop-${eventIndex + 1}`;
+    card.id = stopId;
+    card.tabIndex = -1;
     const meta = element('div', 'event-meta');
     meta.append(element('span', 'event-time', event.time));
     if (event.mode) meta.append(element('span', 'event-mode', event.mode));
     if (event.status) meta.append(statusBadge(event.status));
     card.append(meta, element('h4', '', event.title));
-    addList(card, event.details, 'event-details');
+    addList(card, displayDetails(event), 'event-details');
     addLinks(card, event.links);
-    addProgress(card, event, activityDay);
+    addProgress(card, event, key, update);
     events.append(card);
   }
-  return events;
+  const section = document.createDocumentFragment();
+  section.append(toolbar, events);
+  return section;
+}
+
+function displayDetails(event) {
+  const linkLabels = new Set((event.links || []).map(link => link.label));
+  return (event.details || []).map(text => {
+    // The itinerary sometimes appends a list of link captions after the last sentence.
+    const end = text.lastIndexOf('. ');
+    if (end >= 0 && text.slice(end + 2).split(/\s*·\s*/).every(label => linkLabels.has(label))) {
+      text = text.slice(0, end + 1);
+    }
+    if (text === event.title || text === event.title + '.') return '';
+    return text.startsWith(event.title + '. ') ? text.slice(event.title.length + 2) : text;
+  }).filter(Boolean);
+}
+
+function glanceCard(title, type, entries) {
+  const card = element('div', `glance-card glance-${type}`);
+  card.append(element('h4', '', title));
+  const list = element('ul', 'glance-list');
+  for (const entry of entries) {
+    const row = element('li', 'glance-row');
+    if (type === 'route') {
+      const heading = [
+        element('span', 'glance-time', entry.time),
+        element('span', 'glance-title', entry.title)
+      ];
+      if (entry.detail) {
+        const leg = element('details', 'glance-leg');
+        const summary = element('summary', 'glance-leg-heading');
+        summary.append(...heading);
+        leg.append(summary, element('p', 'glance-detail', entry.detail));
+        row.append(leg);
+      } else {
+        const summary = element('div', 'glance-leg-heading');
+        summary.append(...heading);
+        row.append(summary);
+      }
+      list.append(row);
+      continue;
+    }
+    const copy = element('div', 'glance-copy');
+    if (entry.time) row.append(element('span', 'glance-time', entry.time));
+    copy.append(element('span', 'glance-title', entry.title));
+    if (entry.status) copy.append(statusBadge(entry.status));
+    if (entry.detail) copy.append(element('p', 'glance-detail', entry.detail));
+    row.append(copy);
+    list.append(row);
+  }
+  card.append(list);
+  return card;
+}
+
+function atAGlance(day, id) {
+  const section = element('section', 'day-section day-glance');
+  section.id = `${id}-glance`;
+  section.append(element('h3', '', 'At a glance'));
+  const grid = element('div', 'glance-grid');
+  grid.append(
+    glanceCard('Main route', 'route', day.glance.route),
+    glanceCard('Key times', 'timed', day.glance.timed),
+    glanceCard('Reservations', 'reservations', day.glance.reservations),
+    glanceCard('Must-visit stops', 'stops', day.glance.stops)
+  );
+  section.append(grid);
+  const timelineLink = element('a', 'glance-timeline-link', 'Full timeline ↓');
+  timelineLink.href = `#${id}-timeline`;
+  section.append(timelineLink);
+  return section;
 }
 
 function itineraryPanel(day, index) {
@@ -201,7 +349,9 @@ function itineraryPanel(day, index) {
   header.append(title);
   const jump = element('nav', 'day-jumps');
   jump.setAttribute('aria-label', 'On this day');
-  for (const [part, label] of [['glance', 'At a glance'], ['timeline', 'Timeline'], ['notes', 'Notes']]) {
+  const shortcuts = [['glance', 'At a glance'], ['timeline', 'Timeline'], ['notes', 'Notes']];
+  if (window.tripGalleries?.[day.day]?.length) shortcuts.push(['photos', 'Photos']);
+  for (const [part, label] of shortcuts) {
     const anchor = element('a', '', label);
     anchor.href = `#${id}-${part}`;
     jump.append(anchor);
@@ -209,19 +359,7 @@ function itineraryPanel(day, index) {
   header.append(jump);
   panel.append(header);
 
-  const glance = element('section', 'day-section');
-  glance.id = `${id}-glance`;
-  glance.append(element('h3', '', 'At a glance'));
-  const glanceGrid = element('div', 'glance-grid');
-  for (const group of day.glance) {
-    const box = element('div', 'glance-card');
-    box.append(element('h4', '', group.label));
-    addList(box, group.items, 'plain-list');
-    addLinks(box, group.links);
-    glanceGrid.append(box);
-  }
-  glance.append(glanceGrid);
-  panel.append(glance);
+  panel.append(atAGlance(day, id));
 
   const timeline = element('section', 'day-section');
   timeline.id = `${id}-timeline`;
@@ -240,29 +378,38 @@ function itineraryPanel(day, index) {
 }
 
 function setDate(day) {
+  const index = days.findIndex(entry => entry.day === day);
+  if (index < 0) return;
+  if (!dayPanels.has(day)) {
+    const panel = itineraryPanel(days[index], index);
+    dayList.append(panel);
+    dayPanels.set(day, panel);
+  }
+  if (selected !== day) dayPanels.get(selected)?.setAttribute('hidden', '');
   selected = day;
-  for (const [number, panel] of dayPanels) {
-    panel.hidden = number !== day;
-    const anchor = dateAnchors.get(number);
+  dayPanels.get(day).hidden = false;
+  for (const [number, anchor] of dateAnchors) {
     if (number === day) anchor.setAttribute('aria-current', 'date');
     else anchor.removeAttribute('aria-current');
   }
-  const index = days.findIndex(entry => entry.day === day);
   dateSelect.value = String(day);
   previousDate.disabled = index <= 0;
   nextDate.disabled = index < 0 || index >= days.length - 1;
 }
 
 function applyHash() {
+  if (tripMenu.open) tripMenu.close();
   const hash = window.location.hash.slice(1);
   const match = /^dec-(\d{2})(?:-|$)/.exec(hash);
   const day = match ? Number(match[1]) : null;
-  if (dayPanels.has(day)) {
+  if (dateAnchors.has(day)) {
     setDate(day);
     const target = document.getElementById(hash) || dayPanels.get(day);
     target.scrollIntoView({ block: 'start' });
-  } else if (hash) {
-    document.getElementById(hash)?.scrollIntoView({ block: 'start' });
+  } else {
+    if (/^haneda-route($|-stop-)/.test(hash)) setDate(28);
+    else if (!hash || !dayPanels.size) setDate(days[0].day);
+    if (hash) document.getElementById(hash)?.scrollIntoView({ block: 'start' });
   }
 }
 
@@ -278,10 +425,7 @@ function switchDate(direction) {
   if (next) chooseDate(next.day);
 }
 
-for (const [index, day] of days.entries()) {
-  const panel = itineraryPanel(day, index);
-  dayPanels.set(day.day, panel);
-  dayList.append(panel);
+for (const day of days) {
   const anchor = element('a', 'date-chip');
   anchor.href = `#dec-${day.day}`;
   const weekday = tripDate(day.day, 'short').split(',')[0];
@@ -308,12 +452,51 @@ for (const [label, hash, icon] of [['Bookings', 'bookings', '✓'], ['Budget', '
 const quickMap = externalLink('Google My Maps ↗', mapViewer, 'quick-link quick-map');
 quick.append(quickMap);
 
+function openTripMenu() {
+  const panel = dayPanels.get(selected);
+  document.querySelector('#menu-date').textContent = tripDate(selected);
+  const sectionLinks = [...panel.querySelectorAll('.day-jumps a')];
+  document.querySelector('#menu-day-links').replaceChildren(...sectionLinks.map(link => link.cloneNode(true)));
+  const airportRoute = /^#haneda-route($|-stop-)/.test(location.hash);
+  const section = airportRoute ? document.querySelector('#haneda-route') : panel;
+  document.querySelector('label[for="menu-stop"]').textContent = airportRoute ? 'Jump to an airport stop' : 'Jump to a stop';
+  const sourceOptions = section.querySelector('.timeline-jump select').options;
+  menuStop.replaceChildren(...Array.from(sourceOptions, option => option.cloneNode(true)));
+  const cards = [...section.querySelectorAll('.event')];
+  const remaining = cards.find(card => !card.dataset.progress);
+  if (remaining && cards.some(card => card.dataset.progress)) {
+    const resume = element('option', '', `First unmarked · ${remaining.querySelector('h4').textContent}`);
+    resume.value = remaining.id;
+    menuStop.add(resume, 1);
+  }
+  tripMenu.showModal();
+}
+
+document.querySelector('#open-trip-menu').addEventListener('click', openTripMenu);
+document.querySelector('#close-trip-menu').addEventListener('click', () => tripMenu.close());
+tripMenu.addEventListener('click', event => {
+  if (event.target.closest('a')) tripMenu.close();
+  else if (event.target === tripMenu) {
+    const box = tripMenu.getBoundingClientRect();
+    if (event.clientY < box.top || event.clientY > box.bottom || event.clientX < box.left || event.clientX > box.right) tripMenu.close();
+  }
+});
+menuStop.addEventListener('change', () => {
+  if (!menuStop.value) return;
+  tripMenu.close();
+  jumpToStop(menuStop.value);
+});
+window.matchMedia('(min-width: 900px)').addEventListener('change', event => {
+  if (event.matches && tripMenu.open) tripMenu.close();
+});
+
 const resourceMenu = document.querySelector('#resource-menu');
 const resourceContent = document.querySelector('#resource-content');
 for (const resource of resources) {
   const anchor = element('a', '', resource.title);
   anchor.href = `#${resource.id}`;
   resourceMenu.append(anchor);
+  document.querySelector('#menu-resources').append(anchor.cloneNode(true));
   const section = element('section', 'resource-section');
   section.id = resource.id;
   section.append(element('h3', '', resource.title));
@@ -328,6 +511,7 @@ for (const resource of resources) {
   if (resource.timeline?.length) section.append(eventList(resource.timeline, resource.id, 28));
   resourceContent.append(section);
 }
+document.querySelector('#menu-resources').append(externalLink('Google My Maps ↗', mapViewer));
 
 const hero = window.tripHero;
 if (hero) {
@@ -336,7 +520,7 @@ if (hero) {
 }
 
 if (days.length) {
-  setDate(selected);
+  document.documentElement.classList.add('trip-ready');
   dateSelect.addEventListener('change', () => chooseDate(Number(dateSelect.value)));
   previousDate.addEventListener('click', () => switchDate(-1));
   nextDate.addEventListener('click', () => switchDate(1));

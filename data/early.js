@@ -2,32 +2,67 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 17,
     "title": "Manila to Tokyo",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "Philippine Airlines PR422 leaves Manila T1 at 09:05 PHT and lands at Haneda T3 at 14:10 JST. Aim for the 16:40 direct Keikyu train from platform 2 to Nihombashi, arriving at 17:17."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Takashimaya New Building 5F for collagen tea, Pokémon Center Tokyo DX, Tamai Honten for grilled anago and COREDO Ōyane Plaza."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Booked · PR422 and Kayabacho Tsukushi Hotel (Dec 17–19). Dinner is a walk-in."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "08:05 PHT bag-drop cutoff, 08:50 PHT gate closure, approximately 19:00 JST dinner and 20:15 JST lights."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "09:05 PHT → 14:10 JST",
+          "title": "PR422 to Haneda",
+          "detail": "Manila NAIA Terminal 1 to Haneda Terminal 3."
+        },
+        {
+          "time": "16:40 → 17:17 JST",
+          "title": "Keikyu to Nihombashi",
+          "detail": "Aim for the direct service from Haneda T3 platform 2."
+        }
+      ],
+      "timed": [
+        {
+          "time": "08:05 PHT",
+          "title": "Bag-drop cutoff"
+        },
+        {
+          "time": "08:50 PHT",
+          "title": "PR422 gate closes"
+        },
+        {
+          "time": "≈19:00 JST",
+          "title": "Grilled anago at Tamai",
+          "status": "Walk-in"
+        },
+        {
+          "time": "≈20:15 JST",
+          "title": "COREDO Christmas lights"
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "Philippine Airlines PR422"
+        },
+        {
+          "status": "Booked",
+          "title": "Kayabacho Tsukushi Hotel",
+          "detail": "Dec 17–19."
+        }
+      ],
+      "stops": [
+        {
+          "title": "Takashimaya New Building 5F",
+          "detail": "Collagen tea at Esthe Pro Labo."
+        },
+        {
+          "title": "Pokémon Center Tokyo DX"
+        },
+        {
+          "title": "Tamai Honten",
+          "detail": "Grilled anago."
+        },
+        {
+          "title": "COREDO Ōyane Plaza",
+          "detail": "Christmas tree and lights."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "Dec 16, 09:05 PHT",
@@ -563,32 +598,75 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 18,
     "title": "Yokohama waterfront and Chinatown",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "09:38 JR from Tokyo platform 6 to Kannai platform 1 (≈10:25). Return at 20:15 from Ishikawachō platform 2 to Tokyo platform 3 (≈21:04)."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Yamashita Park, Chinatown, Hikawa Maru, BOOKOFF PLUS, CUPNOODLES Museum and the Ōsanbashi rooftop."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Booked · My CUPNOODLES Factory workshop at 16:30 and Kayabacho Tsukushi Hotel. Hikawa Maru is ¥300 cash at the ship."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "12:45 Hikawa Maru, 14:05 BOOKOFF PLUS, 15:40 ticket pickup, 16:30 workshop and 18:30–18:35 YORUNOYO."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "09:38 → ≈10:25",
+          "title": "Tokyo to Kannai",
+          "detail": "JR from Tokyo platform 6 to Kannai platform 1."
+        },
+        {
+          "time": "20:15 → ≈21:04",
+          "title": "Ishikawachō to Tokyo",
+          "detail": "JR from Ishikawachō platform 2 to Tokyo platform 3."
+        }
+      ],
+      "timed": [
+        {
+          "time": "12:45",
+          "title": "Hikawa Maru",
+          "detail": "¥300 cash at the ship."
+        },
+        {
+          "time": "14:05",
+          "title": "BOOKOFF PLUS",
+          "detail": "Used manga on 4F."
+        },
+        {
+          "time": "15:40",
+          "title": "Workshop ticket pickup",
+          "detail": "Museum kiosk on 1F."
+        },
+        {
+          "time": "16:30",
+          "title": "My CUPNOODLES Factory",
+          "status": "Booked"
+        },
+        {
+          "time": "18:30–18:35",
+          "title": "YORUNOYO",
+          "detail": "Watch from the Ōsanbashi rooftop."
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "My CUPNOODLES Factory",
+          "detail": "Present the workshop voucher on 3F by 16:30."
+        },
+        {
+          "status": "Booked",
+          "title": "Kayabacho Tsukushi Hotel"
+        }
+      ],
+      "stops": [
+        {
+          "title": "Yamashita Park and Hikawa Maru"
+        },
+        {
+          "title": "Yokohama Chinatown"
+        },
+        {
+          "title": "BOOKOFF PLUS Isezaki Mall"
+        },
+        {
+          "title": "CUPNOODLES Museum"
+        },
+        {
+          "title": "Ōsanbashi rooftop"
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "06:30 wake · 07:00 breakfast",
@@ -1242,32 +1320,81 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 19,
     "title": "Tokyo to Aizu-Wakamatsu",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "08:07 booked Shinkansen from Tokyo platform 22 to Kōriyama platform 12 (09:31). Change to the 10:15 Rapid Aizu 1 from platform 1 (Aizu-Wakamatsu platform 2 at 11:21). Akabe 385 at 12:45 and 13:50."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "JR Ekitabi Desk for the Ōuchi-juku pass, Sazaedō, Tsuruga Castle, Nanokamachi-dōri and Machinaka Light-Up."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Booked · 08:07 Yamabiko 127 / Tsubasa 127, 18:00 Shibukawa Donya and Aizu-Wakamatsu Washington Hotel. Arrange both Dec 20 shuttles by today."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "12:00 station ramen, 13:00 Sazaedō, 14:25–14:45 castle crafts, 16:10 Eki Café and 18:00 dinner."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "08:07 → 09:31",
+          "title": "Shinkansen to Kōriyama",
+          "detail": "Tokyo platform 22 to Kōriyama platform 12."
+        },
+        {
+          "time": "10:15 → 11:21",
+          "title": "Rapid Aizu 1",
+          "detail": "Kōriyama platform 1 to Aizu-Wakamatsu platform 2."
+        },
+        {
+          "time": "12:45 and 13:50",
+          "title": "Akabe 385",
+          "detail": "From JR bay 4 to Iimoriyama-shita, then to Tsurugajō Iriguchi."
+        }
+      ],
+      "timed": [
+        {
+          "time": "12:00",
+          "title": "Aizu Yamajio ramen"
+        },
+        {
+          "time": "13:00",
+          "title": "Sazaedō"
+        },
+        {
+          "time": "14:25–14:45",
+          "title": "Tsuruga Castle winter crafts"
+        },
+        {
+          "time": "16:10",
+          "title": "Eki Café"
+        },
+        {
+          "time": "18:00",
+          "title": "Shibukawa Donya dinner",
+          "status": "Booked"
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "Yamabiko 127 / Tsubasa 127",
+          "detail": "Depart Tokyo at 08:07."
+        },
+        {
+          "status": "Booked",
+          "title": "Shibukawa Donya and Washington Hotel",
+          "detail": "Arrive at dinner by 17:50."
+        },
+        {
+          "status": "Planned",
+          "title": "Ōuchi-juku pass and both shuttles",
+          "detail": "Get the ¥2,200 pass by 17:00 and arrange both Dec 20 shuttles by today."
+        }
+      ],
+      "stops": [
+        {
+          "title": "JR Ekitabi Desk",
+          "detail": "Ōuchi-juku pass."
+        },
+        {
+          "title": "Sazaedō double-helix hall"
+        },
+        {
+          "title": "Tsuruga Castle"
+        },
+        {
+          "title": "Nanokamachi-dōri",
+          "detail": "Machinaka Light-Up after dinner."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "05:30 wake · 06:20 breakfast",
@@ -1894,32 +2021,75 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 20,
     "title": "Ōuchi-juku",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "09:02 Aizu-Wakamatsu platform 5 to Yunokami Onsen, 10:30 Saruyugō to Ōuchi-juku and 12:35 shuttle back. Take the 13:30 Relay 113 to Aizu-Wakamatsu (14:08)."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Ōuchi-juku’s thatched main street, Misawaya for scallion soba, Fukunishi Honten and Pâtisserie Ar."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Booked · Aizu-Wakamatsu Washington Hotel. Planned · The 10:30 and 12:35 shuttles must be reserved separately by Dec 19. Dinner is a walk-in."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "11:00 soba, 14:40 Four Seasons scrolls on the final day, 15:45 apple tart break and 18:00 sauce katsudon."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "09:02 → 09:41",
+          "title": "Relay 128 to Yunokami Onsen",
+          "detail": "Aizu-Wakamatsu platform 5."
+        },
+        {
+          "time": "10:30 and 12:35",
+          "title": "Saruyugō shuttles",
+          "detail": "Yunokami Onsen to Ōuchi-juku, then back to the station."
+        },
+        {
+          "time": "13:30 → 14:08",
+          "title": "Relay 113 to Aizu-Wakamatsu"
+        }
+      ],
+      "timed": [
+        {
+          "time": "11:00",
+          "title": "Misawaya scallion soba",
+          "status": "Walk-in"
+        },
+        {
+          "time": "14:40",
+          "title": "Four Seasons scrolls",
+          "detail": "Final day at Fukunishi Honten."
+        },
+        {
+          "time": "15:45",
+          "title": "Pâtisserie Ar.",
+          "detail": "Apple tart while available."
+        },
+        {
+          "time": "18:00",
+          "title": "Marumo sauce katsudon",
+          "status": "Walk-in"
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Booked",
+          "title": "Aizu-Wakamatsu Washington Hotel"
+        },
+        {
+          "status": "Planned",
+          "title": "10:30 and 12:35 shuttle seats",
+          "detail": "Reserve each departure separately by Dec 19."
+        }
+      ],
+      "stops": [
+        {
+          "title": "Ōuchi-juku",
+          "detail": "Thatched main street."
+        },
+        {
+          "title": "Misawaya",
+          "detail": "Scallion soba."
+        },
+        {
+          "title": "Fukunishi Honten",
+          "detail": "Four Seasons scrolls."
+        },
+        {
+          "title": "Pâtisserie Ar.",
+          "detail": "Apple tart break."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "06:30 wake · 07:00 breakfast",
@@ -2546,32 +2716,83 @@ window.tripDays = (window.tripDays || []).concat([
   {
     "day": 21,
     "title": "Kitakata",
-    "glance": [
-      {
-        "label": "Main commute",
-        "items": [
-          "08:14 Aizu-Wakamatsu platform 3 to Kitakata (08:30). Return 13:52 to Aizu-Wakamatsu platform 2 (14:08)."
-        ]
-      },
-      {
-        "label": "Must-visit stops",
-        "items": [
-          "Kura no Sato, Wakaki Shoten soy sauce, Kikusui soba, Aizu Peanuts Mart and Mamma-ja farmers market."
-        ]
-      },
-      {
-        "label": "Reservations",
-        "items": [
-          "Booked · 18:00 Tsuru Ga Aizu Honten and Aizu-Wakamatsu Washington Hotel. Planned · Buy two dated one-way Tadami Line tickets for Dec 22 (¥1,820 total)."
-        ]
-      },
-      {
-        "label": "Timed events",
-        "items": [
-          "09:45 Kura no Sato, optional 10:25–10:50 Hasegawa prints, 11:45 soba, 14:10–14:25 Tadami tickets, 14:50 café and 18:00 dinner (arrive by 17:50)."
-        ]
-      }
-    ],
+    "glance": {
+      "route": [
+        {
+          "time": "08:14 → 08:30",
+          "title": "Aizu-Wakamatsu to Kitakata",
+          "detail": "Depart from platform 3."
+        },
+        {
+          "time": "13:52 → 14:08",
+          "title": "Kitakata to Aizu-Wakamatsu",
+          "detail": "Arrive on platform 2 before the Tadami ticket purchase."
+        }
+      ],
+      "timed": [
+        {
+          "time": "09:45",
+          "title": "Kura no Sato storehouses"
+        },
+        {
+          "time": "10:25–10:50",
+          "title": "Yūichi Hasegawa prints",
+          "status": "Optional"
+        },
+        {
+          "time": "11:45",
+          "title": "Kikusui soba"
+        },
+        {
+          "time": "14:10–14:25",
+          "title": "Buy Dec 22 Tadami tickets",
+          "detail": "Aizu-Wakamatsu JR counter after the 14:08 arrival."
+        },
+        {
+          "time": "14:50",
+          "title": "Terminal Café"
+        },
+        {
+          "time": "18:00",
+          "title": "Tsuru Ga dinner",
+          "detail": "Arrive by 17:50.",
+          "status": "Booked"
+        }
+      ],
+      "reservations": [
+        {
+          "status": "Planned",
+          "title": "Two dated one-way Tadami tickets",
+          "detail": "Buy on Dec 21 for Dec 22 between Aizu-Wakamatsu and Aizu-Miyashita, one ticket each way. ¥910 each, ¥1,820 total. Both trains are unreserved. Check both tickets show Dec 22."
+        },
+        {
+          "status": "Booked",
+          "title": "Tsuru Ga Aizu Honten and Washington Hotel",
+          "detail": "Dinner at 18:00."
+        }
+      ],
+      "stops": [
+        {
+          "title": "Kura no Sato"
+        },
+        {
+          "title": "Wakaki Shoten",
+          "detail": "Barrel-aged soy sauce."
+        },
+        {
+          "title": "Kikusui",
+          "detail": "Hand-cut soba."
+        },
+        {
+          "title": "Aizu Peanuts Mart",
+          "detail": "Local peanut sweets."
+        },
+        {
+          "title": "Mamma-ja farmers market",
+          "detail": "Winter produce."
+        }
+      ]
+    },
     "timeline": [
       {
         "time": "06:30 wake · 07:00 breakfast",

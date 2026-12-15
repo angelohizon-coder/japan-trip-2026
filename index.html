@@ -7,14 +7,14 @@
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="A day-by-day winter itinerary for Japan, December 17–29, 2026.">
   <title>Japan in winter · December 2026</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./data/early.js"></script>
-  <script defer src="./data/mid.js"></script>
-  <script defer src="./data/late.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=2">
+  <script defer src="./data/early.js?v=2"></script>
+  <script defer src="./data/mid.js?v=2"></script>
+  <script defer src="./data/late.js?v=2"></script>
   <script defer src="./data/appendices.js"></script>
   <script defer src="./data/resources.js"></script>
   <script defer src="./data/gallery.js"></script>
-  <script defer src="./app.js"></script>
+  <script defer src="./app.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#itinerary">Skip to itinerary</a>
@@ -27,7 +27,7 @@
     <section class="hero" aria-labelledby="site-title">
       <div class="hero-inner wrap">
         <p class="hero-date"><span aria-hidden="true"></span> December 17–29, 2026</p>
-        <h1 id="site-title">Japan<br>in winter.</h1>
+        <h1 id="site-title">Japan<span> in winter.</span></h1>
         <p class="hero-route">Tokyo · Aizu · Nikkō · Nasu</p>
         <div class="hero-credit" id="hero-credit"></div>
       </div>
@@ -60,6 +60,22 @@
     <button type="button" id="previous-date" aria-label="Previous date">‹</button>
     <label class="dock-select"><span class="sr-only">Choose an itinerary date</span><select id="date-select"></select></label>
     <button type="button" id="next-date" aria-label="Next date">›</button>
+    <button type="button" class="dock-menu" id="open-trip-menu" aria-haspopup="dialog" aria-controls="trip-menu"><span aria-hidden="true">☰</span> Menu</button>
   </nav>
+
+  <dialog id="trip-menu" class="trip-menu" aria-labelledby="trip-menu-title">
+    <header class="menu-heading">
+      <h2 id="trip-menu-title">Trip menu</h2>
+      <button type="button" id="close-trip-menu" autofocus>Close</button>
+    </header>
+    <div class="menu-content">
+      <h3 id="menu-date"></h3>
+      <nav id="menu-day-links" class="menu-grid" aria-labelledby="menu-date"></nav>
+      <label class="menu-stop-label" for="menu-stop">Jump to a stop</label>
+      <select id="menu-stop"></select>
+      <h3 id="menu-resources-title">Trip resources</h3>
+      <nav id="menu-resources" class="menu-grid" aria-labelledby="menu-resources-title"></nav>
+    </div>
+  </dialog>
 </body>
 </html>
