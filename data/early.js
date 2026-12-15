@@ -3335,7 +3335,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (2–5 min)",
         "status": "Planned",
         "details": [
-          "Aizu-Miyashita → lunch at Futaba Shokudō Wait near station until lunch opens."
+          "Wait near Aizu-Miyashita Station until Futaba Shokudō opens at 11:30. Karankoron café is closed on Mondays."
         ],
         "links": [
           {
@@ -3343,8 +3343,8 @@ window.tripDays = (window.tripDays || []).concat([
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E5%8F%8C%E8%91%89%E9%A3%9F%E5%A0%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%A4%A7%E6%B2%BC%E9%83%A1%E4%B8%89%E5%B3%B6%E7%94%BA%E5%AE%AE%E4%B8%8B%E5%AE%AE%E4%B8%8B209&travelmode=walking"
           },
           {
-            "label": "Coffee",
-            "url": "https://www.google.com/maps/search/?api=1&query=Karankoron%2C+214-5+Miyashita%2C+Mishima%2C+Fukushima"
+            "label": "Mishima dining hours",
+            "url": "https://www.town.mishima.fukushima.jp/site/kankou/6160.html"
           }
         ],
         "progressDay": 22
