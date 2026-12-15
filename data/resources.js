@@ -198,7 +198,7 @@ window.tripResources = [
         "title": "Transport and shopping",
         "items": [
           "Transport ¥38,000–¥39,000, including the booked Shinkansen at its estimated fare. Grab is separate.",
-          "For Dec 23, add about ¥2,640 for the Kōriyama → Utsunomiya unreserved Shinkansen supplement. If you take the local route and skip Ōya, leave out its ¥2,200 day pass.",
+          "Dec 23 bus and local trains are ¥3,770 in total: ¥250 from Takinoyu to the station and ¥3,520 for the JR through-ticket to Utsunomiya. Subtract the original ¥2,200 Ōya pass from the trip estimate.",
           "Planned shopping ¥19,540–¥20,970. Optional gifts add ¥26,714–¥27,482."
         ],
         "links": []
@@ -490,7 +490,7 @@ window.tripResources = [
         "title": "Dec 23 · Takinoyu to JR station",
         "items": [
           "10:35–10:55 on green Haikara-san 383, after a slow morning and checkout. Wait at Takinoyu-mae (瀧の湯前) by 10:25 and ride to JR Aizu-Wakamatsu Station (会津若松駅前).",
-          "This leaves 35 minutes before the 11:30 JR rapid to Kōriyama. Use the weekday Haikara-san timetable. Ask reception for a taxi if the bus is disrupted and you want to keep the afternoon Ōya visit."
+          "This leaves 35 minutes before the 11:30 JR rapid to Kōriyama. Use the weekday Haikara-san timetable. Ask reception for a taxi if the bus is disrupted."
         ]
       }
     ]

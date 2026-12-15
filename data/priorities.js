@@ -34,9 +34,9 @@ window.tripPriorities = {
   ],
   23: [
     { stop: 4, time: 'Until 10:00', title: 'Enjoy Takinoyu until checkout', type: 'Main stop', detail: 'Take a morning soak, leave time for your breakfast sitting, and confirm the checkout time on your booking.' },
-    { stop: 12, time: '13:06', title: 'Take Yamabiko 54 to keep the Ōya afternoon', type: 'If visiting Ōya', detail: 'Platform 13 at Kōriyama. Use the Shinkansen supplement with your through-ticket.' },
-    { stop: 14, time: 'After arrival', title: 'Buy the Wakayama Farm pass', type: 'For Dec 26', detail: 'Pick it up at the JR Utsunomiya tourist office. Buy the Ōya pass if you can make the bus.' },
-    { stop: 23, time: 'Before 16:00', title: 'Visit the Ōya underground quarry', type: 'If on schedule', detail: 'The 14:20 bus is the main plan. Take the 14:55 backup for the quarry alone.' }
+    { stop: 10, time: '11:30–15:38', title: 'Take the local trains to Utsunomiya', type: 'Connection', detail: 'Changes are at Kōriyama, Shin-Shirakawa and Kuroiso.' },
+    { stop: 19, time: 'After check-in', title: 'Buy the Wakayama Farm pass', type: 'For Dec 26', detail: 'Ask for the Dec 26 pass at the JR Utsunomiya tourist information center.' },
+    { stop: 26, time: '17:45', title: 'Gyoza dinner at Aogen PASEO', type: 'Walk-in' }
   ],
   24: [
     { stop: 10, time: '≈09:48', title: 'Visit Nikkō Tōshōgū Shrine', type: 'If on schedule', detail: 'Leave enough time to reach the steam platform by 12:50.' },

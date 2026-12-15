@@ -301,15 +301,16 @@ window.tripGalleries = {
   ],
   "23": [
     {
-      "src": "assets/oya-history-museum-s-underground-quarry.jpg",
-      "alt": "Oya History Museum’s underground quarry",
-      "caption": "Oya History Museum’s underground quarry",
-      "author": "掬茶",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Inside_of_the_Oya_History_Museum_20251012c.jpg",
+      "src": "assets/utsunomiya-gyoza-statue.jpg",
+      "alt": "Stone Venus wrapped in a gyoza skin on the station’s West Exit pedestrian deck",
+      "caption": "Gyoza Statue at JR Utsunomiya Station’s West Exit",
+      "description": "The Ōya-stone Venus of Gyoza, photographed in October 2020.",
+      "author": "Fred Cherrygarden",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Venus.jpg",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "crop": "Cropped",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Oya+History+Museum%2C+Utsunomiya%2C+Tochigi",
+      "crop": "Resized",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=36.559207%2C139.897619",
       "mapLabel": "Map"
     },
     {

@@ -30,9 +30,11 @@
     23: [
       { time: '09:30', title: 'Morning baths close at Takinoyu' },
       { time: '10:00', title: 'Standard checkout at Takinoyu', detail: 'Enjoy the room until your booked checkout time. The planned station bus is at 10:35.' },
-      { time: '13:06', title: 'Yamabiko 54 leaves Kōriyama', detail: 'Take it from platform 13 to keep time for Ōya. It requires a separate Shinkansen ticket.' },
-      { time: '14:20', title: 'Ōya bus from Utsunomiya West Exit bay 6', detail: 'If needed, the 14:55 bus still works for the quarry. Buy the pass only if you can make the trip.' },
-      { time: '16:00', title: 'Last entry at the Ōya quarry', detail: 'Visit Ōya Kannon only if there is time before its last entry at 16:10.' }
+      { time: '10:35', title: 'Take the bus from Takinoyu-mae', detail: 'Green Haikara-san 383 reaches Aizu-Wakamatsu Station at 10:55.' },
+      { time: '11:30', title: 'Catch the rapid to Kōriyama', detail: 'Board at Aizu-Wakamatsu platform 1. Have your paper through-ticket ready.' },
+      { time: '12:50', title: 'Change trains at Kōriyama', detail: 'Go from platform 1 to platform 4 for Shin-Shirakawa.' },
+      { time: '13:55', title: 'Catch the train to Kuroiso', detail: 'Board at Shin-Shirakawa platform 6.' },
+      { time: '14:45', title: 'Catch the train to Utsunomiya', detail: 'Board at Kuroiso platform 1. Arrive at Utsunomiya at 15:38.' }
     ],
     24: [
       { time: '12:50', title: 'Reach the Tobu-Nikkō steam train platform', detail: 'SL Taiju Futara 72 departs at 13:03 for Kinugawa-Onsen.' },
