@@ -235,6 +235,7 @@ function addProgress(card, event, key, updateTimeline) {
 
 function jumpToStop(id) {
   const card = document.getElementById(id);
+  if (!card) return;
   const hash = `#${id}`;
   if (window.location.hash !== hash) window.location.hash = hash;
   scrollToTarget(card);
@@ -380,7 +381,20 @@ function displayDetails(event) {
   }).filter(Boolean);
 }
 
-function glanceCard(title, type, entries) {
+function glanceStopLink(id, stop, className) {
+  const link = element('a', className);
+  const target = `${id}-stop-${stop}`;
+  link.href = `#${target}`;
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (id !== `dec-${selected}`) setDate(Number(id.slice(4)));
+    jumpToStop(target);
+  });
+  return link;
+}
+
+function glanceCard(title, type, entries, id) {
   const card = element('div', `glance-card glance-${type}`);
   card.append(element('h4', '', title));
   const list = element('ul', 'glance-list');
@@ -405,12 +419,42 @@ function glanceCard(title, type, entries) {
       list.append(row);
       continue;
     }
-    const copy = element('div', 'glance-copy');
-    if (entry.time) row.append(element('span', 'glance-time', entry.time));
+    const copy = element('span', 'glance-copy');
+    if (entry.time) copy.append(element('span', 'glance-time', entry.time));
     copy.append(element('span', 'glance-title', entry.title));
     if (entry.status) copy.append(statusBadge(entry.status));
-    if (entry.detail) copy.append(element('p', 'glance-detail', entry.detail));
-    row.append(copy);
+    if (entry.detail) copy.append(element('span', 'glance-detail', entry.detail));
+    const link = glanceStopLink(id, entry.stop, 'glance-entry-link');
+    const arrow = element('span', 'glance-entry-arrow', '›');
+    arrow.setAttribute('aria-hidden', 'true');
+    link.append(copy, arrow);
+    row.append(link);
+
+    for (const related of entry.related || []) {
+      const relatedLink = glanceStopLink(related.day ? `dec-${related.day}` : id, related.stop, 'glance-related-link');
+      relatedLink.textContent = related.label;
+      row.append(relatedLink);
+    }
+
+    if (entry.backups?.length) {
+      const backups = element('div', 'glance-backups');
+      backups.append(element('p', 'glance-backup-label', entry.backups.length === 1 ? 'Backup' : 'Backups'));
+      const choices = element('ul', 'glance-backup-list');
+      for (const backup of entry.backups) {
+        const choice = element('li');
+        if (backup.stop && backup.stop !== entry.stop) {
+          const backupLink = glanceStopLink(id, backup.stop, 'glance-backup-link');
+          backupLink.textContent = backup.title;
+          choice.append(backupLink);
+        } else {
+          choice.append(element('strong', '', backup.title));
+        }
+        if (backup.detail) choice.append(element('span', 'glance-detail', backup.detail));
+        choices.append(choice);
+      }
+      backups.append(choices);
+      row.append(backups);
+    }
     list.append(row);
   }
   card.append(list);
@@ -423,10 +467,10 @@ function atAGlance(day, id) {
   section.append(element('h3', '', 'At a glance'));
   const grid = element('div', 'glance-grid');
   grid.append(
-    glanceCard('Main route', 'route', day.glance.route),
-    glanceCard('Key times', 'timed', day.glance.timed),
-    glanceCard('Reservations', 'reservations', day.glance.reservations),
-    glanceCard('Must-visit stops', 'stops', day.glance.stops)
+    glanceCard('Main route', 'route', day.glance.route, id),
+    glanceCard('Key times', 'timed', day.glance.timed, id),
+    glanceCard('Reservations', 'reservations', day.glance.reservations, id),
+    glanceCard('Must-visit stops', 'stops', day.glance.stops, id)
   );
   section.append(grid);
   const timelineLink = element('a', 'glance-timeline-link', 'Full timeline ↓');

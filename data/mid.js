@@ -26,65 +26,105 @@ window.tripDays = (window.tripDays || []).concat([
           "time": "By 09:00",
           "title": "Reserve the return bus",
           "detail": "Request the ≈10:20 departure in person before climbing.",
-          "status": "Planned"
+          "status": "Planned",
+          "stop": 6
         },
         {
           "time": "≈09:01 & ≈09:20",
           "title": "Tadami bridge crossings",
           "detail": "Watch from viewpoint B if the steps are safe.",
-          "status": "Conditional"
+          "status": "Conditional",
+          "stop": 8
         },
         {
           "time": "11:30",
-          "title": "Yakisoba ramen at Futaba"
+          "title": "Yakisoba ramen at Futaba",
+          "stop": 14,
+          "backups": [
+            {
+              "title": "Nakanoya",
+              "detail": "If Futaba is full, try the Aizu chicken-and-egg rice by the town hall."
+            },
+            {
+              "title": "Packed sandwich",
+              "detail": "If you’re still waiting at noon, eat your packed sandwich. Reach the platform by 12:40."
+            }
+          ]
         },
         {
           "time": "15:55–16:35",
-          "title": "Waterfall-view bath"
+          "title": "Waterfall-view bath",
+          "stop": 22
         },
         {
           "time": "18:00",
           "title": "Takinoyu kaiseki",
           "detail": "Use the assigned sitting once the inn confirms dinner.",
-          "status": "Conditional"
+          "status": "Conditional",
+          "stop": 27
         },
         {
           "time": "21:00",
           "title": "Riverfront Noh projection",
           "detail": "Confirm at check-in and reach the fourth-floor lounge by 20:50.",
-          "status": "Conditional"
+          "status": "Conditional",
+          "stop": 31
         }
       ],
       "reservations": [
         {
           "status": "Booked",
           "title": "Takinoyu ryokan",
-          "detail": "One night in Higashiyama Onsen."
+          "detail": "One night in Higashiyama Onsen.",
+          "stop": 20
         },
         {
           "status": "Planned",
           "title": "Mishima-juku return bus",
-          "detail": "Ask the counter by 09:00 for the ≈10:20 bus. Pay ¥500 cash aboard."
+          "detail": "Ask the counter by 09:00 for the ≈10:20 bus. Pay ¥500 cash aboard.",
+          "stop": 6,
+          "related": [
+            {
+              "stop": 12,
+              "label": "Take the return bus"
+            }
+          ]
         },
         {
           "status": "Conditional",
           "title": "Kaiseki and Noh projection",
-          "detail": "Confirm both at check-in. If the room is booked without meals, arrange dinner before arrival."
+          "detail": "Confirm both at check-in. If the room is booked without meals, arrange dinner before arrival.",
+          "stop": 27,
+          "related": [
+            {
+              "stop": 31,
+              "label": "Noh projection"
+            }
+          ]
         }
       ],
       "stops": [
         {
           "title": "First Tadami River Bridge",
           "detail": "Use viewpoint B if the trail is safe. If icy, view the gorge from the roadside station.",
-          "status": "Conditional"
+          "status": "Conditional",
+          "stop": 8
         },
         {
           "title": "Futaba Shokudō",
-          "detail": "Lunch near Aizu-Miyashita Station."
+          "detail": "Lunch near Aizu-Miyashita Station.",
+          "stop": 14
         },
         {
           "title": "Takinoyu waterfall baths",
-          "detail": "Barley tea and soft-serve afterward, then the Kotemari lounge."
+          "detail": "Barley tea and soft-serve afterward, then the Kotemari lounge.",
+          "stop": 22,
+          "related": [
+            {
+              "stop": 24,
+              "label": "Tea and lounge"
+            }
+          ]
         }
       ]
     },
@@ -823,67 +863,92 @@ window.tripDays = (window.tripDays || []).concat([
           "time": "13:40–13:55",
           "title": "Buy the Ōya day pass",
           "detail": "The ¥2,200 pass covers the bus, quarry and temple. Buy the Dec 26 Wakayama Farm pass at the same counter.",
-          "status": "Planned"
+          "status": "Planned",
+          "stop": 20
         },
         {
           "time": "≈15:00–15:05",
           "title": "Reach the underground quarry",
-          "detail": "Last entry is 16:00."
+          "detail": "Last entry is 16:00.",
+          "stop": 23
         },
         {
           "time": "By 16:10",
           "title": "Ōya Kannon last admission",
-          "detail": "Reach the citybound bus stop by 16:25."
+          "detail": "Reach the citybound bus stop by 16:25.",
+          "stop": 24
         },
         {
           "time": "17:45",
           "title": "Aogen gyoza dinner",
-          "status": "Walk-in"
+          "status": "Walk-in",
+          "stop": 28,
+          "backups": [
+            {
+              "title": "Gyōtendō",
+              "detail": "If the wait at Aogen exceeds 20 min, walk to Atlas Tower 1F for round pan-fried gyoza."
+            }
+          ]
         },
         {
           "time": "20:15–21:00",
           "title": "Miya Bridge lights",
-          "detail": "Watch the free Tagawa display from the north sidewalk."
+          "detail": "Watch the free Tagawa display from the north sidewalk.",
+          "stop": 31
         },
         {
           "time": "21:10–22:40",
           "title": "Laundry and shower",
-          "detail": "Self-service laundry is on the hotel’s second floor."
+          "detail": "Self-service laundry is on the hotel’s second floor.",
+          "stop": 33
         }
       ],
       "reservations": [
         {
           "status": "Booked",
           "title": "Smile Hotel Utsunomiya",
-          "detail": "Bag drop after arriving at JR Utsunomiya. Check in after dinner."
+          "detail": "Bag drop after arriving at JR Utsunomiya. Check in after dinner.",
+          "stop": 29,
+          "related": [
+            {
+              "stop": 14,
+              "label": "Hotel bag drop"
+            }
+          ]
         },
         {
           "status": "Planned",
           "title": "Ōya and Wakayama Farm passes",
-          "detail": "Buy at the JR West Exit tourist office by 13:55. The Ōya day pass costs ¥2,200 and the Wakayama Farm bus and entry pass costs ¥1,720."
+          "detail": "Buy at the JR West Exit tourist office by 13:55. The Ōya day pass costs ¥2,200 and the Wakayama Farm bus and entry pass costs ¥1,720.",
+          "stop": 20
         },
         {
           "status": "Walk-in",
           "title": "Aogen PASEO",
-          "detail": "Try Gyōtendō if the wait exceeds 20 minutes."
+          "detail": "Try Gyōtendō if the wait exceeds 20 minutes.",
+          "stop": 28
         }
       ],
       "stops": [
         {
           "title": "Ōya History Museum",
-          "detail": "The underground quarry is the priority. The exhibit room is closed for repairs."
+          "detail": "The underground quarry is the priority. The exhibit room is closed for repairs.",
+          "stop": 23
         },
         {
           "title": "Ōya Kannon at Ōya-ji",
-          "detail": "Heiwa Kannon is the alternative."
+          "detail": "Heiwa Kannon is the alternative.",
+          "stop": 24
         },
         {
           "title": "Aogen PASEO",
-          "detail": "Scallion-miso gyoza at JR Utsunomiya."
+          "detail": "Scallion-miso gyoza at JR Utsunomiya.",
+          "stop": 28
         },
         {
           "title": "Miya Bridge",
-          "detail": "The last night of the Tagawa lights is Dec 25."
+          "detail": "The last night of the Tagawa lights is Dec 25.",
+          "stop": 31
         }
       ]
     },
@@ -1865,62 +1930,104 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "11:20",
           "title": "Yuba ramen at Asaya",
-          "status": "Walk-in"
+          "status": "Walk-in",
+          "stop": 15,
+          "backups": [
+            {
+              "title": "Inari sushi or a bento",
+              "detail": "If unseated at Asaya by 11:35, use the Shinkyō restroom around 11:55 and buy food at Tobu-Nikkō."
+            }
+          ]
         },
         {
           "time": "By 12:50",
           "title": "Tobu-Nikkō steam platform",
-          "detail": "Have your reservation ready."
+          "detail": "Have your reservation ready.",
+          "stop": 18
         },
         {
           "time": "13:03–14:06",
           "title": "SL Taiju Futara 72",
           "detail": "Stay aboard at Shimo-Imaichi, 13:20–13:30.",
-          "status": "Booked"
+          "status": "Booked",
+          "stop": 19
         },
         {
           "time": "14:15–14:45",
-          "title": "Hachiya Café and restroom"
+          "title": "Hachiya Café and restroom",
+          "stop": 21
         },
         {
           "time": "15:35–15:45",
           "title": "Christmas photo display",
           "detail": "Inside Shimo-Imaichi's ticket gates, 2F.",
-          "status": "Optional"
+          "status": "Optional",
+          "stop": 25
         },
         {
           "time": "19:30",
-          "title": "Kamagawa lights walk"
+          "title": "Kamagawa lights walk",
+          "stop": 31,
+          "related": [
+            {
+              "stop": 33,
+              "label": "Orion-dōri to Banba Square"
+            }
+          ]
         }
       ],
       "reservations": [
         {
           "status": "Booked",
           "title": "SL Taiju Futara 72",
-          "detail": "¥1,150 reserved seat + ¥330 paper base fare = ¥1,480."
+          "detail": "¥1,150 reserved seat + ¥330 paper base fare = ¥1,480.",
+          "stop": 19,
+          "related": [
+            {
+              "stop": 18,
+              "label": "Reach the steam platform"
+            }
+          ]
         },
         {
           "status": "Planned",
           "title": "Tōshōgū admission",
-          "detail": "Pay ¥1,600 cash at the shrine gate or redeem the advance voucher at group counter ⑦."
+          "detail": "Pay ¥1,600 cash at the shrine gate or redeem the advance voucher at group counter ⑦.",
+          "stop": 10
         }
       ],
       "stops": [
         {
           "title": "Nikkō Tōshōgū",
-          "detail": "Prioritize the shrine if queues build."
+          "detail": "Prioritize the shrine if queues build.",
+          "stop": 10
         },
         {
           "title": "Shinkyō and Asaya Rest House",
-          "detail": "Bridge visit followed by yuba ramen."
+          "detail": "Bridge visit followed by yuba ramen.",
+          "stop": 14,
+          "related": [
+            {
+              "stop": 15,
+              "label": "Yuba ramen at Asaya"
+            }
+          ]
         },
         {
           "title": "Hachiya Café",
-          "detail": "Coffee and baumkuchen in Kinugawa-Onsen."
+          "detail": "Coffee and baumkuchen in Kinugawa-Onsen.",
+          "stop": 21
         },
         {
           "title": "Kamagawa, Orion-dōri and Banba Square",
-          "detail": "Follow the illuminated evening route."
+          "detail": "Follow the illuminated evening route.",
+          "stop": 31,
+          "related": [
+            {
+              "stop": 33,
+              "label": "Orion-dōri to Banba Square"
+            }
+          ]
         }
       ]
     },
@@ -2854,66 +2961,103 @@ window.tripDays = (window.tripDays || []).concat([
           "time": "10:40–11:10",
           "title": "Bath or footbath",
           "detail": "Shika no Yu or Konbairo. If icy, stick to the terminus area.",
-          "status": "Optional"
+          "status": "Optional",
+          "stop": 12,
+          "related": [
+            {
+              "stop": 10,
+              "label": "Walk to Shika no Yu"
+            }
+          ]
         },
         {
           "time": "11:45",
           "title": "Ginger pork at Jinya",
           "detail": "Café Madoka is the lunch backup.",
-          "status": "Walk-in"
+          "status": "Walk-in",
+          "stop": 15,
+          "backups": [
+            {
+              "title": "Café Madoka",
+              "detail": "If Jinya is full by noon, walk uphill for an egg hot sandwich. Allow about 25–35 min.",
+              "stop": 16
+            }
+          ]
         },
         {
           "time": "16:15",
           "title": "Eki no Ichiba food market",
-          "detail": "PASEO 1F."
+          "detail": "PASEO 1F.",
+          "stop": 24
         },
         {
           "time": "17:45",
           "title": "Christmas barbecue",
           "detail": "Shichirinbo Utsunomiya Shukugō.",
-          "status": "Booked"
+          "status": "Booked",
+          "stop": 27
         },
         {
           "time": "20:15–21:00",
           "title": "Final Tagawa lights",
-          "detail": "Miya Bridge north sidewalk."
+          "detail": "Miya Bridge north sidewalk.",
+          "stop": 31
         }
       ],
       "reservations": [
         {
           "status": "Booked",
           "title": "Shichirinbo Shukugō",
-          "detail": "17:45 dinner. Bring the confirmation."
+          "detail": "17:45 dinner. Bring the confirmation.",
+          "stop": 27
         },
         {
           "status": "Walk-in",
           "title": "Jinya lunch",
-          "detail": "Ginger pork set at 11:45. Café Madoka is the backup."
+          "detail": "Ginger pork set at 11:45. Café Madoka is the backup.",
+          "stop": 15
         },
         {
           "status": "Optional",
           "title": "Shika no Yu bath",
-          "detail": "¥500 cash. Bring a towel."
+          "detail": "¥500 cash. Bring a towel.",
+          "stop": 10
         }
       ],
       "stops": [
         {
           "title": "Nasu Onsen Shrine",
           "detail": "Continue via Sesshō-seki if paths are open.",
-          "status": "Conditional"
+          "status": "Conditional",
+          "stop": 9,
+          "related": [
+            {
+              "stop": 8,
+              "label": "Walk to Sesshō-seki"
+            }
+          ]
         },
         {
           "title": "Shika no Yu or Konbairo",
           "detail": "Choose the bath or footbath depending on conditions.",
-          "status": "Optional"
+          "status": "Optional",
+          "stop": 12,
+          "related": [
+            {
+              "stop": 10,
+              "label": "Walk to Shika no Yu"
+            }
+          ]
         },
         {
           "title": "Eki no Ichiba",
-          "detail": "Browse the food stalls at JR Utsunomiya."
+          "detail": "Browse the food stalls at JR Utsunomiya.",
+          "stop": 24
         },
         {
           "title": "Miya Bridge",
-          "detail": "Final night of the Tagawa river lights."
+          "detail": "Final night of the Tagawa river lights.",
+          "stop": 31
         }
       ]
     },
@@ -3716,74 +3860,120 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "10:00–10:20",
           "title": "Bamboo-cup matcha",
-          "detail": "Wakayama Farm tea house, ¥900."
+          "detail": "Wakayama Farm tea house, ¥900.",
+          "stop": 7
         },
         {
           "time": "13:00",
           "title": "Herring soba at Nakagawa",
-          "status": "Walk-in"
+          "status": "Walk-in",
+          "stop": 17,
+          "backups": [
+            {
+              "title": "Dainichi Chaya",
+              "detail": "If the wait exceeds 15–20 min or herring soba has sold out, walk about 5 min for potato yakisoba and onion shumai. The café normally serves until 16:00.",
+              "stop": 18
+            }
+          ]
         },
         {
           "time": "14:05–14:30",
           "title": "Dainichi Chaya tea break",
-          "detail": "Restroom available in the Bannaji temple grounds."
+          "detail": "Restroom available in the Bannaji temple grounds.",
+          "stop": 19
         },
         {
           "time": "15:10–15:35",
           "title": "Ashikaga Gakkō library exhibition",
           "detail": "Japan in early Chinese texts.",
-          "status": "Optional"
+          "status": "Optional",
+          "stop": 22
         },
         {
           "time": "≈16:30",
           "title": "Flower Fantasy lights",
-          "detail": "Enter by the West Gate."
+          "detail": "Enter by the West Gate.",
+          "stop": 26
         },
         {
           "time": "19:00",
           "title": "Wisteria drone show",
           "detail": "Find a spot by 18:50. Weather permitting.",
-          "status": "Conditional"
+          "status": "Conditional",
+          "stop": 30
         }
       ],
       "reservations": [
         {
           "status": "Planned",
           "title": "Wakayama Farm bus and entry pass",
-          "detail": "Buy for ¥1,720 with the Ōya day pass on Dec 23."
+          "detail": "Buy for ¥1,720 with the Ōya day pass on Dec 23.",
+          "stop": 3,
+          "related": [{"day": 23, "stop": 20, "label": "Buy the pass on Dec 23"}]
         },
         {
           "status": "Planned",
           "title": "Flower Park evening ticket",
-          "detail": "Pay ¥1,450 in advance at 7-Eleven or Lawson, or ¥1,500 at the gate."
+          "detail": "Pay ¥1,450 in advance at 7-Eleven or Lawson, or ¥1,500 at the gate.",
+          "stop": 26
         },
         {
           "status": "Walk-in",
           "title": "Nakagawa and Wisteria",
-          "detail": "Herring soba for lunch and a park dinner opposite the Flower Stage."
+          "detail": "Herring soba for lunch and a park dinner opposite the Flower Stage.",
+          "stop": 17,
+          "related": [
+            {
+              "stop": 28,
+              "label": "Wisteria dinner"
+            }
+          ]
         }
       ],
       "stops": [
         {
           "title": "Wakayama bamboo grove",
-          "detail": "Explore the grove before the matcha break."
+          "detail": "Explore the grove before the matcha break.",
+          "stop": 5,
+          "related": [
+            {
+              "stop": 7,
+              "label": "Bamboo-cup matcha"
+            }
+          ]
         },
         {
           "title": "Nakagawa and Dainichi Chaya",
-          "detail": "Herring soba followed by tea."
+          "detail": "Herring soba followed by tea.",
+          "stop": 17,
+          "related": [
+            {
+              "stop": 19,
+              "label": "Dainichi Chaya tea break"
+            }
+          ]
         },
         {
           "title": "Bannaji temple",
-          "detail": "Visit the temple hall before the school."
+          "detail": "Visit the temple hall before the school.",
+          "stop": 20
         },
         {
           "title": "Ashikaga Gakkō",
           "detail": "Historic school and library exhibition.",
-          "status": "Optional"
+          "status": "Optional",
+          "stop": 22
         },
         {
           "title": "Ashikaga Flower Park",
-          "detail": "Illuminated wisteria and the weather-dependent drone show."
+          "detail": "Illuminated wisteria and the weather-dependent drone show.",
+          "stop": 26,
+          "related": [
+            {
+              "stop": 30,
+              "label": "Drone show if weather permits"
+            }
+          ]
         }
       ]
     },

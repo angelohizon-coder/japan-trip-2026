@@ -12,7 +12,7 @@ window.tripPriorities = {
   ],
   19: [
     { stop: 4, time: '08:07', title: 'Take the Shinkansen to Kōriyama', type: 'Booked', detail: 'Yamabiko 127 / Tsubasa 127 from Tokyo platform 22.' },
-    { stop: 8, time: 'After arrival', title: 'Set up both Ōuchi-juku shuttle rides', type: 'For Dec 20', detail: 'Get the pass and confirm the 10:30 outbound and 12:35 return separately.' },
+    { stop: 8, time: 'After arrival', title: 'Confirm both Ōuchi-juku shuttle rides', type: 'For Dec 20', detail: 'Get the pass and confirm the 10:30 outbound and 12:35 return separately.' },
     { stop: 26, time: '18:00', title: 'Dinner at Shibukawa Donya', type: 'Booked' }
   ],
   20: [
@@ -20,13 +20,12 @@ window.tripPriorities = {
     { stop: 16, time: '12:35', title: 'Take the return shuttle', type: 'Connection', detail: 'Protect the return to Yunokami Onsen for the 13:30 train.' }
   ],
   21: [
-    { stop: 11, time: '09:45', title: 'Visit the Kitakata storehouses', type: 'Main stop', detail: 'Kura no Sato.' },
     { stop: 25, time: '14:10–14:25 JST', title: 'Buy the Dec 22 Tadami tickets', type: 'For Dec 22', detail: 'After the 14:08 arrival, get two dated one-way tickets at the Aizu-Wakamatsu JR counter.' },
     { stop: 32, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' }
   ],
   22: [
-    { stop: 6, time: 'By 09:00', title: 'Request the ≈10:20 return bus', type: 'Deadline', detail: 'Reserve at the Mishima-juku counter before the viewpoint.' },
-    { stop: 8, time: '≈09:01 & ≈09:20', title: 'Watch the Tadami bridge crossings', type: 'If trail is safe', detail: 'Use the roadside gorge view if the trail is icy.' },
+    { stop: 3, time: '06:08', title: 'Take the Tadami Line to Aizu-Miyashita', type: 'Main stop' },
+    { stop: 6, time: 'By 09:00', title: 'Reserve the ≈10:20 return bus', type: 'Deadline', detail: 'Book at the Mishima-juku counter first. Continue to the bridge viewpoint if the trail is safe.' },
     { stop: 22, time: '15:55–16:35', title: 'Take the waterfall-view bath at Takinoyu', type: 'Main stop' }
   ],
   23: [
@@ -34,7 +33,7 @@ window.tripPriorities = {
     { stop: 23, time: 'Before 16:00', title: 'Get to the Ōya underground quarry', type: 'Main stop', detail: 'The quarry takes priority if the transfer to Utsunomiya runs late.' }
   ],
   24: [
-    { stop: 10, time: '≈09:48', title: 'Visit Nikkō Tōshōgū Shrine', type: 'Main stop' },
+    { stop: 10, time: '≈09:48', title: 'Visit Nikkō Tōshōgū Shrine', type: 'If on schedule', detail: 'Leave enough time to reach the steam platform by 12:50.' },
     { stop: 18, time: 'By 12:50', title: 'Reach the steam platform at Tobu-Nikkō', type: 'Deadline', detail: 'Allow time for the walk from the bus stop.' },
     { stop: 19, time: '13:03–14:06', title: 'Ride the SL Taiju Futara 72', type: 'Booked', detail: 'Stay aboard during the Shimo-Imaichi stop.' }
   ],
@@ -43,18 +42,16 @@ window.tripPriorities = {
     { stop: 27, time: '17:45', title: 'Christmas dinner at Shichirinbo', type: 'Booked' }
   ],
   26: [
-    { stop: 5, time: '09:00', title: 'See the Wakayama bamboo grove', type: 'Main stop', detail: 'Have matcha in a bamboo cup if on time for the bus.' },
-    { stop: 26, time: '≈16:30', title: 'See the Flower Fantasy lights', type: 'Main stop', detail: 'The park lights are the priority. Stay for the drones if the show goes ahead and your return allows.' }
+    { stop: 26, time: '≈16:30', title: 'See the Ashikaga Flower Park lights', type: 'Main stop', detail: 'Give yourself time in the park. Stay for the drones if the show goes ahead and your return allows.' }
   ],
   27: [
-    { stop: 4, time: '07:18', title: 'Take the train from Utsunomiya', type: 'Connection', detail: 'Change at Shimbashi for Tamachi and drop your bags at the hotel.' },
-    { stop: 11, time: '11:00', title: 'Eat seafood at Tsukiji', type: 'Main stop', detail: 'Kanno Honten, with Yamachō as the queue backup.' },
-    { stop: 16, time: '12:05–12:40', title: 'Shop for Gunpla at Yodobashi', type: 'Main stop' }
+    { stop: 7, time: '≈09:46–10:00', title: 'Drop your bags at Hotel Gracery Tamachi', type: 'Bag drop' },
+    { stop: 16, time: '12:05–12:40', title: 'Shop for Gunpla at Yodobashi', type: 'Main stop' },
+    { stop: 18, time: '12:50–13:18', title: 'Browse figures and cards at Radio Kaikan', type: 'Main stop' }
   ],
   28: [
     { stop: 18, time: 'By 16:25', title: 'Collect your bags and leave Gracery', type: 'Deadline' },
-    { stop: 20, time: '16:58', title: 'Start the Haneda transfer from Mita', type: 'Connection', detail: 'Use the Haneda backup route if you fall behind.' },
-    { stop: 38, time: '≈23:05 JST', title: 'Bag drop and security at Haneda T3', type: 'Flight prep', detail: 'Bag drop opening is an estimate. Follow your boarding pass.' }
+    { stop: 20, time: '16:58', title: 'Start the Haneda transfer from Mita', type: 'Connection', detail: 'If you fall behind, use your direct backup from Mita at 20:46 to Haneda T3 at 21:13.' }
   ],
   29: [
     { stop: 3, time: 'By 00:35 JST', title: 'Reach the PR423 gate', type: 'Deadline', detail: 'Follow any earlier time on your boarding pass.' },

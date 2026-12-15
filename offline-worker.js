@@ -1,5 +1,5 @@
 // Bump this version together with the asset URLs in index.html.
-const version = '5';
+const version = '7';
 const scope = new URL(self.registration.scope);
 const indexURL = new URL('index.html', scope);
 const cachePrefix = `japan-trip-offline:${scope.href}:`;

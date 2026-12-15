@@ -8,21 +8,68 @@ window.tripDays = (window.tripDays || []).concat([
         {"time": "11:45", "title": "Tsukiji → Akihabara", "detail": "Return from Okachimachi at 17:42."}
       ],
       "reservations": [
-        {"status": "Booked", "title": "Hotel Gracery Tamachi"},
-        {"status": "Walk-in", "title": "Lunch and dinner"},
-        {"status": "Optional", "title": "teamLab Planets", "detail": "Get a timed ticket if taking the detour."}
+        {
+          "status": "Booked",
+          "title": "Hotel Gracery Tamachi",
+          "stop": 33,
+          "related": [{"stop": 7, "label": "Morning bag drop"}]
+        },
+        {
+          "status": "Walk-in",
+          "title": "Lunch and dinner",
+          "stop": 20,
+          "related": [{"stop": 35, "label": "Yakiniku dinner"}]
+        },
+        {
+          "status": "Optional",
+          "title": "teamLab Planets",
+          "detail": "Get a timed ticket for the Toyosu detour after Tsukiji. It replaces the direct ride to Akihabara.",
+          "stop": 14
+        }
       ],
       "timed": [
-        {"time": "11:00", "title": "Seafood at Tsukiji"},
-        {"time": "13:30", "title": "Beef cutlet"},
-        {"time": "15:05", "title": "Café and restroom"},
-        {"time": "16:30–17:15", "title": "Hokkaido food fair", "status": "Optional"},
-        {"time": "19:45", "title": "Dinner"}
+        {
+          "time": "11:00",
+          "title": "Seafood at Tsukiji",
+          "stop": 11,
+          "backups": [{
+            "title": "Yamachō rolled omelette skewer",
+            "detail": "Go if still waiting at 11:05. Leave the market by 11:25."
+          }]
+        },
+        {
+          "time": "13:30",
+          "title": "Beef cutlet",
+          "stop": 20,
+          "backups": [{
+            "title": "Niku no Mansei, AKIBA PLACE 3F",
+            "detail": "If there is no seat by 13:35, walk 8–10 min for a pork-cutlet sandwich, about ¥1,000."
+          }]
+        },
+        {"time": "15:05", "title": "Café and restroom", "stop": 24},
+        {"time": "16:30–17:15", "title": "Hokkaido food fair", "status": "Optional", "stop": 29},
+        {
+          "time": "19:45",
+          "title": "Dinner",
+          "stop": 35,
+          "backups": [{
+            "title": "Kōshū Ichiba, Musubu Tamachi Station Tower S 1F",
+            "detail": "If there is no seat by 19:55, walk 3–5 min for wonton noodles, ¥1,000–¥1,500."
+          }]
+        }
       ],
       "stops": [
-        {"title": "Kanno Honten"},
-        {"title": "Yodobashi for Gunpla and Radio Kaikan for gifts"},
-        {"title": "Yanaka Coffee in 2k540, then shopping in Ueno"}
+        {"title": "Kanno Honten", "stop": 11},
+        {
+          "title": "Yodobashi for Gunpla and Radio Kaikan for gifts",
+          "stop": 16,
+          "related": [{"stop": 18, "label": "Radio Kaikan"}]
+        },
+        {
+          "title": "Yanaka Coffee in 2k540, then shopping in Ueno",
+          "stop": 24,
+          "related": [{"stop": 29, "label": "Ueno shops"}]
+        }
       ]
     },
     "timeline": [
@@ -254,7 +301,8 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Tsukiji to Akihabara",
         "status": "Planned",
         "details": [
-          "Tsukiji P2 → Akihabara P2. Hibiya Line northbound. Curry lunch option"
+          "Tsukiji P2 → Akihabara P2. Hibiya Line northbound. Curry lunch option",
+          "For the optional teamLab Planets detour, book a timed ticket and take the Yurakucho Line from Shintomicho platform 1 to Toyosu. Continue to Akihabara after the visit."
         ],
         "links": [
           {
@@ -264,6 +312,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Curry",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Hatchobori%20Station%20Exit%20A3%2C%20Chuo%2C%20Tokyo%2C%20Japan&destination=Curry%20Rodin%203-8-4%20Hatchobori%2C%20Chuo%2C%20Tokyo%2C%20Japan&travelmode=walking"
+          },
+          {
+            "label": "Official teamLab tickets",
+            "url": "https://teamlabplanets.dmm.com/en"
           }
         ]
       },
@@ -938,20 +990,51 @@ window.tripDays = (window.tripDays || []).concat([
         {"time": "16:58", "title": "Mita → Haneda Terminal 3", "detail": "Evening trains depart Keikyu Kamata at 18:29 and Tenkūbashi at 19:42."}
       ],
       "reservations": [
-        {"status": "Tickets", "title": "Aqua Park · ¥2,800", "detail": "Buy online or at the aquarium."},
-        {"status": "Walk-in", "title": "Tonkatsu Aoki and Haneda shower"}
+        {"status": "Tickets", "title": "Aqua Park · ¥2,800", "detail": "Buy online or at the aquarium.", "stop": 6},
+        {
+          "status": "Walk-in",
+          "title": "Tonkatsu Aoki and Haneda shower",
+          "stop": 22,
+          "related": [{"stop": 30, "label": "Haneda shower"}]
+        }
       ],
       "timed": [
-        {"time": "10:15", "title": "Enter Aqua Park"},
-        {"time": "By 11:15", "title": "Find a seat"},
-        {"time": "11:30–11:45", "title": "Dolphin show"},
-        {"time": "By 16:25", "title": "Leave Gracery with bags"},
-        {"time": "Aim for 20:10", "title": "Haneda shower"}
+        {"time": "10:15", "title": "Enter Aqua Park", "stop": 6},
+        {"time": "By 11:15", "title": "Find a seat", "stop": 7},
+        {"time": "11:30–11:45", "title": "Dolphin show", "stop": 6},
+        {
+          "time": "≈12:40",
+          "title": "Vermicular takeaway lunch",
+          "stop": 9,
+          "backups": [{
+            "title": "Seijo Ishii bento, NEWoMan South 1F",
+            "detail": "If the curry bun is sold out or you are still waiting at 12:45, get a ¥700–¥1,200 bento for Gateway Park."
+          }]
+        },
+        {"time": "By 16:25", "title": "Leave Gracery with bags", "stop": 19},
+        {
+          "time": "17:30",
+          "title": "Tonkatsu Aoki dinner",
+          "stop": 22,
+          "backups": [{
+            "title": "Tenya takeaway, Wing Kitchen 1F",
+            "detail": "If there is no seat by 17:35, get a tempura rice bowl. Leave for platform 4 by 18:05."
+          }]
+        },
+        {"time": "Aim for 20:10", "title": "Haneda shower", "stop": 30}
       ],
       "stops": [
-        {"title": "Aqua Park and Gateway Park"},
-        {"title": "OCHA STREET and Café Ensemble"},
-        {"title": "Tenkūbashi footbath", "status": "Conditional", "detail": "Stop if on schedule."}
+        {
+          "title": "Aqua Park and Gateway Park",
+          "stop": 6,
+          "related": [{"stop": 10, "label": "Gateway Park benches"}]
+        },
+        {
+          "title": "OCHA STREET and Café Ensemble",
+          "stop": 12,
+          "related": [{"stop": 14, "label": "Café Ensemble and restroom"}]
+        },
+        {"title": "Tenkūbashi footbath", "status": "Conditional", "detail": "Stop if on schedule.", "stop": 26}
       ]
     },
     "timeline": [
@@ -1823,16 +1906,32 @@ window.tripDays = (window.tripDays || []).concat([
         {"time": "05:25 PHT", "title": "Land at Manila NAIA Terminal 1"}
       ],
       "reservations": [
-        {"status": "Booked", "title": "Philippine Airlines PR423", "detail": "Follow the gate and boarding time on your boarding pass."}
+        {
+          "status": "Booked",
+          "title": "Philippine Airlines PR423",
+          "detail": "Follow the gate and boarding time on your boarding pass.",
+          "stop": 4,
+          "related": [{"stop": 3, "label": "Walk to the gate"}]
+        }
       ],
       "timed": [
-        {"time": "00:15 JST", "title": "Gate-area restroom"},
-        {"time": "By 00:35 JST", "title": "Reach the gate", "detail": "Follow any earlier boarding-pass time."},
-        {"time": "≈06:30 PHT", "title": "Breakfast", "detail": "If time allows."}
+        {"time": "00:15 JST", "title": "Gate-area restroom", "stop": 2},
+        {"time": "By 00:35 JST", "title": "Reach the gate", "detail": "Follow any earlier boarding-pass time.", "stop": 3},
+        {"time": "≈06:30 PHT", "title": "Breakfast", "detail": "If time allows.", "stop": 8}
       ],
       "stops": [
-        {"title": "Gate-area restroom → boarding gate", "detail": "Allow 10 min to walk to the gate."},
-        {"title": "Manila arrivals", "detail": "Clear immigration, collect bags, and clear customs."}
+        {
+          "title": "Gate-area restroom → boarding gate",
+          "detail": "Allow 10 min to walk to the gate.",
+          "stop": 3,
+          "related": [{"stop": 2, "label": "Gate-area restroom break"}]
+        },
+        {
+          "title": "Manila arrivals",
+          "detail": "Clear immigration, collect bags, and clear customs.",
+          "stop": 5,
+          "related": [{"stop": 6, "label": "Baggage claim and Customs"}]
+        }
       ]
     },
     "timeline": [
