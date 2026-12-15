@@ -11,6 +11,7 @@ const menuStop = document.querySelector('#menu-stop');
 const dayPanels = new Map();
 const dateAnchors = new Map();
 const progressControls = new Map();
+const priorityLabels = new Map();
 const progressStorage = 'japan-trip-2026.activity-progress';
 const activityProgress = readProgress();
 let selected = days[0]?.day;
@@ -151,13 +152,21 @@ function showProgress(control, state) {
   control.skipped.setAttribute('aria-pressed', String(state === 'skipped'));
 }
 
+function showPriorityProgress(label, state) {
+  label.hidden = !state;
+  label.textContent = state === 'done' ? 'Done' : state === 'skipped' ? 'Skipped' : '';
+  label.dataset.progress = state;
+}
+
 const progressUndo = document.querySelector('#progress-undo');
 const progressAnnouncement = document.querySelector('#progress-announcement');
 let pendingUndo;
 
 function syncProgress(key) {
   const controls = progressControls.get(key) || [];
-  for (const control of controls) showProgress(control, activityProgress.get(key) || '');
+  const state = activityProgress.get(key) || '';
+  for (const control of controls) showProgress(control, state);
+  for (const label of priorityLabels.get(key) || []) showPriorityProgress(label, state);
   for (const update of new Set(controls.map(control => control.updateTimeline))) update(key);
   try {
     localStorage.setItem(progressStorage, JSON.stringify(Object.fromEntries(activityProgress)));
@@ -286,6 +295,8 @@ function timelineToolbar(stops, id) {
 }
 
 function eventList(timeline, id, activityDay) {
+  const priorityStops = new Map((window.tripPriorities?.[activityDay] || []).map(entry => [entry.stop, entry]));
+  const isDayTimeline = id === `dec-${activityDay}`;
   const stops = timeline.map((event, index) => {
     const stopId = `${id}-stop-${index + 1}`;
     const card = element('li', 'event');
@@ -330,11 +341,16 @@ function eventList(timeline, id, activityDay) {
     update();
   }
 
-  for (const { event, key, card } of stops) {
+  for (const { event, index, key, card } of stops) {
     const meta = element('div', 'event-meta');
     meta.append(element('span', 'event-time', event.time));
     if (event.mode) meta.append(element('span', 'event-mode', event.mode));
     if (event.status) meta.append(statusBadge(event.status));
+    const priority = isDayTimeline ? priorityStops.get(index + 1) : undefined;
+    if (priority) {
+      card.classList.add('event-priority');
+      meta.append(statusBadge(priority.type.startsWith('If ') ? priority.type : 'Must do'));
+    }
     card.append(meta, element('h4', '', event.title));
     addList(card, displayDetails(event), 'event-details');
     addLinks(card, event.links);
@@ -419,6 +435,42 @@ function atAGlance(day, id) {
   return section;
 }
 
+function dailyPriorities(day, id) {
+  const priorities = window.tripPriorities?.[day.day] || [];
+  if (!priorities.length) return null;
+
+  const section = element('section', 'daily-priorities');
+  section.id = `${id}-must-do`;
+  const title = element('h3', '', 'Must do');
+  title.id = `${section.id}-title`;
+  section.setAttribute('aria-labelledby', title.id);
+  const list = element('ul', 'daily-priority-list');
+  for (const priority of priorities) {
+    const event = day.timeline[priority.stop - 1];
+    if (!event) continue;
+    const row = element('li');
+    const link = element('a', 'daily-priority-link');
+    link.href = `#${id}-stop-${priority.stop}`;
+    const copy = element('span', 'daily-priority-copy');
+    copy.append(element('strong', '', priority.title), statusBadge(priority.type));
+    const mark = element('span', 'daily-priority-state');
+    const key = activityKey(event, day.day);
+    const labels = priorityLabels.get(key) || [];
+    labels.push(mark);
+    priorityLabels.set(key, labels);
+    showPriorityProgress(mark, activityProgress.get(key) || '');
+    copy.append(mark);
+    if (priority.detail) copy.append(element('span', 'daily-priority-detail', priority.detail));
+    const arrow = element('span', 'daily-priority-arrow', '›');
+    arrow.setAttribute('aria-hidden', 'true');
+    link.append(element('span', 'daily-priority-time', priority.time), copy, arrow);
+    row.append(link);
+    list.append(row);
+  }
+  section.append(title, list);
+  return section;
+}
+
 function itineraryPanel(day, index) {
   const id = `dec-${day.day}`;
   const panel = element('article', 'day-panel');
@@ -431,6 +483,8 @@ function itineraryPanel(day, index) {
   title.id = `${id}-title`;
   title.tabIndex = -1;
   header.append(title);
+  const priorities = dailyPriorities(day, id);
+  if (priorities) header.append(priorities);
   const jump = element('nav', 'day-jumps');
   jump.setAttribute('aria-label', 'On this day');
   const shortcuts = [['glance', 'At a glance'], ['timeline', 'Timeline'], ['notes', 'Notes']];
@@ -544,7 +598,14 @@ function openTripMenu() {
   const panel = dayPanels.get(selected);
   document.querySelector('#menu-date').textContent = tripDate(selected);
   const sectionLinks = [...panel.querySelectorAll('.day-jumps a')];
-  document.querySelector('#menu-day-links').replaceChildren(...sectionLinks.map(link => link.cloneNode(true)));
+  const menuDayLinks = document.querySelector('#menu-day-links');
+  menuDayLinks.replaceChildren(...sectionLinks.map(link => link.cloneNode(true)));
+  const priorities = panel.querySelector('.daily-priorities');
+  if (priorities) {
+    const link = element('a', '', 'Must do');
+    link.href = `#${priorities.id}`;
+    menuDayLinks.prepend(link);
+  }
   const airportRoute = /^#haneda-route($|-stop-)/.test(location.hash);
   const section = airportRoute ? document.querySelector('#haneda-route') : panel;
   document.querySelector('label[for="menu-stop"]').textContent = airportRoute ? 'Jump to an airport stop' : 'Jump to a stop';
