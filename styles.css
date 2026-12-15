@@ -114,6 +114,14 @@ h4 { line-height: 1.25; }
 .event-details li, .note-body li { font-size: .93rem; }
 .time-guide { color: var(--muted); font-size: .86rem; margin-bottom: 13px; }
 .timeline { display: grid; gap: 9px; list-style: none; margin: 0; padding: 0; }
+.finished-activities { margin-top: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+.finished-summary { min-height: 48px; padding: 12px 14px; cursor: pointer; color: var(--green); font-size: .93rem; font-weight: 760; }
+.finished-timeline { padding: 0 8px 8px; }
+.progress-undo { position: fixed; z-index: 4; inset: auto 12px calc(72px + env(safe-area-inset-bottom)) 12px; width: fit-content; max-width: calc(100% - 24px); margin-inline: auto; display: flex; align-items: center; gap: 5px; padding: 4px 5px 4px 13px; color: #fffdf7; background: #214037; border-radius: 9px; box-shadow: 0 4px 14px #162a2650; font-size: .88rem; font-weight: 690; }
+.progress-undo button { min-height: 48px; min-width: 48px; padding: 4px 8px; border: 0; border-radius: 5px; color: inherit; background: transparent; font-weight: 760; cursor: pointer; }
+.progress-undo #undo-progress-change { text-decoration: underline; }
+.progress-undo #dismiss-progress-undo { font-size: 1.25rem; }
+.progress-undo button:focus-visible { outline-color: #dbebd9; outline-offset: -3px; }
 .event { padding: 13px 14px; min-width: 0; }
 .event h4 { margin-top: 8px; font-size: 1.07rem; overflow-wrap: anywhere; }
 .event:target { border-color: var(--red); box-shadow: inset 3px 0 var(--red); }
@@ -224,6 +232,7 @@ html:has(.trip-menu[open]) { overflow: hidden; }
 }
 
 @media (min-width: 900px) {
+  .progress-undo { bottom: 18px; }
   .masthead { min-height: 66px; }
   .hero-inner { min-height: 410px; padding-top: 60px; }
   .hero-credit { margin-top: 26px; }

@@ -1,0 +1,39 @@
+.offline-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-block: 16px 8px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--white);
+}
+
+.offline-button {
+  flex: 0 0 auto;
+  min-height: 48px;
+  padding: 6px 12px;
+  border: 1px solid var(--green);
+  border-radius: 7px;
+  color: #fffdf7;
+  background: var(--green);
+  cursor: pointer;
+  font-size: .88rem;
+  font-weight: 740;
+}
+
+.offline-button:disabled {
+  border-color: var(--line);
+  color: var(--green);
+  background: var(--soft);
+  cursor: default;
+}
+
+.offline-status {
+  min-width: 0;
+  flex: 1 1 13rem;
+  color: var(--muted);
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+}

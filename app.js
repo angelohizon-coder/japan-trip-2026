@@ -151,13 +151,51 @@ function showProgress(control, state) {
   control.skipped.setAttribute('aria-pressed', String(state === 'skipped'));
 }
 
-function addProgress(card, event, key, updateToolbar) {
+const progressUndo = document.querySelector('#progress-undo');
+const progressAnnouncement = document.querySelector('#progress-announcement');
+let pendingUndo;
+
+function syncProgress(key) {
+  const controls = progressControls.get(key) || [];
+  for (const control of controls) showProgress(control, activityProgress.get(key) || '');
+  for (const update of new Set(controls.map(control => control.updateTimeline))) update(key);
+  try {
+    localStorage.setItem(progressStorage, JSON.stringify(Object.fromEntries(activityProgress)));
+  } catch {
+    // Keep progress available for this visit when browser storage is disabled.
+  }
+}
+
+function closeProgressUndo() {
+  const restoreFocus = progressUndo.contains(document.activeElement);
+  const previousFocus = pendingUndo?.focusTarget;
+  pendingUndo = undefined;
+  progressUndo.hidden = true;
+  if (restoreFocus) {
+    const target = previousFocus?.getClientRects().length ? previousFocus :
+      document.querySelector('.day-panel:not([hidden]) .day-title');
+    target?.focus({ preventScroll: true });
+  }
+}
+
+document.querySelector('#dismiss-progress-undo').addEventListener('click', closeProgressUndo);
+document.querySelector('#undo-progress-change').addEventListener('click', () => {
+  if (!pendingUndo) return;
+  const { key, previous } = pendingUndo;
+  activityProgress.clear();
+  for (const [activity, state] of previous) activityProgress.set(activity, state);
+  syncProgress(key);
+  closeProgressUndo();
+  progressAnnouncement.textContent = 'Progress change undone';
+});
+
+function addProgress(card, event, key, updateTimeline) {
   const group = element('div', 'activity-progress');
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', `Progress for ${event.title}`);
   const done = element('button', 'progress-button', 'Done');
   const skipped = element('button', 'progress-button', 'Skipped');
-  const control = { card, done, skipped, updateToolbar };
+  const control = { card, done, skipped, updateTimeline };
   const controls = progressControls.get(key) || [];
   controls.push(control);
   progressControls.set(key, controls);
@@ -168,16 +206,16 @@ function addProgress(card, event, key, updateToolbar) {
     mark.setAttribute('aria-hidden', 'true');
     button.prepend(mark);
     button.addEventListener('click', () => {
+      const previous = new Map(activityProgress);
       const next = activityProgress.get(key) === state ? '' : state;
+      activityProgress.delete(key);
       if (next) activityProgress.set(key, next);
-      else activityProgress.delete(key);
-      for (const matching of controls) showProgress(matching, next);
-      for (const update of new Set(controls.map(matching => matching.updateToolbar))) update();
-      try {
-        localStorage.setItem(progressStorage, JSON.stringify(Object.fromEntries(activityProgress)));
-      } catch {
-        // Keep progress available for this visit when browser storage is disabled.
-      }
+      syncProgress(key);
+      pendingUndo = { key, previous, focusTarget: document.activeElement };
+      const message = next === 'done' ? 'Marked done' : next === 'skipped' ? 'Marked skipped' : 'Activity reopened';
+      document.querySelector('#progress-undo-message').textContent = message;
+      progressAnnouncement.textContent = `${event.title}. ${message}. Undo available.`;
+      progressUndo.hidden = false;
     });
     group.append(button);
   }
@@ -190,8 +228,15 @@ function jumpToStop(id) {
   const card = document.getElementById(id);
   const hash = `#${id}`;
   if (window.location.hash !== hash) window.location.hash = hash;
-  card.scrollIntoView({ block: 'start' });
+  scrollToTarget(card);
   card.focus({ preventScroll: true });
+}
+
+function scrollToTarget(target) {
+  if (!target) return;
+  const details = target.closest('details');
+  if (details) details.open = true;
+  target.scrollIntoView({ block: 'start' });
 }
 
 function timelineToolbar(stops, id) {
@@ -241,17 +286,51 @@ function timelineToolbar(stops, id) {
 }
 
 function eventList(timeline, id, activityDay) {
-  const stops = timeline.map((event, index) => ({
-    event,
-    key: activityKey(event, activityDay),
-    stopId: `${id}-stop-${index + 1}`
-  }));
-  const { toolbar, update } = timelineToolbar(stops, id);
-  const events = element('ol', 'timeline');
-  for (const { event, key, stopId } of stops) {
+  const stops = timeline.map((event, index) => {
+    const stopId = `${id}-stop-${index + 1}`;
     const card = element('li', 'event');
     card.id = stopId;
     card.tabIndex = -1;
+    return { event, index, key: activityKey(event, activityDay), stopId, card };
+  });
+  const stopsByKey = new Map(stops.map(stop => [stop.key, stop]));
+  const { toolbar, update } = timelineToolbar(stops, id);
+  const events = element('ol', 'timeline');
+  const finished = element('details', 'finished-activities');
+  const finishedSummary = element('summary', 'finished-summary');
+  const finishedEvents = element('ol', 'timeline finished-timeline');
+  finished.append(finishedSummary, finishedEvents);
+
+  function updateFinishedCount() {
+    const count = finishedEvents.childElementCount;
+    finished.hidden = count === 0;
+    if (!count) finished.open = false;
+    finishedSummary.textContent = `Done & skipped (${count})`;
+  }
+
+  function updateTimeline(key) {
+    const { card, index } = stopsByKey.get(key);
+    const marked = activityProgress.has(key);
+    const destination = marked ? finishedEvents : events;
+    const markedKeys = [...activityProgress.keys()].filter(activity => stopsByKey.has(activity));
+    const following = marked ? stopsByKey.get(markedKeys[markedKeys.indexOf(key) + 1])?.card :
+      stops.slice(index + 1).find(stop => !activityProgress.has(stop.key))?.card;
+
+    if (card.parentElement !== destination || card.nextElementSibling !== (following || null)) {
+      const neighbor = card.nextElementSibling || card.previousElementSibling;
+      const hadFocus = card.contains(document.activeElement);
+      destination.insertBefore(card, following || null);
+      updateFinishedCount();
+      if (hadFocus) {
+        const focusTarget = neighbor || (marked && !finished.open ? finishedSummary : card);
+        focusTarget.focus({ preventScroll: true });
+        focusTarget.scrollIntoView({ block: 'nearest' });
+      }
+    }
+    update();
+  }
+
+  for (const { event, key, card } of stops) {
     const meta = element('div', 'event-meta');
     meta.append(element('span', 'event-time', event.time));
     if (event.mode) meta.append(element('span', 'event-mode', event.mode));
@@ -259,11 +338,16 @@ function eventList(timeline, id, activityDay) {
     card.append(meta, element('h4', '', event.title));
     addList(card, displayDetails(event), 'event-details');
     addLinks(card, event.links);
-    addProgress(card, event, key, update);
-    events.append(card);
+    addProgress(card, event, key, updateTimeline);
+    if (!activityProgress.has(key)) events.append(card);
   }
+  for (const key of activityProgress.keys()) {
+    const stop = stopsByKey.get(key);
+    if (stop) finishedEvents.append(stop.card);
+  }
+  updateFinishedCount();
   const section = document.createDocumentFragment();
-  section.append(toolbar, events);
+  section.append(toolbar, events, finished);
   return section;
 }
 
@@ -371,7 +455,11 @@ function itineraryPanel(day, index) {
   const notes = element('section', 'day-section');
   notes.id = `${id}-notes`;
   notes.append(element('h3', '', 'Notes and backups'));
-  for (const note of day.notes) notes.append(notePanel(note));
+  for (const [index, note] of day.notes.entries()) {
+    const detail = notePanel(note);
+    detail.id = `${id}-notes-${index + 1}`;
+    notes.append(detail);
+  }
   panel.append(notes);
   addGallery(panel, window.tripGalleries?.[day.day]);
   return panel;
@@ -405,11 +493,11 @@ function applyHash() {
   if (dateAnchors.has(day)) {
     setDate(day);
     const target = document.getElementById(hash) || dayPanels.get(day);
-    target.scrollIntoView({ block: 'start' });
+    scrollToTarget(target);
   } else {
     if (/^haneda-route($|-stop-)/.test(hash)) setDate(28);
     else if (!hash || !dayPanels.size) setDate(days[0].day);
-    if (hash) document.getElementById(hash)?.scrollIntoView({ block: 'start' });
+    if (hash) scrollToTarget(document.getElementById(hash));
   }
 }
 

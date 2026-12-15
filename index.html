@@ -7,14 +7,20 @@
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="A day-by-day winter itinerary for Japan, December 17–29, 2026.">
   <title>Japan in winter · December 2026</title>
-  <link rel="stylesheet" href="./styles.css?v=2">
-  <script defer src="./data/early.js?v=2"></script>
-  <script defer src="./data/mid.js?v=2"></script>
-  <script defer src="./data/late.js?v=2"></script>
-  <script defer src="./data/appendices.js"></script>
-  <script defer src="./data/resources.js"></script>
-  <script defer src="./data/gallery.js"></script>
-  <script defer src="./app.js?v=2"></script>
+  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./search.css?v=4">
+  <link rel="stylesheet" href="./travel-tools.css?v=4">
+  <link rel="stylesheet" href="./offline.css?v=4">
+  <script defer src="./data/early.js?v=4"></script>
+  <script defer src="./data/mid.js?v=4"></script>
+  <script defer src="./data/late.js?v=4"></script>
+  <script defer src="./data/appendices.js?v=4"></script>
+  <script defer src="./data/resources.js?v=4"></script>
+  <script defer src="./data/gallery.js?v=4"></script>
+  <script defer src="./app.js?v=4"></script>
+  <script defer src="./search.js?v=4"></script>
+  <script defer src="./travel-tools.js?v=4"></script>
+  <script defer src="./offline.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#itinerary">Skip to itinerary</a>
@@ -49,6 +55,7 @@
     <section class="resources wrap" id="trip-resources" aria-labelledby="resources-title">
       <p class="section-kicker">Trip planning</p>
       <h2 id="resources-title">Trip resources</h2>
+      <div id="offline-controls" class="offline-controls"></div>
       <nav class="resource-menu" id="resource-menu" aria-label="Trip resources"></nav>
       <div id="resource-content"></div>
     </section>
@@ -62,6 +69,13 @@
     <button type="button" id="next-date" aria-label="Next date">›</button>
     <button type="button" class="dock-menu" id="open-trip-menu" aria-haspopup="dialog" aria-controls="trip-menu"><span aria-hidden="true">☰</span> Menu</button>
   </nav>
+
+  <div id="progress-undo" class="progress-undo" hidden>
+    <span id="progress-undo-message"></span>
+    <button id="undo-progress-change" type="button">Undo</button>
+    <button id="dismiss-progress-undo" type="button" aria-label="Dismiss progress message">×</button>
+  </div>
+  <span id="progress-announcement" class="sr-only" role="status"></span>
 
   <dialog id="trip-menu" class="trip-menu" aria-labelledby="trip-menu-title">
     <header class="menu-heading">

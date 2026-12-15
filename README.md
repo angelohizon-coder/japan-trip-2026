@@ -1,6 +1,8 @@
 # Japan in winter
 
-A static itinerary for December 17–29, 2026. Select a date or open a direct link such as `#dec-24`. Tap **Done** or **Skipped** on any timeline card. Tap the selected button again to clear it. Progress is saved in the current browser for the current site address.
+A static itinerary for December 17–29, 2026. Select a date, search the trip, or open a direct link such as `#dec-24`. Tap **Done** or **Skipped** to move a card into the finished group. Use **Undo** to reverse the last change, or reopen a card by tapping its selected status. Progress is saved in the current browser for the current site address.
+
+To take the trip offline, visit the HTTPS site or the localhost preview while connected. In **Trip resources**, choose **Save for offline** and wait for confirmation, then reopen the same site address in that browser. The itinerary and photos are saved locally. External maps and booking pages require a connection.
 
 ## Local preview
 
