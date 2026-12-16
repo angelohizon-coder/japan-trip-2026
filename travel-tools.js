@@ -180,11 +180,12 @@
     const options = card.orders || [card];
     const phrase = element('p', 'travel-staff-phrase', options[0].phrase);
     phrase.lang = 'ja';
+    phrase.setAttribute('aria-live', 'polite');
     const meaning = element('p', 'travel-aid-detail', options[0].meaning);
     dialog.append(title);
 
     if (options.length > 1) {
-      const label = element('label', 'travel-option-label', 'Meal option');
+      const label = element('label', 'travel-option-label', card.optionLabel);
       const select = element('select', 'travel-option-select');
       select.id = `${card.id}-option`;
       label.htmlFor = select.id;
@@ -248,8 +249,9 @@
       const button = phraseButton({
         id: `${stopId}-order`,
         title: event.title,
-        orders: event.orders
-      }, 'Order in Japanese');
+        orders: event.orders,
+        optionLabel: event.orderAction ? 'Choose a phrase' : 'Meal option'
+      }, event.orderAction || 'Order in Japanese');
       button.classList.add('travel-staff-inline');
       progress.before(button);
     }

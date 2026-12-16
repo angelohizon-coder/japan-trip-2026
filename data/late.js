@@ -151,6 +151,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (10–15 min)",
         "title": "Leave bags at Hotel Gracery Tamachi",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Leave bags before check-in",
+            "phrase": "ちぇっくいんの まえに、にもつを あずかって いただけますか。",
+            "meaning": "Could you hold my luggage before check-in?"
+          }
+        ],
         "details": [
           "Tamachi P4 → Gracery via Shibaura/East Exit. Allow 10–15 min to leave bags. Depart by 10:15. Hotel access · Bag storage · Tenfuku lunch option"
         ],
@@ -344,6 +352,19 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shopping",
         "title": "Gunpla at Yodobashi",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "MG 1/100 Sazabi Ver.Ka",
+            "phrase": "えむじいの ひゃくぶんのいち、さざびい ばあじょん かときは ありますか。",
+            "meaning": "Do you have the MG 1/100 Sazabi Ver.Ka?"
+          },
+          {
+            "label": "Optional HG 1/144 Aerial Rebuild",
+            "phrase": "えいちじいの ひゃくよんじゅうよんぶんのいち、がんだむえありある かいしゅうがたは ありますか。",
+            "meaning": "Do you have the HG 1/144 Gundam Aerial Rebuild?"
+          }
+        ],
         "details": [
           "Gunpla at Yodobashi 6F. Prioritize Sazabi Ver.Ka and leave room for its box. Ask for Aerial Rebuild if in stock."
         ],
@@ -378,6 +399,24 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shopping",
         "title": "Figures and cards at Radio Kaikan",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Kaiyodo Danbo Mini NR034",
+            "phrase": "だんぼおみにの えぬあある034は ありますか。",
+            "meaning": "Do you have the Danbo Mini NR034?"
+          },
+          {
+            "label": "Spider-Man No Way Home BE@RBRICK",
+            "phrase": "すぱいだあまん、のおうぇいほおむの べあぶりっくは ありますか。",
+            "meaning": "Do you have the Spider-Man: No Way Home BE@RBRICK?"
+          },
+          {
+            "label": "Card Labo Meowth Art Rare singles",
+            "phrase": "えむ6ええの にゃあすの ああとれあを さがしています。115と117と120は ばらで ありますか。",
+            "meaning": "I'm looking for the M6a Meowth Art Rares. Do you have 115/103, 117/103, and 120/103 as singles?"
+          }
+        ],
         "details": [
           "Gift shopping at Radio Kaikan. Try Kaiyodo 5F for Danbo Mini, hobby shops for Spider-Man BE@RBRICK and Card Labo 9F for three Meowth singles. Kaiyodo Hobby Lobby 5F ·"
         ],
@@ -430,14 +469,14 @@ window.tripDays = (window.tripDays || []).concat([
         "status": "Planned",
         "orders": [
           {
-            "label": "Ask for one seat",
-            "phrase": "ひとりです。せきは ありますか。",
-            "meaning": "Just one person. Is there a seat available?"
-          },
-          {
             "label": "Motomura 130 g beef-cutlet set",
             "phrase": "130ぐらむの ぎゅうかつていしょくを おねがいします。",
             "meaning": "The 130-gram beef-cutlet set, please."
+          },
+          {
+            "label": "Ask for one seat",
+            "phrase": "ひとりです。せきは ありますか。",
+            "meaning": "Just one person. Is there a seat available?"
           },
           {
             "label": "Mansei backup · Pork-cutlet sandwich",
@@ -488,6 +527,19 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Visit",
         "title": "Pedestrian street and arcade",
         "status": "Conditional",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "BOOKOFF backup · The three used volume ones",
+            "phrase": "るりどらごん、ふらいんぐうぃっち、そうそうのふりいれんの ちゅうこの1かんは、それぞれ ありますか。",
+            "meaning": "Do you have used copies of volume 1 of RuriDragon, Flying Witch and Frieren?"
+          },
+          {
+            "label": "Hareruya2 backup · Japanese Pokémon booster",
+            "phrase": "にほんごの ぽけもんかあどの みかいふうぱっくは ありますか。",
+            "meaning": "Do you have a sealed Japanese Pokémon booster pack?"
+          }
+        ],
         "details": [
           "Chūō-dōri is car-free 13:00–17:00 in fair weather. Finish shopping for gifts or try Taito HEY. Leave by 14:55. Street hours · Card Rush · BOOKOFF"
         ],
@@ -532,6 +584,11 @@ window.tripDays = (window.tripDays || []).concat([
         "status": "Planned",
         "orders": [
           {
+            "label": "Hot coffee",
+            "phrase": "ほっとこおひいを ひとつ おねがいします。",
+            "meaning": "One hot coffee, please."
+          },
+          {
             "label": "Ask to sit in",
             "phrase": "ひとりです。てんないで おねがいします。",
             "meaning": "Just one person. For here, please."
@@ -575,6 +632,24 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shopping",
         "title": "Pantry gifts at TAKEYA1",
         "status": "Optional",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Ito En 100% matcha, 30 g",
+            "phrase": "いとうえんの まっちゃ100ぱあせんと、30ぐらむは ありますか。",
+            "meaning": "Do you have the 30-gram Ito En 100% matcha?"
+          },
+          {
+            "label": "Uji hojicha KitKat 10-pack",
+            "phrase": "うじほうじちゃの きっとかっと、10こいりは ありますか。",
+            "meaning": "Do you have the 10-pack of Uji hojicha KitKats?"
+          },
+          {
+            "label": "Find the furikake",
+            "phrase": "ふりかけは どこですか。",
+            "meaning": "Where is the furikake seasoning?"
+          }
+        ],
         "details": [
           "Optional pantry gifts on TAKEYA1 1F. Pick up furikake and Ito En 100% matcha, and Uji hojicha KitKat 10-pack. AEON Shinonome"
         ],
@@ -606,6 +681,39 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shopping",
         "title": "Toiletries and tax counter",
         "status": "Optional",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "&honey Melty styling stick 4.0",
+            "phrase": "あんどはにい めるてぃの すたいりんぐすてぃっく 4.0は ありますか。",
+            "meaning": "Do you have the &honey Melty styling stick 4.0?"
+          },
+          {
+            "label": "Find Rohto eye drops",
+            "phrase": "ろおとの めぐすりは どこですか。",
+            "meaning": "Where are the Rohto eye drops?"
+          },
+          {
+            "label": "Bioré UV Aqua Rich Watery Gel, 70 mL",
+            "phrase": "びおれ ゆうぶい あくありっちの うぉおたりいじぇる、70みりりっとるは ありますか。",
+            "meaning": "Do you have the 70 mL Bioré UV Aqua Rich Watery Gel?"
+          },
+          {
+            "label": "Acnes 25 Medical Mist b, 100 mL",
+            "phrase": "あくねす25 めでぃかるみすと びい、100みりりっとるは ありますか。",
+            "meaning": "Do you have the 100 mL Acnes 25 Medical Mist b?"
+          },
+          {
+            "label": "Melano CC serum, 20 mL",
+            "phrase": "めらの しいしいの びようえき、20みりりっとるは ありますか。",
+            "meaning": "Do you have the 20 mL Melano CC serum?"
+          },
+          {
+            "label": "Request the tax-free counter procedure",
+            "phrase": "めんぜいの てつづきを おねがいします。",
+            "meaning": "I'd like to complete the tax-free procedure, please."
+          }
+        ],
         "details": [
           "Optional TAKEYA1 gifts. On 2F, find styling stick. On 3F, find eye drops and Bioré, Acnes and Melano CC. Use the 3F tax counter for eligible purchases of ¥5,000+ before tax."
         ],
@@ -664,6 +772,29 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shopping",
         "title": "Ueno shops and Hokkaido food fair",
         "status": "Optional",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Onitsuka Tiger MEXICO 66, yellow and black",
+            "phrase": "おにつかたいがあの めきしこ66で、きいろと くろの くつは ありますか。さいずを ためしても いいですか。",
+            "meaning": "Do you have the yellow-and-black Onitsuka Tiger MEXICO 66? May I try on a pair?"
+          },
+          {
+            "label": "Mary’s Fancy Chocolate 12- or 20-piece box",
+            "phrase": "めりいずの ふぁんしいちょこれえとで、12こいりか 20こいりは ありますか。",
+            "meaning": "Do you have a 12- or 20-piece box of Mary’s Fancy Chocolate?"
+          },
+          {
+            "label": "Find the Hokkaido food fair",
+            "phrase": "ほっかいどうの ぶっさんてんは どこですか。",
+            "meaning": "Where is the Hokkaido food fair?"
+          },
+          {
+            "label": "Find the tax-free counter",
+            "phrase": "めんぜいの てつづきは どこで できますか。",
+            "meaning": "Where can I complete the tax-free procedure?"
+          }
+        ],
         "details": [
           "Choose shoes (PARCO_ya 1F), family chocolates (Matsuzakaya 1F) or the Hokkaido food fair (Matsuzakaya 6F, Dec 11–30, until 19:00 today). Allow time for the M2 tax counter. Leave by 17:22. Hokkaido Food Fair if time"
         ],
@@ -728,6 +859,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Errand",
         "title": "Check in and pack",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Check in at Gracery",
+            "phrase": "よやくしています。ちぇっくいんを おねがいします。",
+            "meaning": "I have a reservation. I'd like to check in, please."
+          }
+        ],
         "details": [
           "Check in, pack the Gunpla first and cushion the chocolates. Keep tomorrow’s clothes and tax-free goods accessible."
         ],
@@ -802,6 +941,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (3–5 min)",
         "title": "Buy breakfast supplies",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Find bread and bottled coffee",
+            "phrase": "ぱんと ぼとるの こおひいは どこですか。",
+            "meaning": "Where are the bread and bottled coffee?"
+          }
+        ],
         "details": [
           "Yakiniku LIKE → Life Musubu Tamachi for breakfast supplies."
         ],
@@ -1096,6 +1243,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (10–15 min)",
         "title": "Checkout and walk to Tamachi",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Check out and leave your bags",
+            "phrase": "ちぇっくあうとを おねがいします。ごごまで にもつを あずかって いただけますか。",
+            "meaning": "I'd like to check out. Could you hold my luggage until the afternoon?"
+          }
+        ],
         "details": [
           "Gracery Tamachi → Tamachi East Entrance. Check out and leave bags at reception if arranged. Reach the entrance by 09:25–09:35 and P3 by 09:45. Hotel access"
         ],
@@ -1164,6 +1319,19 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Visit",
         "title": "Maxell Aqua Park and dolphin show",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Buy one Aqua Park adult admission ticket",
+            "phrase": "おとなの にゅうじょうけんを 1まい おねがいします。",
+            "meaning": "One adult admission ticket, please."
+          },
+          {
+            "label": "Find the 11:30 dolphin show",
+            "phrase": "11じ30ぷんの いるかの しょおは どこで みられますか。",
+            "meaning": "Where can I see the 11:30 dolphin show?"
+          }
+        ],
         "details": [
           "Maxell Aqua Park Shinagawa opens at 10:00. Enter at 10:15, ¥2,800. See the jellyfish, then reach The Stadium (2F) by 11:15 for the 11:30–11:45 dolphin show. Leave by 12:10. Official web ticket · Show times"
         ],
@@ -1330,6 +1498,11 @@ window.tripDays = (window.tripDays || []).concat([
         "status": "Planned",
         "orders": [
           {
+            "label": "Check for cinnamon-sugar churros",
+            "phrase": "しなもんしゅがあの ちゅろすは ありますか？ あれば ひとつ おねがいします。",
+            "meaning": "Do you have cinnamon-sugar churros? If so, one please."
+          },
+          {
             "label": "Ask about the lounge",
             "phrase": "ひとりです。らうんじを つかいたいです。りょうきんは いくらですか。",
             "meaning": "Just one person. I'd like to use the lounge. How much is the charge?"
@@ -1407,6 +1580,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Errand",
         "title": "Collect and repack luggage",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Collect your stored luggage",
+            "phrase": "あずけた にもつを うけとりたいです。",
+            "meaning": "I'd like to collect the luggage I left here."
+          }
+        ],
         "details": [
           "Collect your suitcase and sort purchases at Gracery. Leave by 16:25.",
           "Put your passport, boarding pass and charger in your airport pouch. Keep a change of clothes accessible if you plan to shower at Haneda."
@@ -1483,14 +1664,14 @@ window.tripDays = (window.tripDays || []).concat([
         "status": "Planned",
         "orders": [
           {
-            "label": "Ask for one counter seat",
-            "phrase": "ひとりです。かうんたあせきは ありますか。",
-            "meaning": "Just one person. Is there a counter seat available?"
-          },
-          {
             "label": "Tonkatsu Aoki pork-loin set",
             "phrase": "ろおすかつていしょくを おねがいします。",
             "meaning": "The pork-loin cutlet set, please."
+          },
+          {
+            "label": "Ask for one counter seat",
+            "phrase": "ひとりです。かうんたあせきは ありますか。",
+            "meaning": "Just one person. Is there a counter seat available?"
           },
           {
             "label": "Tenya backup · Tempura rice bowl to take away",
@@ -1536,6 +1717,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Train",
         "title": "Keikyu Kamata to Tenkūbashi",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Check the train stops at Tenkūbashi",
+            "phrase": "この でんしゃは、てんくうばしに とまりますか。",
+            "meaning": "Does this train stop at Tenkūbashi?"
+          }
+        ],
         "details": [
           "Keikyu Kamata P4 → Tenkūbashi P1. Keikyu Airport Line express, ¥180 IC. Backup 18:38–18:44. Keikyu times",
           "Keikyu Kamata P4 → Tenkūbashi P1 Keikyu Airport Line express. Backup 18:38 → 18:44."
@@ -1648,6 +1837,19 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Personal",
         "title": "Terminal 3 shower and restroom",
         "status": "Optional",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Request a 30-minute shower",
+            "phrase": "しゃわあを 30ぷん つかいたいです。",
+            "meaning": "I'd like to use the shower for 30 minutes."
+          },
+          {
+            "label": "Confirm the towel",
+            "phrase": "たおるは ついていますか。",
+            "meaning": "Is a towel included?"
+          }
+        ],
         "details": [
           "T3 Arrivals 2F, before security. Walk-in shower, open 24h. ¥1,500 for 30 min with towel. Allow for a queue. If long, use the restroom and continue to Departures. Haneda T3 shower"
         ],
@@ -1667,6 +1869,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (5 min)",
         "title": "Walk to the tax-refund kiosk",
         "status": "Conditional",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Find the customs verification kiosk",
+            "phrase": "めんぜいで かった ものが あります。ぜいかんの かくにんは どこで できますか。",
+            "meaning": "I bought tax-free items. Where can I complete customs verification?"
+          }
+        ],
         "details": [
           "T3 showers, 2F → T3 tax-refund kiosk, 3F Only if claiming. Allow time for any Customs inspection."
         ],
@@ -1682,6 +1892,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (10–15 min)",
         "title": "Option B · Capsule Toy Fest",
         "status": "Optional",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Find the change machine",
+            "phrase": "りょうがえきは どこですか。",
+            "meaning": "Where is the change machine?"
+          }
+        ],
         "details": [
           "Option B. T3 Arrivals 2F → Capsule Toy Fest, Airport Garden 1F via the covered walkway."
         ],
@@ -1784,6 +2002,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Airport",
         "title": "PAL bag drop, security and immigration",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Check your luggage",
+            "phrase": "この にもつを あずけたいです。",
+            "meaning": "I'd like to check this luggage."
+          }
+        ],
         "details": [
           "PAL bag drop, T3 3F → airside via security and departure immigration. If airside by 23:55 and Tokyo Sky Kitchen is near your gate, try Rokurinsha dipping noodles. If busy, get a rice ball at Udon Stand Tokyo. Leave by 00:10 for the 00:35 gate target or earlier boarding-pass time.",
           "PAL bag drop, 3F → Haneda T3 airside Clear security and departure immigration."
@@ -2074,6 +2300,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (10 min)",
         "title": "Walk to the PR423 gate",
         "status": "Planned",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Find the gate for PR423",
+            "phrase": "ぴいあある423びんの とうじょうぐちは どこですか。",
+            "meaning": "Where is the boarding gate for flight PR423?"
+          }
+        ],
         "details": [
           "gate-area restroom → PR423 gate Follow the earlier time on your boarding pass."
         ],
@@ -2269,14 +2503,14 @@ window.tripHaneda = [
     "status": "Planned",
     "orders": [
       {
-        "label": "Ask for one counter seat",
-        "phrase": "ひとりです。かうんたあせきは ありますか。",
-        "meaning": "Just one person. Is there a counter seat available?"
-      },
-      {
         "label": "Tonkatsu Aoki pork-loin set",
         "phrase": "ろおすかつていしょくを おねがいします。",
         "meaning": "The pork-loin cutlet set, please."
+      },
+      {
+        "label": "Ask for one counter seat",
+        "phrase": "ひとりです。かうんたあせきは ありますか。",
+        "meaning": "Just one person. Is there a counter seat available?"
       },
       {
         "label": "Tenya backup · Tempura rice bowl to take away",
@@ -2322,6 +2556,14 @@ window.tripHaneda = [
     "mode": "Train",
     "title": "Keikyu Kamata to Tenkūbashi",
     "status": "Planned",
+    "orderAction": "Ask in Japanese",
+    "orders": [
+      {
+        "label": "Check the train stops at Tenkūbashi",
+        "phrase": "この でんしゃは、てんくうばしに とまりますか。",
+        "meaning": "Does this train stop at Tenkūbashi?"
+      }
+    ],
     "details": [
       "Keikyu Kamata P4 → Tenkūbashi P1. Keikyu Airport Line express, ¥180 IC. Backup 18:38–18:44. Keikyu times"
     ],
@@ -2424,6 +2666,19 @@ window.tripHaneda = [
     "mode": "Personal",
     "title": "Terminal 3 shower and restroom",
     "status": "Optional",
+    "orderAction": "Ask in Japanese",
+    "orders": [
+      {
+        "label": "Request a 30-minute shower",
+        "phrase": "しゃわあを 30ぷん つかいたいです。",
+        "meaning": "I'd like to use the shower for 30 minutes."
+      },
+      {
+        "label": "Confirm the towel",
+        "phrase": "たおるは ついていますか。",
+        "meaning": "Is a towel included?"
+      }
+    ],
     "details": [
       "T3 Arrivals 2F, before security. Walk-in shower, open 24h. ¥1,500 for 30 min with towel. Allow for a queue. If long, use the restroom and continue to Departures. Haneda T3 shower"
     ],
@@ -2443,6 +2698,14 @@ window.tripHaneda = [
     "mode": "Walk (5 min)",
     "title": "Walk to the tax-refund kiosk",
     "status": "Conditional",
+    "orderAction": "Ask in Japanese",
+    "orders": [
+      {
+        "label": "Find the customs verification kiosk",
+        "phrase": "めんぜいで かった ものが あります。ぜいかんの かくにんは どこで できますか。",
+        "meaning": "I bought tax-free items. Where can I complete customs verification?"
+      }
+    ],
     "details": [
       "T3 showers, 2F → T3 tax-refund kiosk, 3F Only if claiming. Allow time for any Customs inspection."
     ],
@@ -2485,6 +2748,14 @@ window.tripHaneda = [
     "mode": "Walk (10–15 min)",
     "title": "Option B · Capsule Toy Fest",
     "status": "Optional",
+    "orderAction": "Ask in Japanese",
+    "orders": [
+      {
+        "label": "Find the change machine",
+        "phrase": "りょうがえきは どこですか。",
+        "meaning": "Where is the change machine?"
+      }
+    ],
     "details": [
       "Option B. T3 Arrivals 2F → Capsule Toy Fest, Airport Garden 1F via the covered walkway."
     ],
@@ -2560,6 +2831,14 @@ window.tripHaneda = [
     "mode": "Airport",
     "title": "PAL bag drop, security and immigration",
     "status": "Planned",
+    "orderAction": "Ask in Japanese",
+    "orders": [
+      {
+        "label": "Check your luggage",
+        "phrase": "この にもつを あずけたいです。",
+        "meaning": "I'd like to check this luggage."
+      }
+    ],
     "details": [
       "PAL bag drop, T3 3F → airside via security and departure immigration. If airside by 23:55 and Tokyo Sky Kitchen is near your gate, try Rokurinsha dipping noodles. If busy, get a rice ball at Udon Stand Tokyo. Leave by 00:10 for the 00:35 gate target or earlier boarding-pass time."
     ],
@@ -2625,6 +2904,14 @@ window.tripHaneda = [
     "mode": "Walk (10 min)",
     "title": "Walk to the PR423 gate",
     "status": "Planned",
+    "orderAction": "Ask in Japanese",
+    "orders": [
+      {
+        "label": "Find the gate for PR423",
+        "phrase": "ぴいあある423びんの とうじょうぐちは どこですか。",
+        "meaning": "Where is the boarding gate for flight PR423?"
+      }
+    ],
     "details": [
       "gate-area restroom → PR423 gate Follow any earlier boarding-pass time."
     ],

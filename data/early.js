@@ -244,7 +244,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "T3 map",
             "url": "https://tokyo-haneda.com/en/floor/floor-guide.html?area=9&tab=terminal3"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Welcome Suica · where to get one",
+            "phrase": "すみません。うぇるかむ すいかは どこで かえますか？",
+            "meaning": "Excuse me. Where can I buy a Welcome Suica?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈16:00–16:05",
@@ -259,7 +267,25 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "T3 map",
             "url": "https://tokyo-haneda.com/en/floor/floor-guide.html?area=9&tab=terminal3"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Disposable pocket warmers",
+            "phrase": "つかいすての かいろを ひとつ おねがいします。",
+            "meaning": "One disposable heat pack, please."
+          },
+          {
+            "label": "Find the pocket warmers",
+            "phrase": "すみません。かいろは どこに ありますか？",
+            "meaning": "Excuse me. Where are the pocket warmers?"
+          },
+          {
+            "label": "Air Lawson · ask for onigiri",
+            "phrase": "おにぎりは どこに ありますか？",
+            "meaning": "Where are the rice balls?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈16:15–16:20",
@@ -357,7 +383,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Station exits",
             "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/nihombashi.html"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Tsukushi Hotel · check in",
+            "phrase": "ひとりで よやくしています。ちぇっくいんを おねがいします。",
+            "meaning": "I have a reservation for one. I’d like to check in, please."
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈18:00–18:15",
@@ -399,7 +433,30 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Tea shop",
             "url": "https://prolabo.co.jp/salon/estheprolabo-nihonbashi/"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Esthe Pro Labo · Gran Pro collagen tea",
+            "phrase": "ぐらんぷろの こらあげんてぃいの じゅっぽういりは ありますか？\nあれば、ひとはこ おねがいします。",
+            "meaning": "Do you have the 10-bag box of Gran Pro collagen tea? If so, one box, please."
+          },
+          {
+            "label": "Pokémon Center Tokyo DX · sealed Japanese booster",
+            "phrase": "ぽけもんかあどの にほんごばんの かくちょうぱっくを、みかいふうで いっぱっく おねがいします。",
+            "meaning": "One sealed Japanese-language Pokémon booster pack, please."
+          },
+          {
+            "label": "Takashimaya Main B1 · Mary’s Fancy Chocolate",
+            "phrase": "めりいの ふぁんしいちょこれえとで、じゅうにこいりは ありますか？",
+            "meaning": "Do you have a 12-piece box of Mary’s Fancy Chocolate?"
+          },
+          {
+            "label": "Takashimaya Main B1 · Morozoff cookies",
+            "phrase": "もろぞふの くっきいで、ろっこいりは ありますか？",
+            "meaning": "Do you have a six-piece box of Morozoff cookies?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈18:25–18:32",
@@ -456,8 +513,13 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Tamai Honten · small grilled anago rice box",
-            "phrase": "ひとりです。かうんたあのせきはありますか？\nあなごのはこめしのこばこをひとつおねがいします。",
-            "meaning": "Just one person. Is there a counter seat? One small grilled anago rice box, please."
+            "phrase": "あなごの はこめしの こばこを ひとつ おねがいします。",
+            "meaning": "One small grilled anago rice box, please."
+          },
+          {
+            "label": "Tamai Honten · ask for a counter seat",
+            "phrase": "ひとりです。かうんたあのせきはありますか？",
+            "meaning": "Just one person. Is there a counter seat?"
           },
           {
             "label": "Hashiguchi · four yakitori skewers",
@@ -883,7 +945,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Wangfujing · char siu noodles and pork soup dumplings",
-            "phrase": "ちゃあしゅうめんをひとつと、ぶたにくのしょうろんぽうをみっつおねがいします。",
+            "phrase": "ちゃあしゅうめんを ひとつと、ぶたにくの しょうろんぽうを みっつ おねがいします。",
             "meaning": "One order of char siu noodles and three pork soup dumplings, please."
           },
           {
@@ -930,7 +992,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Hikawa Maru visitor information",
             "url": "https://hikawamaru.nyk.com/user_guide.html"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Hikawa Maru · buy entry",
+            "phrase": "ひかわまるの にゅうじょうけんを、おとな いちまい おねがいします。",
+            "meaning": "One adult admission ticket for Hikawa Maru, please."
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈13:30–14:05",
@@ -960,7 +1030,25 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · directions",
             "url": "https://www.google.com/maps/dir/?api=1&origin=NYK+Hikawa+Maru&destination=BOOKOFF+PLUS+Yokohama+Isezaki+Mall&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "BOOKOFF PLUS · RuriDragon volume 1",
+            "phrase": "るりどらごんの いっかんは、ちゅうこで ありますか？",
+            "meaning": "Do you have a used copy of RuriDragon volume 1?"
+          },
+          {
+            "label": "BOOKOFF PLUS · Flying Witch volume 1",
+            "phrase": "ふらいんぐうぃっちの いっかんは、ちゅうこで ありますか？",
+            "meaning": "Do you have a used copy of Flying Witch volume 1?"
+          },
+          {
+            "label": "BOOKOFF PLUS · Frieren volume 1",
+            "phrase": "そうそうの ふりいれんの いっかんは、ちゅうこで ありますか？",
+            "meaning": "Do you have a used copy of Frieren volume 1?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈15:05–15:40",
@@ -990,7 +1078,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · directions",
             "url": "https://www.google.com/maps/dir/?api=1&origin=BOOKOFF+PLUS+Yokohama+Isezaki+Mall&destination=Cup+Noodles+Museum+Yokohama&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Pick up both workshop tickets",
+            "phrase": "よやくした ふたつの たいけんの ちけっとは、この きかいで うけとれますか？",
+            "meaning": "Can I pick up the tickets for both workshops I booked at this machine?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈15:44–15:50",
@@ -1023,9 +1119,18 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Tully’s at World Porters",
             "url": "https://www.yim.co.jp/shops/detail/60"
+          },
+          {
+            "label": "Today’s Coffee menu",
+            "url": "https://www.tullys.co.jp/menu/drink/coffee/todays.html"
           }
         ],
         "orders": [
+          {
+            "label": "Tully’s · Today’s Coffee, hot Short",
+            "phrase": "ほんじつの こおひいを しょおとで おねがいします。",
+            "meaning": "One short hot Today’s Coffee, please."
+          },
           {
             "label": "Tully’s · ask for a recommendation",
             "phrase": "てんないでおねがいします。おすすめののみものはなんですか？",
@@ -1094,8 +1199,25 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "eTix",
             "url": "https://www.etix.com/kketix/online/performanceReserve.jsp?performance_id=6919020&preview=false&cobrand=cupnoodles-museum.jp&country=US&language=en"
+          },
+          {
+            "label": "Workshop soup and toppings",
+            "url": "https://www.cupnoodles-museum.jp/en/yokohama/attractions/mc-factory/"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "My CUPNOODLES Factory · original soup and four toppings",
+            "phrase": "すうぷは かっぷぬうどるで、ぐは えび、たまご、ねぎ、こおんを おねがいします。",
+            "meaning": "Original Cup Noodles soup with shrimp, egg, green onion, and corn, please."
+          },
+          {
+            "label": "My CUPNOODLES Factory · show your workshop ticket",
+            "phrase": "ごご よじはんの まい かっぷぬうどる ふぁくとりいを よやくしています。\nこの さんかけんは ここで みせれば いいですか？",
+            "meaning": "I have a booking for My CUPNOODLES Factory at 16:30. Do I show the workshop voucher here?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈17:35–17:45",
@@ -1209,7 +1331,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Fukusei Rou · Atsugi pork offal",
-            "phrase": "あつぎのぶたほるもんのたれやきをひとつおねがいします。",
+            "phrase": "あつぎの ぶたほるもんの たれやきを ひとつ おねがいします。",
             "meaning": "One order of Atsugi grilled pork offal in sauce, please."
           },
           {
@@ -1593,7 +1715,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Station map",
             "url": "https://www.jreast.co.jp/en/e/stations/e675.html"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Kōriyama JR · check the Rapid Aizu fare",
+            "phrase": "しんかんせんから、かいそく あいづ いちごうに のりかえます。\nざいらいせんの うんちんは、あいしいかあどで はらえますか？",
+            "meaning": "I’m transferring from the Shinkansen to Rapid Aizu 1. Can I pay the local-line fare with an IC card?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "10:15–11:21",
@@ -1646,7 +1776,25 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Aizu Railway pass details",
             "url": "https://aizutetsudo.jp/ticket/outiyado/"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Ekitabi Desk · buy the Ōuchi-juku discount pass",
+            "phrase": "じゅうにがつ はつかに つかう おおうちじゅくの わりびききっぷを、いちまい おねがいします。",
+            "meaning": "One Ōuchi-juku discount pass for December 20, please."
+          },
+          {
+            "label": "Hirota · book the outbound shuttle",
+            "phrase": "じゅうにがつ はつかの、ゆのかみおんせんえき じゅうじはん はつ、おおうちじゅくゆきの さるゆうごうを、ひとりぶん よやくしたいです。",
+            "meaning": "I’d like to reserve one seat on the December 20 Saruyugō from Yunokami Onsen Station to Ōuchi-juku at 10:30."
+          },
+          {
+            "label": "Hirota · book the return shuttle separately",
+            "phrase": "じゅうにがつ はつかの、おおうちじゅく じゅうにじ さんじゅうごふん はつ、ゆのかみおんせんえきゆきの さるゆうごうを、ひとりぶん よやくしたいです。",
+            "meaning": "I’d like to reserve one seat on the December 20 Saruyugō from Ōuchi-juku back to Yunokami Onsen Station at 12:35."
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈11:38–11:43",
@@ -1661,7 +1809,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Washington Hotel · leave a bag before check-in",
+            "phrase": "きょう しゅくはくの よやくを しています。\nちぇっくいんまで、にもつを あずかって もらえますか？",
+            "meaning": "I have a reservation for tonight. Could you hold my luggage until check-in?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈11:55–12:00",
@@ -1703,8 +1859,13 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Aizu Yamajio Shokudō · mountain-salt ramen",
-            "phrase": "あいづやまじおらあめんをひとつおねがいします。",
+            "phrase": "あいづ やまじおらあめんを ひとつ おねがいします。",
             "meaning": "One bowl of Aizu mountain-salt ramen, please."
+          },
+          {
+            "label": "NewDays Kiosk · Takino’s sauce-katsu bento",
+            "phrase": "たきのの そおすかつの おべんとうは ありますか？",
+            "meaning": "Do you have Takino’s sauce-katsu bento?"
           }
         ]
       },
@@ -1778,7 +1939,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Iimoriyama-shita+bus+stop+%E9%A3%AF%E7%9B%9B%E5%B1%B1%E4%B8%8B%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizu+Sazaedo+%E4%BC%9A%E6%B4%A5%E3%81%95%E3%81%96%E3%81%88%E5%A0%82%2C+Iimoriyama%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Sazaedō · buy entry",
+            "phrase": "さざえどうの にゅうじょうけんを、おとな いちまい おねがいします。",
+            "meaning": "One adult admission ticket for Sazaedō, please."
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈13:25–13:38",
@@ -1858,7 +2027,20 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Castle exhibition",
             "url": "https://www.tsurugajo.com/tsurugajo-event/24676/"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Tsuruga Castle · buy entry to the keep",
+            "phrase": "てんしゅかくの にゅうじょうけんを、おとな いちまい おねがいします。",
+            "meaning": "One adult admission ticket for the castle keep, please."
+          },
+          {
+            "label": "Tsuruga Castle · ask about the winter exhibition",
+            "phrase": "ふゆの こうげいひんの てんじは どこですか？",
+            "meaning": "Where is the winter craft exhibition?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈15:15–15:45",
@@ -1921,9 +2103,18 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Eki Café",
             "url": "https://www.aizukanko.com/spot/1194"
+          },
+          {
+            "label": "Eki Café cold-brew coffee",
+            "url": "https://fukulabo.net/shop/shop.shtml?s=698"
           }
         ],
         "orders": [
+          {
+            "label": "Eki Café · cold-brew coffee",
+            "phrase": "みずだし こおひいを ひとつ おねがいします。",
+            "meaning": "One cold-brew coffee, please."
+          },
           {
             "label": "Eki Café · ask for a recommendation",
             "phrase": "こちらでいただきます。おすすめののみものはなんですか？",
@@ -1944,7 +2135,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Eki+Cafe+%E9%A7%85%E3%82%AB%E3%83%95%E3%82%A7%2C+Nanukamachi+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Washington Hotel · check in and collect your bag",
+            "phrase": "ちぇっくいんを おねがいします。\nさきほど あずけた にもつも うけとれますか？",
+            "meaning": "I’d like to check in, please. Can I also collect the luggage I left earlier?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈17:20–17:45",
@@ -1977,9 +2176,14 @@ window.tripDays = (window.tripDays || []).concat([
         ],
         "orders": [
           {
-            "label": "Shibukawa Donya · reservation and Aizu beef course",
-            "phrase": "18じにひとりでよやくしています。\nあいづぎゅうのすてえき120ぐらむのこおすをおねがいします。",
-            "meaning": "I have a reservation for one at 18:00. The 120 g Aizu beef steak course, please."
+            "label": "Shibukawa Donya · 120 g Aizu beef course",
+            "phrase": "あいづぎゅうの すてえき、ひゃくにじゅうぐらむの こおすを おねがいします。",
+            "meaning": "The 120 g Aizu beef steak course, please."
+          },
+          {
+            "label": "Shibukawa Donya · check in for dinner",
+            "phrase": "18じにひとりでよやくしています。",
+            "meaning": "I have a reservation for one at 18:00."
           }
         ]
       },
@@ -2410,7 +2614,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Full timetable",
             "url": "https://aizutetsudo.jp/wp-content/themes/aizutetsudo/assets/pdf/ozatoro_2026.pdf#page=1"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Saruyugō · verify the outbound shuttle",
+            "phrase": "じゅうじはんの おおうちじゅくゆきを よやくしています。\nこの ばすで あっていますか？",
+            "meaning": "I have a reservation for the 10:30 bus to Ōuchi-juku. Is this the right bus?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈10:50–10:56",
@@ -2452,7 +2664,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Misawaya · scallion soba",
-            "phrase": "ねぎそばをひとつおねがいします。",
+            "phrase": "ねぎそばを ひとつ おねがいします。",
             "meaning": "One order of scallion soba, please."
           },
           {
@@ -2488,7 +2700,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · viewpoint",
             "url": "https://www.google.com/maps/search/?api=1&query=Ouchi-juku+View+Point+%E5%A4%A7%E5%86%85%E5%AE%BF+%E8%A6%8B%E6%99%B4%E5%8F%B0%2C+Shimogo%2C+Fukushima"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Honjin Museum · optional entry ticket",
+            "phrase": "ほんじんの てんじかんの にゅうじょうけんを、おとな いちまい おねがいします。",
+            "meaning": "One adult admission ticket for the Honjin Museum, please."
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈11:57–12:05",
@@ -2518,7 +2738,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Ouchi-juku+Machinami+Exhibition+Hall+%E5%A4%A7%E5%86%85%E5%AE%BF%E7%94%BA%E4%B8%A6%E3%81%BF%E5%B1%95%E7%A4%BA%E9%A4%A8%2C+Shimogo%2C+Fukushima%2C+Japan&destination=Ouchi-juku+Daiichi+Parking+Lot+%E5%A4%A7%E5%86%85%E5%AE%BF%E7%AC%AC1%E9%A7%90%E8%BB%8A%E5%A0%B4%2C+Ouchi%2C+Shimogo%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Village shop · ask what hot drinks are available",
+            "phrase": "あたたかい のみものは なにが ありますか？",
+            "meaning": "What hot drinks do you have?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈12:20–12:24",
@@ -2561,7 +2789,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Full timetable",
             "url": "https://aizutetsudo.jp/wp-content/themes/aizutetsudo/assets/pdf/ozatoro_2026.pdf#page=1"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Saruyugō · verify the return shuttle",
+            "phrase": "じゅうにじ さんじゅうごふんの ゆのかみおんせんえきゆきを よやくしています。\nこの ばすで あっていますか？",
+            "meaning": "I have a reservation for the 12:35 bus to Yunokami Onsen Station. Is this the right bus?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈12:55–12:58",
@@ -2635,7 +2871,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "exhibition",
             "url": "https://fukunishi-honten.com/2026/10/14/%E5%9B%9B%E5%AD%A3%E3%81%AE%E3%81%86%E3%81%A4%E3%82%8D%E3%81%84%E5%B1%95%EF%BD%9E%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC-%E7%A6%8F%E8%A5%BF%E6%9C%AC%E5%BA%97%E6%89%80%E8%94%B5%E5%93%81%E3%82%88%E3%82%8A/"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Fukunishi Honten · buy entry to the scroll exhibition",
+            "phrase": "かけじくの てんらんかいの にゅうじょうけんを、おとな いちまい おねがいします。",
+            "meaning": "One adult ticket for the hanging-scroll exhibition, please."
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈15:32–15:45",
@@ -2677,7 +2921,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Pâtisserie Ar. · Aizu apple crumble tart",
-            "phrase": "あいづりんごのくらんぶるたるとをひとつおねがいします。",
+            "phrase": "あいづりんごの くらんぶるたるとを ひとつ おねがいします。",
             "meaning": "One Aizu apple crumble tart, please."
           }
         ]
@@ -2696,7 +2940,20 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=P%C3%A2tisserie+Ar.%2C+1-4-15+Chuo%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Food+Hall+Pivot+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%E9%A3%9F%E5%93%81%E9%A4%A8%E3%83%94%E3%83%9C%E3%83%83%E3%83%88%2C+1-10+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Food Hall Pivot · Gochisokan’s chicken-and-egg bento",
+            "phrase": "ごちそうかんの、とりにくと たまごやきの おべんとうは ありますか？",
+            "meaning": "Do you have Gochisokan’s chicken-and-tamagoyaki bento?"
+          },
+          {
+            "label": "Food Hall Pivot · Aizu apples",
+            "phrase": "あいづの りんごは ありますか？",
+            "meaning": "Do you have any Aizu apples?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "16:40–16:55 JST",
@@ -2763,7 +3020,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Marumo Shokudō · sauce katsudon",
-            "phrase": "そおすかつどんをひとつおねがいします。",
+            "phrase": "そおすかつどんを ひとつ おねがいします。",
             "meaning": "One sauce katsudon, please."
           },
           {
@@ -3219,7 +3476,25 @@ window.tripDays = (window.tripDays || []).concat([
             "url": "https://www.town.mishima.fukushima.jp/site/kankou/4824.html"
           }
         ],
-        "progressDay": 22
+        "progressDay": 22,
+        "orders": [
+          {
+            "label": "Mishima-juku · reserve the 10:20 return bus",
+            "phrase": "じゅうじ にじゅっぷんごろの あいづみやしたえきゆきの かえりの ばすを、ひとりぶん よやくしたいです。",
+            "meaning": "I’d like to reserve one seat on the return bus to Aizu-Miyashita Station around 10:20."
+          },
+          {
+            "label": "Mishima-juku · request the 13:20 backup",
+            "phrase": "じゅうじ にじゅっぷんの ばすが いっぱいなら、じゅうさんじ にじゅっぷんごろの ばすを よやくできますか？",
+            "meaning": "If the 10:20 bus is full, can I reserve the bus around 13:20?"
+          },
+          {
+            "label": "Mishima-juku · confirm the pickup point",
+            "phrase": "かえりの ばすは どこから のりますか？",
+            "meaning": "Where do I board the return bus?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈08:25–08:40",
@@ -3287,7 +3562,15 @@ window.tripDays = (window.tripDays || []).concat([
             "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
           }
         ],
-        "progressDay": 22
+        "progressDay": 22,
+        "orders": [
+          {
+            "label": "Mishima-juku roadside station · ask about hot drinks",
+            "phrase": "あたたかい のみものは なにが ありますか？",
+            "meaning": "What hot drinks do you have?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈10:05–10:08",
@@ -3357,7 +3640,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Futaba · yakisoba ramen",
-            "phrase": "やきそばらあめんをひとつおねがいします。",
+            "phrase": "やきそばらあめんを ひとつ おねがいします。",
             "meaning": "One yakisoba ramen, please."
           },
           {
@@ -3467,8 +3750,13 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Terminal Café & Shop · hot matcha milk",
-            "phrase": "あたたかいまっちゃみるくをひとつおねがいします。",
+            "phrase": "あたたかい まっちゃみるくを ひとつ おねがいします。",
             "meaning": "One hot matcha milk, please."
+          },
+          {
+            "label": "Call Takinoyu · confirm dinner for December 22",
+            "phrase": "じゅうにがつ にじゅうににちに、ひとりで しゅくはくの よやくを しています。\nゆうしょくは ついていますか？ ついていなければ、ついかできますか？",
+            "meaning": "I have a room reservation for one on December 22. Is dinner included? If it isn’t, can I add it?"
           }
         ]
       },
@@ -3485,7 +3773,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Terminal+Cafe+%26+Shop%2C+Wakamatsu+Ekimae+Bus+Terminal%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Food+Hall+Pivot+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%E9%A3%9F%E5%93%81%E9%A4%A8%E3%83%94%E3%83%9C%E3%83%83%E3%83%88%2C+1-10+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Food Hall Pivot · buy Aizu apples",
+            "phrase": "あいづの りんごは ありますか？",
+            "meaning": "Do you have any Aizu apples?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "16:03–17:24",
@@ -3536,7 +3832,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · directions",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Fukushima%2C+Japan&destination=JA+Aizu+Mamma-ja%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Mamma-ja · ask about seasonal produce",
+            "phrase": "いまが しゅんの やさいは なんですか？",
+            "meaning": "Which vegetables are in season now?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       },
       {
         "time": "≈17:25–17:47",
@@ -3574,9 +3878,14 @@ window.tripDays = (window.tripDays || []).concat([
         ],
         "orders": [
           {
-            "label": "Tsuru Ga · reservation and horse short-rib hot pot",
-            "phrase": "18じにひとりでよやくしています。\nばにくのかるびなべをひとりぶんおねがいします。",
-            "meaning": "I have a reservation for one at 18:00. The horse short-rib hot pot for one, please."
+            "label": "Tsuru Ga · horse short-rib hot pot",
+            "phrase": "ばにくの かるびなべを ひとりぶん おねがいします。",
+            "meaning": "The horse short-rib hot pot for one, please."
+          },
+          {
+            "label": "Tsuru Ga · check in for dinner",
+            "phrase": "18じにひとりでよやくしています。",
+            "meaning": "I have a reservation for one at 18:00."
           },
           {
             "label": "Tsuru Ga · lava-grilled short rib",
@@ -3651,7 +3960,15 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=7-Eleven+Aizu+Byakkomachi%2C+213-3+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Washington Hotel · ask for next-day bag storage",
+            "phrase": "あしたの あさに ちぇっくあうとします。\nきたかたから もどるまで、にもつを あずかって もらえますか？",
+            "meaning": "I’ll check out tomorrow morning. Could you hold my luggage until I return from Kitakata?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       }
     ],
     "notes": [

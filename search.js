@@ -42,12 +42,13 @@
   function timelineRecord(event, position, section, date, dateTerms) {
     const details = event.details || [];
     const mode = event.mode || '';
+    const items = (event.orders || []).map(option => option.label);
     return record({
       id: section + '-stop-' + (position + 1),
       title: event.title,
       meta: [date, event.time, mode].filter(Boolean).join(' · '),
       details,
-      terms: [...dateTerms, event.time, mode, event.status, ...(event.links || []).map(link => link.label)],
+      terms: [...dateTerms, event.time, mode, event.status, ...items, ...(event.links || []).map(link => link.label)],
       aliases: topicAliases([event.title, ...details].join(' '), mode),
       kind: 'timeline'
     });
