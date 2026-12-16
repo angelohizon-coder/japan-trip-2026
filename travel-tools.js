@@ -1,65 +1,65 @@
 (() => {
   const cutoffs = {
     17: [
-      { time: '08:05', zone: 'PHT', title: 'Finish PAL bag drop', detail: 'NAIA Terminal 1. Follow any earlier cutoff on your boarding pass.' },
-      { time: '08:50', zone: 'PHT', title: 'PR422 gate closes', detail: 'Allow time to walk to the gate after security.' }
+      { stop: 5, time: '08:05', zone: 'PHT', title: 'Finish PAL bag drop', detail: 'NAIA Terminal 1. Follow any earlier cutoff on your boarding pass.' },
+      { stop: 6, time: '08:50', zone: 'PHT', title: 'PR422 gate closes', detail: 'Allow time to walk to the gate after security.' }
     ],
     18: [
-      { time: '16:30', title: 'Show the CUPNOODLES workshop voucher', detail: 'Go to the 3F workshop after collecting the tickets on 1F.' },
-      { time: '16:50', title: 'CUPNOODLES workshop check-in closes' }
+      { stop: 20, time: '16:30', title: 'Show the CUPNOODLES workshop voucher', detail: 'Go to the 3F workshop after collecting the tickets on 1F.' },
+      { stop: 20, time: '16:50', title: 'CUPNOODLES workshop check-in closes' }
     ],
     19: [
-      { time: '07:45', title: 'Reach Tokyo Station platform 22', detail: 'Board the reserved 08:07 Yamabiko 127 / Tsubasa 127.' },
-      { time: '10:00', title: 'Return to Kōriyama platform 1', detail: 'Rapid Aizu 1 leaves at 10:15.' },
-      { time: '17:50', title: 'Arrive at Shibukawa Donya', detail: 'Dinner is reserved for 18:00.' }
+      { stop: 3, time: '07:45', title: 'Reach Tokyo Station platform 22', detail: 'Board the reserved 08:07 Yamabiko 127 / Tsubasa 127.' },
+      { stop: 5, time: '10:00', title: 'Return to Kōriyama platform 1', detail: 'Rapid Aizu 1 leaves at 10:15.' },
+      { stop: 26, time: '17:50', title: 'Arrive at Shibukawa Donya', detail: 'Dinner is reserved for 18:00.' }
     ],
     20: [
-      { time: '15:30', title: 'Last entry at Fukunishi Honten', detail: 'Final day of the Four Seasons scroll exhibition.' },
-      { time: '19:00', title: 'JR ticket counter closes', detail: 'Buy the Dec 21 Tadami tickets near the station around 16:40.' }
+      { stop: 21, time: '15:30', title: 'Last entry at Fukunishi Honten', detail: 'Final day of the Four Seasons scroll exhibition.' },
+      { stop: 25, time: '19:00', title: 'JR ticket counter closes', detail: 'Buy the Dec 21 Tadami tickets near the station around 16:40.' }
     ],
     21: [
-      { time: '09:00', title: 'Reserve the Mishima-juku return bus', detail: 'Request the ≈10:20 bus at the counter in person.' },
-      { time: '10:10', title: 'Reach the reserved bus pickup', detail: 'Confirm the exact bay with the counter.' },
-      { time: '12:40', title: 'Reach the Aizu-Miyashita platform', detail: 'The Tadami return train leaves at 12:57.' },
-      { time: '17:50', title: 'Arrive at Tsuru Ga Aizu Honten', detail: 'Dinner is reserved for 18:00.' }
+      { stop: 6, time: '09:00', title: 'Reserve the Mishima-juku return bus', detail: 'Request the ≈10:20 bus at the counter in person.' },
+      { stop: 11, time: '10:10', title: 'Reach the pickup for the 10:20 bus', detail: 'Confirm the exact bay with the counter.' },
+      { stop: 15, time: '12:40', title: 'Reach the platform for the 12:57 train', detail: 'If you took the 13:20 bus, use the 16:03 train from Aizu-Miyashita instead.' },
+      { stop: 24, time: '17:50', title: 'Arrive at Tsuru Ga Aizu Honten', detail: 'Dinner is reserved for 18:00.' }
     ],
     22: [
-      { time: '13:42', title: 'Reach the Kitakata platform', detail: 'The 13:52 train reaches Aizu-Wakamatsu at 14:08.' },
-      { time: '14:50', title: 'Reach Aizu-Wakamatsu bus bay 4', detail: 'Collect bags first. Haikara-san for Takinoyu leaves at 15:00.' }
+      { stop: 22, time: '13:42', title: 'Reach the Kitakata platform', detail: 'The 13:52 train reaches Aizu-Wakamatsu at 14:08.' },
+      { stop: 25, time: '14:50', title: 'Reach Aizu-Wakamatsu bus bay 4', detail: 'Collect bags first. Haikara-san for Takinoyu leaves at 15:00.' }
     ],
     23: [
-      { time: '09:30', title: 'Morning baths close at Takinoyu' },
-      { time: '10:00', title: 'Standard checkout at Takinoyu', detail: 'Enjoy the room until your booked checkout time. The planned station bus is at 10:35.' },
-      { time: '10:35', title: 'Take the bus from Takinoyu-mae', detail: 'Green Haikara-san 383 reaches Aizu-Wakamatsu Station at 10:55.' },
-      { time: '11:30', title: 'Catch the rapid to Kōriyama', detail: 'Board at Aizu-Wakamatsu platform 1. Have your paper through-ticket ready.' },
-      { time: '12:50', title: 'Change trains at Kōriyama', detail: 'Go from platform 1 to platform 4 for Shin-Shirakawa.' },
-      { time: '13:55', title: 'Catch the train to Kuroiso', detail: 'Board at Shin-Shirakawa platform 6.' },
-      { time: '14:45', title: 'Catch the train to Utsunomiya', detail: 'Board at Kuroiso platform 1. Arrive at Utsunomiya at 15:38.' }
+      { stop: 1, time: '09:30', title: 'Morning baths close at Takinoyu' },
+      { stop: 4, time: '10:00', title: 'Standard checkout at Takinoyu', detail: 'Enjoy the room until your booked checkout time. The planned station bus is at 10:35.' },
+      { stop: 6, time: '10:35', title: 'Take the bus from Takinoyu-mae', detail: 'Green Haikara-san 383 reaches Aizu-Wakamatsu Station at 10:55.' },
+      { stop: 10, time: '11:30', title: 'Catch the rapid to Kōriyama', detail: 'Board at Aizu-Wakamatsu platform 1. Have your paper through-ticket ready.' },
+      { stop: 12, time: '12:50', title: 'Change trains at Kōriyama', detail: 'Go from platform 1 to platform 4 for Shin-Shirakawa.' },
+      { stop: 14, time: '13:55', title: 'Catch the train to Kuroiso', detail: 'Board at Shin-Shirakawa platform 6.' },
+      { stop: 16, time: '14:45', title: 'Catch the train to Utsunomiya', detail: 'Board at Kuroiso platform 1. Arrive at Utsunomiya at 15:38.' }
     ],
     24: [
-      { time: '12:50', title: 'Reach the Tobu-Nikkō steam train platform', detail: 'SL Taiju Futara 72 departs at 13:03 for Kinugawa-Onsen.' },
-      { time: '15:45', title: 'Leave Shimo-Imaichi for JR Imaichi', detail: 'Allow 15–20 min to walk to the separate station for the 16:26 train.' }
+      { stop: 18, time: '12:50', title: 'Reach the Tobu-Nikkō steam train platform', detail: 'SL Taiju Futara 72 departs at 13:03 for Kinugawa-Onsen.' },
+      { stop: 26, time: '15:45', title: 'Leave Shimo-Imaichi for JR Imaichi', detail: 'Allow 15–20 min to walk to the separate station for the 16:26 train.' }
     ],
     25: [
-      { time: '08:43', title: 'Reach the Kuroiso West Exit bus stop', detail: 'The bus to Nasu Yumoto leaves at 08:50.' },
-      { time: '14:35', title: 'Reach Kuroiso platform 1', detail: 'The JR train to Utsunomiya leaves at 14:45.' }
+      { stop: 5, time: '08:43', title: 'Reach the Kuroiso West Exit bus stop', detail: 'The bus to Nasu Yumoto leaves at 08:50.' },
+      { stop: 21, time: '14:35', title: 'Reach Kuroiso platform 1', detail: 'The JR train to Utsunomiya leaves at 14:45.' }
     ],
     26: [
-      { time: '10:23', title: 'Leave the Wakayama Farm grove', detail: 'Reach the citybound bus stop by 10:31 for the 10:41 bus.' },
-      { time: '18:50', title: 'Find a spot for the Flower Park drone show', detail: 'The show starts at 19:00, weather permitting. Leave by 18:50 if taking the early 19:18 train.' }
+      { stop: 8, time: '10:23', title: 'Leave the Wakayama Farm grove', detail: 'Reach the citybound bus stop by 10:31 for the 10:41 bus.' },
+      { stop: 29, time: '18:50', title: 'Find a spot for the Flower Park drone show', detail: 'The show starts at 19:00, weather permitting. Leave by 18:50 if taking the early 19:18 train.' }
     ],
     27: [
-      { time: '11:25', title: 'Leave Tsukiji', detail: 'The Hibiya Line train to Akihabara leaves at 11:45.' },
-      { time: '15:25', title: 'Leave Yanaka Coffee', detail: 'Continue to Ueno for shopping.' },
-      { time: '17:22', title: 'Finish shopping in Ueno', detail: 'The train leaves Okachimachi at 17:42.' }
+      { stop: 12, time: '11:25', title: 'Leave Tsukiji', detail: 'Aim for 11:20 so you have time to catch the 11:45 Hibiya Line train.' },
+      { stop: 25, time: '15:25', title: 'Leave Yanaka Coffee', detail: 'Continue to Ueno for shopping.' },
+      { stop: 30, time: '17:22', title: 'Finish shopping in Ueno', detail: 'Aim for 17:15. Allow up to 20 minutes to reach the platform for the 17:42 train.' }
     ],
     28: [
-      { time: '11:15', title: 'Find a seat for the Aqua Park show', detail: 'The dolphin show starts at 11:30.' },
-      { time: '12:10', title: 'Leave Aqua Park' },
-      { time: '16:25', title: 'Leave Gracery with your bags', detail: 'Allow 20–25 min to reach Mita platform 1 for the 16:58 train.' }
+      { stop: 7, time: '11:15', title: 'Find a seat for the Aqua Park show', detail: 'The dolphin show starts at 11:30.' },
+      { stop: 8, time: '12:10', title: 'Leave Aqua Park' },
+      { stop: 19, time: '16:25', title: 'Leave Gracery with your bags', detail: 'Allow 20–25 min to reach Mita platform 1 for the 16:58 train.' }
     ],
     29: [
-      { time: '00:35', title: 'Reach the PR423 gate at Haneda T3', detail: 'Follow any earlier time on your boarding pass.' }
+      { stop: 3, time: '00:35', title: 'Reach the PR423 gate at Haneda T3', detail: 'Follow any earlier time on your boarding pass.' }
     ]
   };
 
@@ -95,11 +95,13 @@
     'mita-direct': {
       label: 'Skip dinner and footbath',
       legs: [
-        { time: '20:46–21:13', title: 'Mita platform 1 → Haneda T3 platform 1', detail: 'Direct train, ¥505. Aim to reach Terminal 3 by 21:15.' }
+        { time: '16:58–17:23', title: 'Mita platform 1 → Haneda T3', detail: 'Stay on the Haneda-bound express at Kamata and Tenkūbashi. The 17:08 from Mita also goes directly to T3, arriving at 17:33.' },
+        { time: '20:46–21:13', title: 'Late backup from Mita platform 1', detail: 'Direct to Terminal 3, platform 1 (¥505). Aim to reach T3 by 21:15.' }
       ],
       links: [
         ['Hotel to T3 · Google Maps', directMap],
-        ['Direct train timetable', directTimetable]
+        ['Afternoon timetable', 'https://www.keikyu.co.jp/ride/kakueki/pdf/other_weekday.pdf#page=7'],
+        ['Late train timetable', directTimetable]
       ]
     }
   };
@@ -145,14 +147,21 @@
       const epoch = Date.UTC(2026, 11, day, hour - (zone === 'PHT' ? 8 : 9), minute);
       return { ...item, zone, epoch };
     });
-    const upcoming = entries.find(item => item.epoch >= now);
-    return { item: upcoming || entries.at(-1), past: !upcoming };
+    const remaining = entries.filter(item => !document.getElementById(`dec-${day}-stop-${item.stop}`)?.dataset.progress);
+    const upcoming = remaining.find(item => item.epoch >= now);
+    if (!remaining.length || (!upcoming && entries.at(-1).epoch >= now)) return null;
+    return { item: upcoming || remaining.at(-1), past: !upcoming };
   }
 
   function updateDeadline(container, day) {
-    const { item, past } = nextDeadline(day, Date.now());
-    const key = `${item.epoch}:${past}`;
+    const deadline = nextDeadline(day, Date.now());
     const previous = container.querySelector('.travel-deadline');
+    if (!deadline) {
+      previous?.remove();
+      return;
+    }
+    const { item, past } = deadline;
+    const key = `${item.epoch}:${past}`;
     if (previous?.dataset.deadline === key) return;
 
     const card = element('section', 'travel-deadline travel-aid');
@@ -160,10 +169,11 @@
     card.setAttribute('aria-labelledby', `deadline-heading-${day}`);
     const heading = element('h3', 'travel-aid-label', past ? 'Last deadline' : 'Next deadline');
     heading.id = `deadline-heading-${day}`;
-    const content = element('div', 'travel-deadline-content');
+    const content = element('a', 'travel-deadline-content');
+    content.href = `#dec-${day}-stop-${item.stop}`;
     const time = element('time', 'travel-time', `${item.time} ${item.zone}`);
     time.dateTime = new Date(item.epoch).toISOString();
-    const title = element('p', 'travel-aid-title', item.title);
+    const title = element('span', 'travel-aid-title', item.title);
     content.append(time, title);
     card.append(heading, content);
     if (item.detail) card.append(element('p', 'travel-aid-detail', item.detail));
@@ -301,7 +311,18 @@
       link.rel = 'noopener noreferrer';
       links.append(link);
     }
-    panel.replaceChildren(list, links);
+    const jumps = element('nav', 'travel-route-links travel-route-jumps');
+    jumps.setAttribute('aria-label', 'Haneda timeline');
+    const stops = [[3, 'From Mita']];
+    if (route !== airportRoutes['mita-direct']) stops.push([5, 'Dinner']);
+    if (route === airportRoutes.planned) stops.push([9, 'Footbath']);
+    stops.push([12, 'At T3'], [21, 'Bag drop']);
+    for (const [stop, label] of stops) {
+      const link = element('a', 'linked', label + ' ›');
+      link.href = `#haneda-route-stop-${stop}`;
+      jumps.append(link);
+    }
+    panel.replaceChildren(list, jumps, links);
   }
 
   function addAirportChooser() {
@@ -331,6 +352,7 @@
   const airportRoute = document.getElementById('haneda-route');
   if (airportRoute) addOrderTools(airportRoute, window.tripHaneda || []);
   travelPanel();
+  document.addEventListener('trip-progress', travelPanel);
   window.addEventListener('hashchange', () => {
     document.querySelector('.travel-staff-dialog[open]')?.close();
     travelPanel();

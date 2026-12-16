@@ -1,6 +1,10 @@
 # Japan in winter
 
-A static itinerary for December 17–29, 2026. Select a date, search the trip, or open a direct link such as `#dec-24`. Tap **Done** or **Skipped** to move a card into the finished group. Use **Undo** to reverse the last change, or reopen a card by tapping its selected status. Progress is saved in the current browser for the current site address.
+A static itinerary for December 17–29, 2026. During the trip, the home page selects today in Japan. Select another date, search the trip, or open a direct link such as `#dec-24`.
+
+- Open **Stops** in the phone’s bottom bar or **Browse stops** in the desktop timeline. Filter by **Must do**, **Rides** or **Japanese**. The Japanese list opens phrases directly.
+- Tap **Short on time?** under the day’s priorities for a suggested shortcut. Check **Haneda route** for the three airport options.
+- Tap **Done** or **Skipped** to move a card to the bottom. **First unmarked** takes you to the earliest remaining stop. Use **Undo** to reverse the last change, or reopen a card by tapping its selected status. Progress stays in this browser for this site address.
 
 To take the trip offline, visit the HTTPS site or the localhost preview while connected. In **Trip resources**, choose **Save for offline** and wait for confirmation, then reopen the same site address in that browser. The itinerary and photos are saved locally. External maps and booking pages require a connection.
 

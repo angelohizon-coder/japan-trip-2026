@@ -28,10 +28,17 @@
 
 .travel-deadline-content {
   display: flex;
-  align-items: baseline;
+  align-items: center;
+  min-height: 48px;
+  text-decoration: none;
   gap: 4px 10px;
   flex-wrap: wrap;
   margin-top: 4px;
+}
+
+.travel-deadline-content .travel-aid-title {
+  color: var(--green);
+  text-decoration: underline;
 }
 
 .travel-time {
@@ -205,3 +212,6 @@
   min-height: 48px;
   max-width: 100%;
 }
+
+.travel-route-jumps { margin-bottom: 8px; }
+.travel-route-jumps .linked { background: #e8eee5; border-color: #c6d3c5; }

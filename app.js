@@ -7,6 +7,7 @@ const dateSelect = document.querySelector('#date-select');
 const previousDate = document.querySelector('#previous-date');
 const nextDate = document.querySelector('#next-date');
 const tripMenu = document.querySelector('#trip-menu');
+const stopList = document.querySelector('#stop-list');
 const menuStop = document.querySelector('#menu-stop');
 const dayPanels = new Map();
 const dateAnchors = new Map();
@@ -170,6 +171,7 @@ function syncProgress(key) {
   for (const control of controls) showProgress(control, state);
   for (const label of priorityLabels.get(key) || []) showPriorityProgress(label, state);
   for (const update of new Set(controls.map(control => control.updateTimeline))) update(key);
+  document.dispatchEvent(new Event('trip-progress'));
   try {
     localStorage.setItem(progressStorage, JSON.stringify(Object.fromEntries(activityProgress)));
   } catch {
@@ -178,6 +180,7 @@ function syncProgress(key) {
 }
 
 function closeProgressUndo() {
+  clearTimeout(pendingUndo?.timer);
   const restoreFocus = progressUndo.contains(document.activeElement);
   const previousFocus = pendingUndo?.focusTarget;
   pendingUndo = undefined;
@@ -222,7 +225,11 @@ function addProgress(card, event, key, updateTimeline) {
       activityProgress.delete(key);
       if (next) activityProgress.set(key, next);
       syncProgress(key);
-      pendingUndo = { key, previous, focusTarget: document.activeElement };
+      clearTimeout(pendingUndo?.timer);
+      const timer = setTimeout(() => {
+        if (!progressUndo.matches(':focus-within, :hover')) closeProgressUndo();
+      }, 10000);
+      pendingUndo = { key, previous, focusTarget: document.activeElement, timer };
       const message = next === 'done' ? 'Marked done' : next === 'skipped' ? 'Marked skipped' : 'Activity reopened';
       document.querySelector('#progress-undo-message').textContent = message;
       progressAnnouncement.textContent = `${event.title}. ${message}. Undo available.`;
@@ -251,7 +258,7 @@ function scrollToTarget(target) {
   target.scrollIntoView({ block: 'start' });
 }
 
-function timelineToolbar(stops, id) {
+function timelineToolbar(stops, id, resume) {
   const toolbar = element('div', 'timeline-toolbar');
   const jump = element('div', 'timeline-jump');
   const label = element('label', '', 'Jump to a stop');
@@ -273,6 +280,12 @@ function timelineToolbar(stops, id) {
     jumpToStop(stopId);
   });
   jump.append(label, select);
+  const browse = element('button', 'browse-timeline', 'Browse stops');
+  browse.type = 'button';
+  browse.setAttribute('aria-haspopup', 'dialog');
+  browse.setAttribute('aria-controls', stopList.id);
+  browse.addEventListener('click', () => openStopList(id));
+  jump.append(browse);
 
   const progress = element('div', 'timeline-progress');
   const count = element('p', 'timeline-count');
@@ -289,6 +302,15 @@ function timelineToolbar(stops, id) {
     const skipped = stops.filter(({ key }) => activityProgress.get(key) === 'skipped').length;
     count.textContent = `${done} done · ${skipped} skipped · ${stops.length} stops`;
     firstUnmarked.disabled = done + skipped === stops.length;
+    if (resume) {
+      const next = stops.find(stop => !activityProgress.has(stop.key));
+      resume.hidden = !done && !skipped;
+      resume.href = next ? `#${next.stopId}` : `#${id}-finished`;
+      resume.replaceChildren(
+        element('span', '', next ? `First unmarked · ${stops.length - done - skipped} left` : 'Day complete'),
+        element('strong', '', next ? `${next.event.time} · ${next.event.title}` : `${done} done · ${skipped} skipped`)
+      );
+    }
   }
 
   progress.append(count, firstUnmarked);
@@ -297,7 +319,7 @@ function timelineToolbar(stops, id) {
   return { toolbar, update };
 }
 
-function eventList(timeline, id, activityDay) {
+function eventList(timeline, id, activityDay, resume) {
   const priorityStops = new Map((window.tripPriorities?.[activityDay] || []).map(entry => [entry.stop, entry]));
   const isDayTimeline = id === `dec-${activityDay}`;
   const weather = window.tripWeatherTimeline?.(activityDay);
@@ -314,9 +336,10 @@ function eventList(timeline, id, activityDay) {
     return firstPosition - secondPosition;
   });
   const stopsByKey = new Map(stops.map(stop => [stop.key, stop]));
-  const { toolbar, update } = timelineToolbar(stops, id);
+  const { toolbar, update } = timelineToolbar(stops, id, resume);
   const events = element('ol', 'timeline');
   const finished = element('details', 'finished-activities');
+  finished.id = `${id}-finished`;
   const finishedSummary = element('summary', 'finished-summary');
   const finishedEvents = element('ol', 'timeline finished-timeline');
   finished.append(finishedSummary, finishedEvents);
@@ -492,10 +515,10 @@ function dailyPriorities(day, id) {
     const event = day.timeline[priority.stop - 1];
     if (!event) continue;
     const row = element('li');
-    const link = element('a', 'daily-priority-link');
-    link.href = `#${id}-stop-${priority.stop}`;
+    const link = glanceStopLink(id, priority.stop, 'daily-priority-link');
     const copy = element('span', 'daily-priority-copy');
-    copy.append(element('strong', '', priority.title), statusBadge(priority.type));
+    copy.append(element('strong', '', priority.title));
+    if (priority.type !== 'Main stop') copy.append(statusBadge(priority.type));
     const mark = element('span', 'daily-priority-state');
     const key = activityKey(event, day.day);
     const labels = priorityLabels.get(key) || [];
@@ -511,7 +534,18 @@ function dailyPriorities(day, id) {
     list.append(row);
   }
   section.append(title, list);
+  const shortcut = window.tripShortcuts?.[day.day];
+  if (shortcut) {
+    const link = glanceStopLink(id, shortcut.stop, 'day-shortcut');
+    link.append(element('strong', '', 'Short on time? '), shortcut.text);
+    section.append(link);
+  }
   return section;
+}
+
+function todayInJapan() {
+  const date = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  return days.find(entry => date <= `2026-12-${entry.day}`) || days.at(-1);
 }
 
 function todayButton() {
@@ -519,8 +553,7 @@ function todayButton() {
   button.type = 'button';
   button.title = 'Open the Must do list for today in Japan';
   button.addEventListener('click', () => {
-    const japanDate = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
-    const day = days.find(entry => japanDate <= `2026-12-${entry.day}`) || days.at(-1);
+    const day = todayInJapan();
     if (!day) return;
     const hash = `#dec-${day.day}-must-do`;
     const focusPriorities = () => document.getElementById(`${hash.slice(1)}-title`)?.focus({ preventScroll: true });
@@ -549,20 +582,21 @@ function itineraryPanel(day, index) {
   title.id = `${id}-title`;
   title.tabIndex = -1;
   header.append(title);
-  const priorities = dailyPriorities(day, id);
-  if (priorities) header.append(priorities);
   const jump = element('nav', 'day-jumps');
   jump.setAttribute('aria-label', 'On this day');
-  const shortcuts = [['glance', 'At a glance']];
+  const shortcuts = [['timeline', 'Timeline'], ['glance', 'At a glance']];
   if (window.tripWeatherSection && window.tripWeather.days[day.day]?.length) shortcuts.push(['weather', 'Weather']);
-  shortcuts.push(['timeline', 'Timeline'], ['notes', 'Notes']);
+  shortcuts.push(['notes', 'Notes']);
   if (window.tripGalleries?.[day.day]?.length) shortcuts.push(['photos', 'Photos']);
   for (const [part, label] of shortcuts) {
     const anchor = element('a', '', label);
     anchor.href = `#${id}-${part}`;
     jump.append(anchor);
   }
-  header.append(jump);
+  const resume = element('a', 'day-resume');
+  header.append(jump, resume);
+  const priorities = dailyPriorities(day, id);
+  if (priorities) header.append(priorities);
   panel.append(header);
 
   panel.append(atAGlance(day, id));
@@ -571,7 +605,7 @@ function itineraryPanel(day, index) {
   timeline.id = `${id}-timeline`;
   timeline.append(element('h3', '', 'Detailed timeline'));
   timeline.append(element('p', 'time-guide', 'Times are local unless marked. JST is Japan time, PHT is Philippine time, P means platform, and ≈ means estimated.'));
-  timeline.append(eventList(day.timeline, id, day.day));
+  timeline.append(eventList(day.timeline, id, day.day, resume));
   panel.append(timeline);
 
   const notes = element('section', 'day-section');
@@ -609,6 +643,7 @@ function setDate(day) {
 
 function applyHash() {
   if (tripMenu.open) tripMenu.close();
+  if (stopList.open) stopList.close();
   const hash = window.location.hash.slice(1);
   const match = /^dec-(\d{2})(?:-|$)/.exec(hash);
   const day = match ? Number(match[1]) : null;
@@ -617,8 +652,8 @@ function applyHash() {
     const target = document.getElementById(hash) || dayPanels.get(day);
     scrollToTarget(target);
   } else {
-    if (/^haneda-route($|-stop-)/.test(hash)) setDate(28);
-    else if (!hash || !dayPanels.size) setDate(days[0].day);
+    if (currentTimeline() === 'haneda-route') setDate(28);
+    else if (!hash || !dayPanels.size) setDate(todayInJapan().day);
     if (hash) scrollToTarget(document.getElementById(hash));
   }
 }
@@ -662,6 +697,72 @@ for (const [label, hash, icon] of [['Bookings', 'bookings', '✓'], ['Budget', '
 const quickMap = externalLink('Google My Maps ↗', mapViewer, 'quick-link quick-map');
 quick.append(quickMap);
 
+function currentTimeline() {
+  return /^#haneda-route($|-stop-|-finished$)/.test(location.hash) ? 'haneda-route' : `dec-${selected}`;
+}
+
+function openStopList(id) {
+  // Use the rendered order so optional insertions and progress match the timeline.
+  const cards = [...document.getElementById(id).querySelectorAll('.event')];
+  const filters = document.querySelector('#stop-filters');
+  const results = document.querySelector('#stop-results');
+  const title = id === 'haneda-route' ? 'Haneda route' : tripDate(selected, 'short');
+  document.querySelector('#stop-list-title').textContent = title;
+  filters.replaceChildren();
+
+  function showStops(button, matches, phrases) {
+    for (const filter of filters.children) filter.setAttribute('aria-pressed', String(filter === button));
+    const rows = matches.map(card => {
+      const item = element(phrases ? 'button' : 'a', 'stop-result');
+      if (phrases) {
+        item.type = 'button';
+        item.setAttribute('aria-haspopup', 'dialog');
+        item.addEventListener('click', () => card.querySelector('.travel-staff-inline').click());
+      } else {
+        item.href = `#${card.id}`;
+        item.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          stopList.close();
+          jumpToStop(card.id);
+        });
+      }
+      const time = element('span', 'stop-time', card.querySelector('.event-time').textContent);
+      const text = element('span', 'stop-title', card.querySelector('h4').textContent);
+      const status = card.querySelector('.status:not(.status-planned)');
+      if (card.dataset.progress) {
+        text.append(statusBadge(card.dataset.progress === 'done' ? 'Done' : 'Skipped'));
+      } else if (status) text.append(status.cloneNode(true));
+      const arrow = element('span', 'daily-priority-arrow', '›');
+      arrow.setAttribute('aria-hidden', 'true');
+      item.append(time, text, arrow);
+      return item;
+    });
+    results.replaceChildren(...rows);
+    if (phrases) results.prepend(element('p', 'stop-hint', 'Tap a stop to show its Japanese phrase.'));
+    results.scrollTop = 0;
+  }
+
+  const groups = [
+    ['All', cards],
+    ['Must do', cards.filter(card => card.classList.contains('event-priority'))],
+    ['Rides', cards.filter(card => /^(Car|Train|Steam train|Bus|Flight|Transfer)$/.test(card.querySelector('.event-mode')?.textContent))],
+    ['Japanese', cards.filter(card => card.querySelector('.travel-staff-inline')), true]
+  ];
+  for (const [label, matches, phrases] of groups) {
+    if (!matches.length) continue;
+    const filter = element('button', '', label);
+    filter.type = 'button';
+    filter.addEventListener('click', () => showStops(filter, matches, phrases));
+    filters.append(filter);
+  }
+  filters.firstElementChild.click();
+  stopList.showModal();
+}
+
+document.querySelector('#browse-stops').addEventListener('click', () => openStopList(currentTimeline()));
+document.querySelector('#close-stop-list').addEventListener('click', () => stopList.close());
+
 function openTripMenu() {
   const panel = dayPanels.get(selected);
   document.querySelector('#menu-date').textContent = tripDate(selected);
@@ -674,8 +775,8 @@ function openTripMenu() {
     link.href = `#${priorities.id}`;
     menuDayLinks.prepend(todayButton(), link);
   }
-  const airportRoute = /^#haneda-route($|-stop-)/.test(location.hash);
-  const section = airportRoute ? document.querySelector('#haneda-route') : panel;
+  const section = document.getElementById(currentTimeline());
+  const airportRoute = section.id === 'haneda-route';
   document.querySelector('label[for="menu-stop"]').textContent = airportRoute ? 'Jump to an airport stop' : 'Jump to a stop';
   const sourceOptions = section.querySelector('.timeline-jump select').options;
   menuStop.replaceChildren(...Array.from(sourceOptions, option => option.cloneNode(true)));
@@ -693,11 +794,14 @@ document.querySelector('#open-trip-menu').addEventListener('click', openTripMenu
 document.querySelector('#close-trip-menu').addEventListener('click', () => tripMenu.close());
 tripMenu.addEventListener('click', event => {
   if (event.target.closest('a')) tripMenu.close();
-  else if (event.target === tripMenu) {
-    const box = tripMenu.getBoundingClientRect();
-    if (event.clientY < box.top || event.clientY > box.bottom || event.clientX < box.left || event.clientX > box.right) tripMenu.close();
-  }
 });
+for (const dialog of [tripMenu, stopList]) {
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientY < box.top || event.clientY > box.bottom || event.clientX < box.left || event.clientX > box.right) dialog.close();
+  });
+}
 menuStop.addEventListener('change', () => {
   if (!menuStop.value) return;
   tripMenu.close();

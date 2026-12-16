@@ -17,6 +17,13 @@ window.tripDays = (window.tripDays || []).concat([
       ],
       "timed": [
         {
+          "time": "≈03:30 PHT",
+          "title": "Grab to NAIA T1",
+          "status": "Planned",
+          "detail": "Aim to be inside by 05:05 PHT.",
+          "stop": 3
+        },
+        {
           "time": "08:05 PHT",
           "title": "Bag-drop cutoff",
           "stop": 5
@@ -60,7 +67,9 @@ window.tripDays = (window.tripDays || []).concat([
         },
         {
           "title": "Pokémon Center Tokyo DX",
-          "stop": 21
+          "stop": 21,
+          "status": "Conditional",
+          "detail": "Choose Pokémon or UNIQLO after the tea shop."
         },
         {
           "title": "Tamai Honten",
@@ -81,7 +90,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Errand",
         "status": "Planned",
         "details": [
-          "Check in online and book a Grab to NAIA T1 Departures. For PAL’s recommended 05:05 arrival, check the travel estimate and leave around 03:30."
+          "Check in online and book a Grab to NAIA T1 Departures. Choose your pickup and set your alarm tonight. For PAL’s recommended 05:05 PHT arrival, check the ride estimate and plan to leave around 03:30."
         ],
         "links": [
           {
@@ -91,28 +100,30 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "03:30 wake · 03:50 breakfast · 04:30 Grab (PHT)",
+        "time": "02:30 wake · 02:50 breakfast (PHT)",
+        "progressTime": "03:30 wake · 03:50 breakfast · 04:30 Grab (PHT)",
         "title": "Wake up, wash up and eat breakfast",
         "mode": "Personal",
         "status": "Planned",
         "details": [
-          "Allow 15 minutes after waking for the restroom and washing up. Have pandesal and coffee. Use the 04:30 Grab only if you’ll be inside Terminal 1 by 06:00. Confirm the estimate the night before and recheck by 04:10.",
-          "For a 03:30 Grab, wake at 02:30 and have breakfast at 02:50 PHT."
+          "Allow 15 minutes to wash up before pandesal and coffee. Check the pickup time and leave around 03:30 PHT."
         ],
         "links": []
       },
       {
-        "time": "≈04:30–06:00 PHT",
+        "time": "≈03:30–05:00 PHT",
+        "progressTime": "≈04:30–06:00 PHT",
         "title": "Grab to NAIA Terminal 1",
         "mode": "Car",
         "status": "Planned",
         "details": [
-          "Take a Grab to NAIA Terminal 1 Departures. Choose 03:30 PHT if traffic requires."
+          "Allow 90 minutes to reach NAIA Terminal 1 Departures. Confirm the pickup in Grab and leave earlier if traffic requires it. PAL recommends being at the airport by 05:05 PHT for PR422."
         ],
         "links": []
       },
       {
-        "time": "≈06:00–06:05 PHT",
+        "time": "≈05:00–05:05 PHT",
+        "progressTime": "≈06:00–06:05 PHT",
         "title": "NAIA curb to PAL check-in",
         "mode": "Walk · 5 min",
         "status": "Planned",
@@ -131,12 +142,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈06:05–08:15 PHT",
+        "time": "≈05:05–08:15 PHT",
+        "progressTime": "≈06:05–08:15 PHT",
         "title": "Bag drop, immigration and security",
         "mode": "Airport",
         "status": "Planned",
         "details": [
-          "NAIA T1 departures → NAIA T1 airside Bag drop by 08:05. Clear immigration and security."
+          "Drop your bag as soon as you arrive. The cutoff is 08:05 PHT. Clear immigration and security, then check the screens for your gate."
         ],
         "links": [
           {
@@ -309,7 +321,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 7 min",
         "status": "Planned",
         "details": [
-          "T3 arrivals restroom → Keikyu T3 P2. Leave at 16:30 and follow Keikyu signs."
+          "Follow the Keikyu signs to platform 2 as soon as you finish at the restroom. Leaving at 16:30 gives you only a few minutes on the platform. Take an earlier direct train if ready."
         ],
         "links": [
           {
@@ -410,17 +422,30 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "18:00–18:40",
+        "time": "≈18:15–18:25",
         "title": "Takashimaya shopping and Pokémon Center",
         "mode": "Shopping",
         "status": "Planned",
         "details": [
-          "At Esthe Pro Labo (New Building 5F), buy one box of collagen tea (¥2,160). A second box is optional. Check Pokémon Center Tokyo DX (East Building 5F) for a booster. Chocolates at Main Building B1 are optional."
+          "At Esthe Pro Labo (New Building 5F), buy one box of collagen tea (¥2,160). A second box is optional.",
+          "At 18:25, choose Pokémon Center or UNIQLO. If the tea shop runs late, skip both and walk straight to Tamai Honten for 19:00."
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · from hotel",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Kayabacho+Tsukushi+Hotel%2C+2-14-10+Nihonbashi+Kayabacho%2C+Chuo+City%2C+Tokyo%2C+Japan&destination=Nihombashi+Takashimaya+S.C.+New+Building%2C+2-5-1+Nihonbashi%2C+Chuo+City%2C+Tokyo%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Google Maps · straight to dinner",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Nihombashi+Takashimaya+S.C.+New+Building%2C+2-5-1+Nihonbashi%2C+Chuo+City%2C+Tokyo%2C+Japan&destination=Nihonbashi+Tamai+Honten%2C+2-9-9+Nihonbashi%2C+Chuo+City%2C+Tokyo%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Pokémon Center route",
+            "url": "#dec-17-stop-21"
+          },
+          {
+            "label": "Optional UNIQLO route",
+            "url": "#dec-17-stop-28"
           },
           {
             "label": "Pokémon Center",
@@ -457,20 +482,34 @@ window.tripDays = (window.tripDays || []).concat([
             "meaning": "Do you have a six-piece box of Morozoff cookies?"
           }
         ],
-        "orderAction": "Ask in Japanese"
+        "orderAction": "Ask in Japanese",
+        "progressTime": "18:00–18:40"
       },
       {
-        "time": "≈18:25–18:32",
+        "time": "≈18:25–18:40",
         "title": "Takashimaya New Building to Pokémon Center",
         "mode": "Walk · 5–10 min",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Takashimaya New Building 5F → Pokémon Center Tokyo DX, East Building 5F."
+          "For Pokémon cards, walk to the East Building, 5F. Ask for a sealed Japanese booster and leave by 18:40. Skip the queue if it would delay dinner."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Nihombashi+Takashimaya+S.C.+New+Building%2C+2-5-1+Nihonbashi%2C+Chuo+City%2C+Tokyo%2C+Japan&destination=Pok%C3%A9mon+Center+Tokyo+DX%2C+Nihombashi+Takashimaya+East+Building%2C+Chuo+City%2C+Tokyo%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Walk to Tamai Honten",
+            "url": "#dec-17-stop-22"
+          }
+        ],
+        "progressTime": "≈18:25–18:32",
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Pokémon Center Tokyo DX · sealed Japanese booster",
+            "phrase": "日本語ばんの ポケモンカードの かくちょうパックを、みかいふうの まま 1パック おねがいします。",
+            "meaning": "One sealed Japanese-language Pokémon booster pack, please."
           }
         ]
       },
@@ -478,9 +517,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈18:40–18:45",
         "title": "Pokémon Center to Tamai Honten",
         "mode": "Walk · 3–5 min",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Pokémon Center Tokyo DX → Nihonbashi Tamai Honten behind the Takashimaya New Building. If you visit UNIQLO, use the route from the store on the UNIQLO card."
+          "From Pokémon Center, head to Tamai Honten behind the Takashimaya New Building. From UNIQLO, use the store’s direct dinner route instead."
         ],
         "links": [
           {
@@ -608,8 +647,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shopping · 5–10 min walk from Takashimaya",
         "status": "Optional",
         "details": [
-          "Use part of your Nihombashi shopping time for a quick HEATTECH stop. The store is on B1 of the Yaesu Underground Mall at Tokyo Station, outside the JR gates. Open 10:00–20:30 JST.",
-          "Leave by 18:50 JST and walk straight to Tamai Honten for dinner around 19:00. If check-in runs late, skip the UNIQLO detour."
+          "For HEATTECH, leave the tea shop at 18:25 and skip Pokémon Center. Walk to B1 of Yaesu Underground Mall at Tokyo Station, outside the JR gates. Open 10:00–20:30 JST.",
+          "Leave by 18:50 JST and walk straight to Tamai Honten for dinner around 19:00. Skip UNIQLO if check-in runs late."
         ],
         "links": [
           {
@@ -623,6 +662,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Official store hours and floor map",
             "url": "https://www.yaechika.com/shop/sp317/"
+          },
+          {
+            "label": "Dinner at Tamai Honten",
+            "url": "#dec-17-stop-23"
           }
         ],
         "orderAction": "Ask in Japanese",
@@ -644,8 +687,8 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "Airport timing and check-in",
         "items": [
-          "Planned · Check in online from Dec 16 at 09:05 PHT. Philippine Airlines recommends arriving at NAIA Terminal 1 by 05:05 PHT. Check the estimated ride the night before and again by 04:10 PHT. Use the earlier 03:30 Grab if needed.",
-          "Conditional · The planned 04:30 Grab applies only if you can reach Terminal 1 by 06:00 PHT. Follow any earlier deadline on your boarding pass."
+          "Planned · Check in online from Dec 16 at 09:05 PHT. Confirm the Grab estimate the night before and set your alarm for 02:30 for a 03:30 pickup.",
+          "Conditional · The original 04:30 pickup gets you there around 06:00 with a 90-minute ride. That leaves 55 minutes less than PAL recommends. Only keep it if the ride estimate still gets you there by 05:05 PHT."
         ],
         "links": [
           {
@@ -665,8 +708,8 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "Takashimaya shopping",
         "items": [
-          "Planned · Buy Gran Pro collagen tea, ¥2,160 for 10 bags, at Esthe Pro Labo in Takashimaya New Building 5F. Check stock and look for a booster at Pokémon Center Tokyo DX in the East Building, 5F.",
-          "Optional · A second box of tea and chocolates from Main Building B1."
+          "Planned · Buy Gran Pro collagen tea, ¥2,160 for 10 bags, at Esthe Pro Labo in Takashimaya New Building 5F. A second box is optional.",
+          "Optional · Choose a booster at Pokémon Center Tokyo DX (East Building 5F) or HEATTECH at UNIQLO. Only visit Main Building B1 for chocolates if ahead of schedule. There are more chances for cards and chocolates on Dec 27."
         ],
         "links": [
           {
@@ -771,7 +814,7 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "18:30–18:35",
           "title": "YORUNOYO",
-          "detail": "Watch from the Ōsanbashi rooftop.",
+          "detail": "Ōsanbashi rooftop, or Shinko if still there after 17:55.",
           "stop": 24
         },
         {
@@ -1148,7 +1191,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Café",
         "status": "Planned",
         "details": [
-          "Sit at Tully’s on World Porters 2F and use the mall restroom. If there’s a queue, use the museum restroom later. Leave the mall by 15:25 for ticket pickup."
+          "Sit at Tully’s on World Porters 2F and use the mall restroom. If there’s a queue, skip the stamp rally and use the museum restroom. Leave by 15:25 for the 15:40 ticket pickup."
         ],
         "links": [
           {
@@ -1162,6 +1205,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Today’s Coffee menu",
             "url": "https://www.tullys.co.jp/menu/drink/coffee/todays.html"
+          },
+          {
+            "label": "Straight to the museum",
+            "url": "#dec-18-stop-17"
           }
         ],
         "orders": [
@@ -1324,6 +1371,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "YORUNOYO program",
             "url": "https://yorunoyo.yokohama/en/news/yorunoyo2026-shosai/"
+          },
+          {
+            "label": "Stay at Shinko for the 18:30 show",
+            "url": "#dec-18-stop-24"
           }
         ],
         "progressTime": "17:45–18:35"
@@ -1332,10 +1383,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈17:55–18:25",
         "title": "Shinko Central Square to Ōsanbashi rooftop",
         "mode": "Walk · 25–30 min",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Cross Bankoku Bridge and follow Kaigan-dōri past Yokohama Customs to the pier approach. Head up to Ōsanbashi rooftop by 18:25.",
-          "If you stay at Shinko for the show, continue straight to dinner afterwards."
+          "Leave Shinko by 17:55. Cross Bankoku Bridge and follow Kaigan-dōri past Yokohama Customs to the pier. Reach the rooftop by 18:25. If already behind, stay at Shinko for the same show."
         ],
         "links": [
           {
@@ -1383,7 +1433,7 @@ window.tripDays = (window.tripDays || []).concat([
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · from Ōsanbashi",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Osanbashi+Yokohama+International+Passenger+Terminal+Rooftop+Plaza%2C+Yokohama%2C+Japan&destination=%E7%A6%8F%E7%9B%9B%E6%A5%BC%2C+191-4+Yamashitacho%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
           },
           {
@@ -1555,7 +1605,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Personal",
         "status": "Planned",
         "details": [
-          "Shower and lay out your clothes after returning to the hotel. Have your ticket or Klook voucher ready for the booked 08:07 Shinkansen."
+          "Shower and lay out your clothes when you get back (around 21:45 if collecting tickets tonight). Have your ticket or Klook voucher ready for the booked 08:07 Shinkansen."
         ],
         "links": [
           {
@@ -1730,12 +1780,20 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "status": "Booked",
           "title": "Shibukawa Donya and Washington Hotel",
-          "detail": "Arrive at dinner by 17:50.",
+          "detail": "Ask about evening check-in at bag drop. Arrive at dinner by 17:50.",
           "stop": 26,
           "related": [
             {
+              "stop": 9,
+              "label": "Bag drop and check-in plan"
+            },
+            {
               "stop": 24,
-              "label": "Washington Hotel check-in"
+              "label": "Afternoon check-in"
+            },
+            {
+              "stop": 29,
+              "label": "Evening return"
             }
           ]
         },
@@ -1785,12 +1843,12 @@ window.tripDays = (window.tripDays || []).concat([
         "links": []
       },
       {
-        "time": "≈06:55–07:20",
+        "time": "06:50 or 06:55 JST",
         "title": "Tsukushi Hotel to Tokyo Station",
         "mode": "Walk · 20–25 min",
         "status": "Planned",
         "details": [
-          "Tsukushi Hotel → Tokyo Station, Yaesu North. Aim for 07:15 JST at the ticket machine if you need paper pickup. Otherwise enter by 07:20. Reach platform 22 by 07:45."
+          "Leave Tsukushi at 06:50 for paper pickup at Yaesu North by 07:15 JST. With a ticket, leave at 06:55 and enter Tokyo Station by 07:20. Reach platform 22 by 07:45."
         ],
         "links": [
           {
@@ -1801,7 +1859,8 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Tokyo Station map",
             "url": "https://www.jreast.co.jp/en/e/stations/e1039.html"
           }
-        ]
+        ],
+        "progressTime": "≈06:55–07:20"
       },
       {
         "time": "By 07:15 JST if picking up · ≈07:20–07:40 to platform",
@@ -1959,12 +2018,17 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 3–6 min",
         "status": "Planned",
         "details": [
-          "Ekitabi Desk, JR station → Washington Hotel Leave bags at reception."
+          "Walk from the Ekitabi Desk to Washington Hotel and leave your bags. Ask if you can check in around 21:00 after dinner.",
+          "If reception agrees or checks you in now, stay near Nanukamachi Station after Eki Café. Otherwise return for check-in at 17:05."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Hotel luggage and check-in policy",
+            "url": "https://washington-hotels.jp/aizuwakamatsu/faq/"
           }
         ],
         "orders": [
@@ -1972,6 +2036,11 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Washington Hotel · leave a bag before check-in",
             "phrase": "今日から よやくしています。\nチェックインまで、にもつを あずかって いただけますか？",
             "meaning": "My reservation starts today. Could you hold my luggage until check-in?"
+          },
+          {
+            "label": "Washington Hotel · evening check-in",
+            "phrase": "今夜 9時ごろに チェックインしても いいですか？",
+            "meaning": "May I check in around 9 pm tonight?"
           }
         ],
         "orderAction": "Ask in Japanese"
@@ -1982,7 +2051,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 3–6 min",
         "status": "Planned",
         "details": [
-          "Washington Hotel → Aizu Yamajio Shokudō Return to the station for ramen."
+          "Return to Aizu-Wakamatsu Station for ramen. If bag drop runs late, pick up a bento and go to bay 4 by 12:35."
         ],
         "links": [
           {
@@ -2263,12 +2332,21 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Café",
         "status": "Planned",
         "details": [
-          "Rest at Eki Café inside JR Nanukamachi Station. Check in at the hotel afterward and leave for dinner by 17:20."
+          "Rest at Eki Café inside Nanukamachi Station. If check-in is settled or reception approved a later arrival, stay in the area and skip both hotel walks.",
+          "Shibukawa Donya is about 3 minutes on foot from the station. Arrive by 17:50. If you still need afternoon check-in, leave the café by 16:40 for the hotel."
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · to Eki Café",
             "url": "https://www.google.com/maps/dir/?api=1&origin=37.498741%2C139.927734&destination=Eki+Cafe+%E9%A7%85%E3%82%AB%E3%83%95%E3%82%A7%2C+Nanukamachi+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Google Maps · café to dinner",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Eki+Cafe+%E9%A7%85%E3%82%AB%E3%83%95%E3%82%A7%2C+Nanukamachi+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Shibukawa+Donya+%E6%B8%8B%E5%B7%9D%E5%95%8F%E5%B1%8B%2C+3-28+Nanokamachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Skip hotel walks · booked dinner",
+            "url": "#dec-19-stop-26"
           },
           {
             "label": "Eki Café",
@@ -2296,9 +2374,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈16:40–17:05",
         "title": "Eki Café to Washington Hotel",
         "mode": "Walk · 20–30 min",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Eki Café → Washington Hotel Check in if you only dropped bags earlier."
+          "Only return now if you need afternoon check-in. Check in, collect your bags and leave for dinner by 17:20."
         ],
         "links": [
           {
@@ -2319,9 +2397,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈17:20–17:45",
         "title": "Washington Hotel to Shibukawa Donya",
         "mode": "Walk · 20–30 min",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Washington Hotel → Shibukawa Donya Reserved dinner 18:00, near Nanukamachi Station."
+          "If checking in this afternoon, leave the hotel by 17:20. Allow up to 30 minutes to reach Shibukawa Donya near Nanukamachi Station."
         ],
         "links": [
           {
@@ -2340,7 +2418,11 @@ window.tripDays = (window.tripDays || []).concat([
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · café to dinner",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Eki+Cafe+%E9%A7%85%E3%82%AB%E3%83%95%E3%82%A7%2C+Nanukamachi+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Shibukawa+Donya+%E6%B8%8B%E5%B7%9D%E5%95%8F%E5%B1%8B%2C+3-28+Nanokamachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Google Maps · from hotel",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Shibukawa+Donya+%E6%B8%8B%E5%B7%9D%E5%95%8F%E5%B1%8B%2C+3-28+Nanokamachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
         ],
@@ -2397,12 +2479,20 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 20–30 min",
         "status": "Planned",
         "details": [
-          "Noguchi Hideyo Seishun-dōri → Washington Hotel Start back by 20:35 in winter."
+          "Start back by 20:35. If checking in tonight, leave earlier to reach reception at the agreed time and collect your bags."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Noguchi+Hideyo+Seishunkan+%E9%87%8E%E5%8F%A3%E8%8B%B1%E4%B8%96%E9%9D%92%E6%98%A5%E9%A4%A8%2C+Nakamachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          }
+        ],
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Washington Hotel · check in and collect your bag",
+            "phrase": "チェックインを おねがいします。\nお昼ごろに あずけた にもつも うけとれますか？",
+            "meaning": "I’d like to check in, please. Can I also collect the luggage I left around noon?"
           }
         ]
       },
@@ -2502,6 +2592,10 @@ window.tripDays = (window.tripDays || []).concat([
             "url": "https://www.klook.com/activity/92169-tsuruga-castle/"
           },
           {
+            "label": "Shibukawa Donya · walk from Nanukamachi",
+            "url": "https://tabelog.com/fukushima/A0705/A070501/7000004/"
+          },
+          {
             "label": "Booking and cancellation help",
             "url": "https://tabelog.com/en/help/"
           }
@@ -2594,7 +2688,7 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "status": "Booked",
           "title": "Aizu-Wakamatsu Washington Hotel",
-          "stop": 31
+          "stop": 28
         },
         {
           "status": "Planned",
@@ -2855,7 +2949,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 3–6 min",
         "status": "Planned",
         "details": [
-          "Misawaya → Honjin Museum along Ōuchi-juku’s thatched main street. Optional museum entry ¥250."
+          "Walk from Misawaya along Ōuchi-juku’s thatched main street. Enter Honjin Museum (¥250) only if you can leave by 11:55. Otherwise keep walking toward the village entrance."
         ],
         "links": [
           {
@@ -2881,19 +2975,20 @@ window.tripDays = (window.tripDays || []).concat([
         "orderAction": "Ask in Japanese"
       },
       {
-        "time": "≈11:57–12:05",
+        "time": "≈11:55–12:05",
         "title": "Honjin Museum to the village restroom",
         "mode": "Walk · 5–10 min",
         "status": "Planned",
         "details": [
-          "Honjin Museum → Village entrance / public restroom Return downhill. Restroom break around 12:05."
+          "Walk downhill to the village entrance for the 12:05 restroom break. Aim to be at the shuttle stop by 12:25."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Ouchi-juku+Machinami+Exhibition+Hall+%E5%A4%A7%E5%86%85%E5%AE%BF%E7%94%BA%E4%B8%A6%E3%81%BF%E5%B1%95%E7%A4%BA%E9%A4%A8%2C+Shimogo%2C+Fukushima%2C+Japan&destination=Ouchi-juku+Daiichi+Parking+Lot+%E5%A4%A7%E5%86%85%E5%AE%BF%E7%AC%AC1%E9%A7%90%E8%BB%8A%E5%A0%B4%2C+Ouchi%2C+Shimogo%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "progressTime": "≈11:57–12:05"
       },
       {
         "time": "12:05–12:20",
@@ -3102,12 +3197,15 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 12–20 min",
         "status": "Planned",
         "details": [
-          "Pâtisserie Ar. → Food Hall Pivot, JR station Optional grocery stop beside the station.",
-          "The JR ticket counter is beside the station gates. Buy tomorrow’s Tadami tickets first, then get bread, bottled coffee and a spare lunch sandwich if you still need them."
+          "Head straight from Pâtisserie Ar. to Aizu-Wakamatsu Station. Buy tomorrow’s tickets at the JR counter before grocery shopping at Food Hall Pivot next door."
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · JR station",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=P%C3%A2tisserie+Ar.%2C+1-4-15+Chuo%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Google Maps · Food Hall Pivot",
             "url": "https://www.google.com/maps/dir/?api=1&origin=P%C3%A2tisserie+Ar.%2C+1-4-15+Chuo%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Food+Hall+Pivot+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%E9%A3%9F%E5%93%81%E9%A4%A8%E3%83%94%E3%83%9C%E3%83%83%E3%83%88%2C+1-10+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
         ],
@@ -3133,7 +3231,8 @@ window.tripDays = (window.tripDays || []).concat([
         "details": [
           "After reaching the station area from Pâtisserie Ar., go to Midori-no-Madoguchi, just right of the JR gates. The ticket counter is open 07:00–19:00.",
           "Ask for two dated one-way paper tickets for Monday, Dec 21, one each way between Aizu-Wakamatsu and Aizu-Miyashita. ¥910 each, ¥1,820 total. Both local trains are unreserved. Confirm that both tickets show Dec 21.",
-          "If you cannot get the outbound ticket today, use the Aizu-Wakamatsu ticket machine from 05:00 tomorrow. Carry cash. If you still need the return fare, take a numbered boarding slip at Aizu-Miyashita and pay at Aizu-Wakamatsu."
+          "If you cannot get the outbound ticket today, use the Aizu-Wakamatsu ticket machine from 05:00 tomorrow. Carry cash. If you still need the return fare, take a numbered boarding slip at Aizu-Miyashita and pay at Aizu-Wakamatsu.",
+          "After tickets, pick up bread, bottled coffee and a lunch sandwich for tomorrow at Food Hall Pivot. Leave by 17:54 for Marumo."
         ],
         "links": [
           {
@@ -3206,7 +3305,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 3–6 min",
         "status": "Planned",
         "details": [
-          "Marumo Shokudō → Washington Hotel Rest before the evening walk."
+          "Rest at Washington Hotel after dinner. Tomorrow starts at 04:55 and includes Ōmachi Central Park in the evening, so you can skip tonight’s loop."
         ],
         "links": [
           {
@@ -3216,6 +3315,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Google Maps · yakiniku",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Washington+Hotel%2C+Aizuwakamatsu%2C+Fukushima&destination=Karubi+Taisho+Aizuwakamatsu+Ekimae%2C+Aizuwakamatsu&travelmode=walking"
+          },
+          {
+            "label": "Skip the walk · get ready for bed",
+            "url": "#dec-20-stop-32"
           }
         ]
       },
@@ -3223,9 +3326,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈20:15–20:20",
         "title": "Washington Hotel to the station forecourt",
         "mode": "Walk · 3–6 min",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Washington Hotel → Aizu-Wakamatsu Station forecourt. Start the evening walk to Ōmachi Central Park after resting at the hotel."
+          "For an evening stroll, walk from Washington Hotel to Aizu-Wakamatsu Station forecourt."
         ],
         "links": [
           {
@@ -3238,9 +3341,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈20:22–20:32",
         "title": "Station forecourt to Ōmachi Central Park",
         "mode": "Walk · 6–12 min",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Aizu-Wakamatsu forecourt → Ōmachi-dōri, Ōmachi Central Park Stroll south along Ōmachi-dōri."
+          "Stroll south along Ōmachi-dōri to Ōmachi Central Park."
         ],
         "links": [
           {
@@ -3253,9 +3356,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈20:47–21:00",
         "title": "Ōmachi Central Park to Washington Hotel",
         "mode": "Walk · 8–15 min",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Ōmachi Central Park → Washington Hotel Return via the station neighborhood."
+          "Return to Washington Hotel via the station neighborhood."
         ],
         "links": [
           {
@@ -3270,7 +3373,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Personal",
         "status": "Planned",
         "details": [
-          "Shower at the hotel and change into dry socks."
+          "Shower and change into dry socks. If skipping the walk, start earlier. Pack tomorrow’s Tadami tickets, gloves, cash and spare socks."
         ],
         "links": [
           {
@@ -3602,7 +3705,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Bus",
         "status": "Planned",
         "details": [
-          "Aizu-Miyashita Ekimae (会津宮下駅前) → Mishima-juku (道の駅 尾瀬街道みしま宿). Find the stop left of the JR exit by 07:55. Only outward town bus, Mon–Sat. Pay ¥500 cash on exit. Stop photo · Town timetable"
+          "The only outward town bus leaves at 08:10. Reach Aizu-Miyashita Ekimae (会津宮下駅前), left of the JR exit, by 07:55. Pay ¥500 cash on exit at Mishima-juku (道の駅 尾瀬街道みしま宿). Runs Mon–Sat.",
+          "If cancelled, stay in Miyashita for lunch and take the 12:57 train back."
         ],
         "links": [
           {
@@ -3624,6 +3728,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Mishima Town bus and viewpoint guide",
             "url": "https://www.town.mishima.fukushima.jp/site/kankou/4824.html"
+          },
+          {
+            "label": "If cancelled · lunch in Miyashita",
+            "url": "#dec-21-stop-13"
           }
         ],
         "progressDay": 22
@@ -3634,7 +3742,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk / Reservation",
         "status": "Planned",
         "details": [
-          "Mishima-juku stop → reservation counter. Before climbing, reserve the ≈10:20 return by 09:00. If full, book the ≈13:20 by noon for Miyashita ≈13:30 and the 16:03 JR. If the 08:10 bus is cancelled, lunch in Miyashita and take the 12:57 JR."
+          "At the roadside station, reserve the ≈10:20 return in person by 09:00 before climbing. Confirm the pickup point.",
+          "If full, reserve the ≈13:20 bus by noon. It reaches Miyashita around 13:30, so take the 16:03 train back."
         ],
         "links": [
           {
@@ -3670,9 +3779,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈08:25–08:40",
         "title": "Mishima-juku → viewpoint B",
         "mode": "Walk (10–15 min)",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Mishima-juku counter → First Tadami Bridge viewpoint B via the Kawai Tunnel steps."
+          "Ask about trail conditions before taking the Kawai Tunnel steps to viewpoint B. If icy, stay at the roadside station for the gorge view."
         ],
         "links": [
           {
@@ -3686,7 +3795,7 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "08:40",
         "title": "First Tadami River Bridge crossings",
         "mode": "Visit",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
           "Watch trains cross the First Tadami River Bridge (第1只見川橋梁) at ≈09:01 and ≈09:20. Your morning train crosses at ≈07:23. If the trail is icy, view the gorge from the roadside station."
         ],
@@ -3706,7 +3815,7 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈09:21–09:35",
         "title": "Viewpoint B → Mishima-juku",
         "mode": "Walk (10–15 min)",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
           "Viewpoint B → Mishima-juku roadside station. Retrace the steps."
         ],
@@ -3724,7 +3833,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Restroom / Break",
         "status": "Planned",
         "details": [
-          "Use the roadside station restroom and warm up indoors. Get a hot drink if the shop is open. Reach the pickup by 10:10."
+          "Use the roadside station restroom and warm up indoors. Get a hot drink if the shop is open. For the 10:20 bus, reach the pickup point by 10:10."
         ],
         "links": [
           {
@@ -3748,7 +3857,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (1–3 min)",
         "status": "Conditional",
         "details": [
-          "Mishima-juku → reserved bus pickup Confirm the exact bay at the reservation counter."
+          "Go to the pickup point agreed at the counter. If you reserved the later bus, confirm when to return."
         ],
         "links": [
           {
@@ -3759,12 +3868,13 @@ window.tripDays = (window.tripDays || []).concat([
         "progressDay": 22
       },
       {
-        "time": "≈10:20–10:30",
+        "time": "≈10:20–10:30 or 13:20–13:30",
         "title": "Mishima-juku → Aizu-Miyashita",
         "mode": "Bus",
         "status": "Conditional",
         "details": [
-          "Mishima-juku (道の駅 尾瀬街道みしま宿) → Aizu-Miyashita Station (会津宮下駅). Be at the agreed pickup by 10:10. Pay ¥500 cash on the reserved town bus. Route and service days"
+          "Mishima-juku (道の駅 尾瀬街道みしま宿) → Aizu-Miyashita Station (会津宮下駅). Pay ¥500 cash on the reserved town bus. For the 10:20 bus, be at the pickup point by 10:10.",
+          "On the 13:20 backup, eat your packed lunch and call Takinoyu about tomorrow’s dinner before the 16:03 train. Skip the café and market in Aizu."
         ],
         "links": [
           {
@@ -3778,9 +3888,18 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Route and service days",
             "url": "https://www.town.mishima.fukushima.jp/site/kankou/bus.html"
+          },
+          {
+            "label": "Dinner check · Japanese script",
+            "url": "#dec-21-stop-18"
+          },
+          {
+            "label": "Later bus · 16:03 backup train",
+            "url": "#dec-21-stop-20"
           }
         ],
-        "progressDay": 22
+        "progressDay": 22,
+        "progressTime": "≈10:20–10:30"
       },
       {
         "time": "≈11:25–11:30",
@@ -3936,12 +4055,16 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 3–6 min",
         "status": "Optional",
         "details": [
-          "Terminal Café → Food Hall Pivot Cross back to the station for apples."
+          "Cross to Food Hall Pivot for apples. If you have enough groceries, skip the farmers market. Rest near the station and reach Tsuru Ga by 17:50."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Terminal+Cafe+%26+Shop%2C+Wakamatsu+Ekimae+Bus+Terminal%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Food+Hall+Pivot+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%E9%A3%9F%E5%93%81%E9%A4%A8%E3%83%94%E3%83%9C%E3%83%83%E3%83%88%2C+1-10+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Skip the market · Tsuru Ga",
+            "url": "#dec-21-stop-24"
           }
         ],
         "orders": [
@@ -3970,6 +4093,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Google Maps · station to Tsuru Ga",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Tsuru+Ga+Aizu+Honten%2C+6-12+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "18:00 dinner at Tsuru Ga",
+            "url": "#dec-21-stop-24"
           }
         ]
       },
@@ -3979,7 +4106,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 10–15 min",
         "status": "Optional",
         "details": [
-          "Food Hall Pivot → Mamma-ja farmers market Continue to the JA produce market."
+          "Only continue to Mamma-ja for more winter produce if you took the 12:57 train. Leave the market by 17:25."
         ],
         "links": [
           {
@@ -4018,12 +4145,11 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 15–25 min",
         "status": "Planned",
         "details": [
-          "Mamma-ja farmers market → Tsuru Ga Aizu Honten 18:00 reservation at 6-12 Ekimaemachi.",
-          "From the 17:24 fallback arrival, walk straight from the JR station to the restaurant. Arrive by 17:50."
+          "Leave Mamma-ja by 17:25. If skipping the market or arriving on the backup train at 17:24, walk straight from the JR station. Reach Tsuru Ga by 17:50."
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · from Mamma-ja",
             "url": "https://www.google.com/maps/dir/?api=1&origin=JA+Aizu+Mamma-ja+Farmers+Market+%E3%81%BE%E3%82%93%E3%81%BE%E3%83%BC%E3%81%98%E3%82%83%2C+49-1+Ogimachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Tsuru+Ga+Aizu+Honten+%E9%B6%B4%E6%88%91+%E4%BC%9A%E6%B4%A5%E6%9C%AC%E5%BA%97%2C+6-12+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           },
           {
@@ -4042,8 +4168,12 @@ window.tripDays = (window.tripDays || []).concat([
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · from Mamma-ja",
             "url": "https://www.google.com/maps/dir/?api=1&origin=JA+Aizu+Mamma-ja+Farmers+Market+%E3%81%BE%E3%82%93%E3%81%BE%E3%83%BC%E3%81%98%E3%82%83%2C+49-1+Ogimachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Tsuru+Ga+Aizu+Honten+%E9%B6%B4%E6%88%91+%E4%BC%9A%E6%B4%A5%E6%9C%AC%E5%BA%97%2C+6-12+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Google Maps · station to Tsuru Ga",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Tsuru+Ga+Aizu+Honten%2C+6-12+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
         ],
         "orders": [

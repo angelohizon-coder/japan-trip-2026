@@ -403,7 +403,7 @@ window.tripResources = [
   {
     "id": "haneda-route",
     "title": "Haneda evening route",
-    "intro": "Dec 28 and early Dec 29, JST. Mita → Keikyu Kamata for dinner → Tenkūbashi for the footbath if on time → Haneda Terminal 3. Aim for 00:35 JST at the gate, or the earlier time on the boarding pass.",
+    "intro": "All three routes end at Haneda Terminal 3. Use the links above to jump past stops you’re skipping. Reach the gate by 00:35 JST on Dec 29, or earlier if your boarding pass says so.",
     "anchors": [
       {
         "label": "Dec 28 · Full day",
@@ -660,6 +660,7 @@ window.tripResources = [
 
 const hanedaResource = window.tripResources.find(resource => resource.id === 'haneda-route');
 hanedaResource.timeline = window.tripHaneda;
-hanedaResource.notes.unshift({ title: "Airport route if running late", status: 'Conditional', items: ["Skip the footbath. From Kamata, stay aboard a Haneda T1/T2-bound train to T3. To skip dinner too, take Mita P1 20:46 → T3 P1 21:13 direct, ¥505. Aim to arrive by 21:15. Direct train"], links: [{"label":"Direct","url":"https://www.google.com/maps/dir/?api=1&origin=Hotel+Gracery+Tamachi%2C+Minato+City%2C+Tokyo&destination=Haneda+Airport+Terminal+3%2C+Tokyo&travelmode=transit"},{"label":"Monorail","url":"https://www.google.com/maps/search/?api=1&query=Monorail+Hamamatsucho+Station%2C+Tokyo"},{"label":"Direct train","url":"https://www.keikyu.co.jp/ride/kakueki/pdf/other_weekday.pdf#page=9"}] });
+const airportBackup = window.tripDays.find(day => day.day === 28).notes.find(note => note.title === 'Airport route if running late');
+hanedaResource.notes.unshift(airportBackup);
 const timetableResource = window.tripResources.find(resource => resource.id === 'timetables');
 timetableResource.notes = window.tripAppendixNotes || [];

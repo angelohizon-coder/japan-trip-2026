@@ -1,9 +1,9 @@
 // Stop numbers refer to each day's existing timeline links.
 window.tripPriorities = {
   17: [
-    { stop: 5, time: 'By 08:05 PHT', title: 'Finish PAL bag drop', type: 'Deadline', detail: 'NAIA Terminal 1. Follow any earlier cutoff on your boarding pass.' },
+    { stop: 5, time: 'By 08:05 PHT', title: 'Finish PAL bag drop', type: 'Deadline', detail: 'Aim for a 03:30 Grab to reach NAIA T1 by 05:05 PHT. Check your boarding pass for earlier cutoffs.' },
     { stop: 7, time: '09:05 PHT', title: 'Fly to Haneda on PR422', type: 'Booked' },
-    { stop: 20, time: '18:00–18:40', title: 'Pick up collagen tea at Takashimaya', type: 'Main stop', detail: 'Esthe Pro Labo in the New Building, 5F.' }
+    { stop: 20, time: '≈18:15–18:25', title: 'Pick up collagen tea at Takashimaya', type: 'Main stop', detail: 'Esthe Pro Labo in the New Building, 5F.' }
   ],
   18: [
     { stop: 18, time: '15:40', title: 'Collect CUPNOODLES tickets', type: 'Ticket pickup', detail: 'Pick up the museum admission ticket and workshop voucher on 1F.' },
@@ -35,7 +35,7 @@ window.tripPriorities = {
   23: [
     { stop: 4, time: 'Until 10:00', title: 'Enjoy Takinoyu until checkout', type: 'Main stop', detail: 'Take a morning soak, leave time for your breakfast sitting, and confirm the checkout time on your booking.' },
     { stop: 10, time: '11:30–15:38', title: 'Take the local trains to Utsunomiya', type: 'Connection', detail: 'Changes are at Kōriyama, Shin-Shirakawa and Kuroiso.' },
-    { stop: 19, time: 'After check-in', title: 'Buy the Wakayama Farm pass', type: 'For Dec 26', detail: 'Ask for the Dec 26 pass at the JR Utsunomiya tourist information center.' },
+    { stop: 19, time: 'JR West Exit', title: 'Buy the Wakayama Farm pass', type: 'For Dec 26', detail: 'Ask at the tourist information center on arrival, or after dropping your bags if there’s a queue.' },
     { stop: 26, time: '17:45', title: 'Gyoza dinner at Aogen PASEO', type: 'Walk-in' }
   ],
   24: [
@@ -57,10 +57,26 @@ window.tripPriorities = {
   ],
   28: [
     { stop: 18, time: 'By 16:25', title: 'Collect your bags and leave Gracery', type: 'Deadline', detail: 'Keep your airport pouch handy with your passport, boarding pass and charger.' },
-    { stop: 20, time: '16:58', title: 'Start the Haneda transfer from Mita', type: 'Connection', detail: 'If you fall behind, use your direct backup from Mita at 20:46 to Haneda T3 at 21:13.' }
+    { stop: 20, time: '16:58', title: 'Start the Haneda transfer from Mita', type: 'Connection', detail: 'Use platform 1. The next option is 17:08. The late backup leaves at 20:46 and reaches T3 at 21:13.' }
   ],
   29: [
     { stop: 3, time: 'By 00:35 JST', title: 'Reach the PR423 gate', type: 'Deadline', detail: 'Follow any earlier time on your boarding pass.' },
     { stop: 4, time: '01:35 JST', title: 'Fly to Manila on PR423', type: 'Booked', detail: 'Scheduled arrival at 05:25 PHT.' }
   ]
+};
+
+window.tripShortcuts = {
+  17: { stop: 20, text: 'Skip Pokémon Center and UNIQLO after the tea pickup. Walk straight to Tamai for 19:00.' },
+  18: { stop: 17, text: 'Skip the stamp rally. Leave World Porters by 15:25 for the 15:40 museum ticket pickup.' },
+  19: { stop: 23, text: 'If the hotel agrees to evening check-in, walk from Eki Café straight to dinner. Arrive by 17:50.' },
+  20: { stop: 15, text: 'Wrap up the village walk by 12:20 and head to the entrance for the 12:35 shuttle.' },
+  21: { stop: 23, text: 'On the 16:03 backup train? Skip the market and walk from the station to Tsuru Ga by 17:50.' },
+  22: { stop: 22, text: 'Skip coffee and go straight to the Kitakata platform by 13:42 for the 13:52 train.' },
+  23: { stop: 8, text: 'Buy the through-ticket first. Leave the bento queue by 11:20 for platform 1.' },
+  24: { stop: 15, text: 'Still waiting for lunch at 11:35? Take the 11:49 or 11:59 bus from Shinkyō and eat at the station.' },
+  25: { stop: 19, text: 'After lunch at Jinya, skip the uphill walk. Board the same bus at Nakamachi at 13:46.' },
+  26: { stop: 8, text: 'Skip matcha if there’s a queue. Leave the grove by 10:23 for the 10:41 bus.' },
+  27: { stop: 30, text: 'Finish shopping in Ueno by 17:15 and walk to Okachimachi for the 17:42 train.' },
+  28: { stop: 20, text: 'Skip dinner and the footbath. Stay on the 16:58 or 17:08 from Mita for Haneda T3.' },
+  29: { stop: 3, text: 'Go straight to the PR423 gate by 00:35 JST or earlier if your boarding pass says so.' }
 };

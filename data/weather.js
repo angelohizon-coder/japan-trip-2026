@@ -170,7 +170,7 @@ window.tripWeather = {
   },
   // Start times are local to the stop. A null entry ends coverage between destinations.
   timelineLocations: {
-    17: [['06:00', 'manila'], ['09:05', null], ['14:10', 'haneda'], ['16:40', null], ['17:17', 'tokyo']],
+    17: [['05:00', 'manila'], ['09:05', null], ['14:10', 'haneda'], ['16:40', null], ['17:17', 'tokyo']],
     18: [['00:00', 'tokyo'], ['09:38', null], ['10:25', 'yokohama'], ['20:15', null], ['21:04', 'tokyo']],
     19: [['00:00', 'tokyo'], ['08:07', null], ['11:21', 'aizu']],
     20: [['00:00', 'aizu'], ['09:02', null], ['10:50', 'ouchiJuku'], ['12:35', null], ['14:08', 'aizu']],

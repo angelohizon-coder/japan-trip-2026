@@ -7,23 +7,23 @@
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="A day-by-day winter itinerary for Japan, December 17–29, 2026.">
   <title>Japan in winter · December 2026</title>
-  <link rel="stylesheet" href="./styles.css?v=23">
-  <link rel="stylesheet" href="./search.css?v=23">
-  <link rel="stylesheet" href="./travel-tools.css?v=23">
-  <link rel="stylesheet" href="./offline.css?v=23">
-  <script defer src="./data/early.js?v=23"></script>
-  <script defer src="./data/mid.js?v=23"></script>
-  <script defer src="./data/late.js?v=23"></script>
-  <script defer src="./data/appendices.js?v=23"></script>
-  <script defer src="./data/resources.js?v=23"></script>
-  <script defer src="./data/gallery.js?v=23"></script>
-  <script defer src="./data/priorities.js?v=23"></script>
-  <script defer src="./data/weather.js?v=23"></script>
-  <script defer src="./weather.js?v=23"></script>
-  <script defer src="./app.js?v=23"></script>
-  <script defer src="./search.js?v=23"></script>
-  <script defer src="./travel-tools.js?v=23"></script>
-  <script defer src="./offline.js?v=23"></script>
+  <link rel="stylesheet" href="./styles.css?v=24">
+  <link rel="stylesheet" href="./search.css?v=24">
+  <link rel="stylesheet" href="./travel-tools.css?v=24">
+  <link rel="stylesheet" href="./offline.css?v=24">
+  <script defer src="./data/early.js?v=24"></script>
+  <script defer src="./data/mid.js?v=24"></script>
+  <script defer src="./data/late.js?v=24"></script>
+  <script defer src="./data/appendices.js?v=24"></script>
+  <script defer src="./data/resources.js?v=24"></script>
+  <script defer src="./data/gallery.js?v=24"></script>
+  <script defer src="./data/priorities.js?v=24"></script>
+  <script defer src="./data/weather.js?v=24"></script>
+  <script defer src="./weather.js?v=24"></script>
+  <script defer src="./app.js?v=24"></script>
+  <script defer src="./search.js?v=24"></script>
+  <script defer src="./travel-tools.js?v=24"></script>
+  <script defer src="./offline.js?v=24"></script>
 </head>
 <body>
   <a class="skip" href="#itinerary">Skip to itinerary</a>
@@ -70,8 +70,20 @@
     <button type="button" id="previous-date" aria-label="Previous date">‹</button>
     <label class="dock-select"><span class="sr-only">Choose an itinerary date</span><select id="date-select"></select></label>
     <button type="button" id="next-date" aria-label="Next date">›</button>
-    <button type="button" class="dock-menu" id="open-trip-menu" aria-haspopup="dialog" aria-controls="trip-menu"><span aria-hidden="true">☰</span> Menu</button>
+    <button type="button" class="dock-menu" id="browse-stops" aria-haspopup="dialog" aria-controls="stop-list"><span class="list-icon" aria-hidden="true"></span>Stops</button>
+    <button type="button" class="dock-menu" id="open-trip-menu" aria-haspopup="dialog" aria-controls="trip-menu"><span aria-hidden="true">•••</span> Menu</button>
   </nav>
+
+  <dialog class="trip-menu stop-list" id="stop-list" aria-labelledby="stop-list-title">
+    <div class="stop-list-header">
+      <header class="menu-heading">
+        <h2 id="stop-list-title"></h2>
+        <button type="button" id="close-stop-list" autofocus>Close</button>
+      </header>
+      <div id="stop-filters" role="group" aria-label="Filter stops"></div>
+    </div>
+    <nav id="stop-results" aria-labelledby="stop-list-title"></nav>
+  </dialog>
 
   <div id="progress-undo" class="progress-undo" hidden>
     <span id="progress-undo-message"></span>

@@ -253,7 +253,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Tsukiji’s special open Sunday. Try Kanno’s tuna-and-seafood bowl. Still waiting at 11:05? Get Yamachō’s rolled omelette skewer. Leave by 11:25. Dec 27 market calendar"
+          "Tsukiji’s special open Sunday. Try Kanno’s tuna-and-seafood bowl. Still waiting at 11:05? Get Yamachō’s rolled omelette skewer. Aim to leave at 11:20, by 11:25 at the latest. Dec 27 market calendar"
         ],
         "links": [
           {
@@ -275,12 +275,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈11:25–11:33",
+        "time": "≈11:20–11:30",
+        "progressTime": "≈11:25–11:33",
         "mode": "Walk (5–10 min)",
         "title": "Walk to Tsukiji Station",
         "status": "Planned",
         "details": [
-          "Tsukiji Outer Market → Tsukiji Station entrance 2 by 11:35. Hongan-ji is optional if early."
+          "Tsukiji Outer Market → Tsukiji Station entrance 2. Skip Hongan-ji unless early. Reach the entrance by 11:30 to allow 10 min inside the station."
         ],
         "links": [
           {
@@ -294,12 +295,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈11:33–11:43",
+        "time": "≈11:30–11:40",
+        "progressTime": "≈11:33–11:43",
         "mode": "Walk (10 min)",
         "title": "Tsukiji entrance to platform 2",
         "status": "Planned",
         "details": [
-          "Tsukiji entrance 2 → Tsukiji P2 Follow Hibiya Line signs."
+          "Tsukiji entrance 2 → P2. Follow Hibiya Line signs and aim to be on the platform 5 min before the 11:45 train."
         ],
         "links": [
           {
@@ -314,8 +316,8 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Tsukiji to Akihabara",
         "status": "Planned",
         "details": [
-          "Tsukiji P2 → Akihabara P2. Hibiya Line northbound. Curry lunch option",
-          "For the optional teamLab Planets detour, book a timed ticket and take the Yurakucho Line from Shintomicho platform 1 to Toyosu. Continue to Akihabara after the visit."
+          "Tsukiji P2 → Akihabara P2. Stay on the northbound Hibiya Line for the full shopping window. The curry lunch at Hatchobori replaces the 13:30 lunch.",
+          "A timed teamLab Planets ticket replaces this ride and cuts into shopping time. Go to Shintomicho P1 for the Yurakucho Line to Toyosu, then continue to Akihabara after your visit."
         ],
         "links": [
           {
@@ -511,19 +513,24 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈14:15–14:20",
         "mode": "Walk (5 min)",
         "title": "Walk to Chūō-dōri",
-        "status": "Planned",
+        "status": "Conditional",
         "details": [
-          "Gyukatsu Motomura → Chūō-dōri / Taito HEY."
+          "From Motomura, pick one route. Walk to Chūō-dōri and Taito HEY if you have the manga. Otherwise go straight to BOOKOFF by the JR Central Gate."
         ],
         "links": [
           {
             "label": "Walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Gyukatsu+Motomura+Akihabara%2C+1-15-18+Sotokanda%2C+Tokyo&destination=Taito+HEY+Akihabara%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "Walk to BOOKOFF",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Gyukatsu+Motomura+Akihabara%2C+1-15-18+Sotokanda%2C+Tokyo&destination=BOOKOFF+Akihabara+Ekimae%2C+Tokyo&travelmode=walking"
           }
         ]
       },
       {
-        "time": "14:15–14:55",
+        "time": "≈14:20–14:55",
+        "progressTime": "14:15–14:55",
         "mode": "Visit",
         "title": "Pedestrian street and arcade",
         "status": "Conditional",
@@ -541,8 +548,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "If you still need any of the three manga volumes, try BOOKOFF Akihabara Ekimae from about 14:20. The store is by the JR Central Gate and lists hours of 10:00–22:00. Leave BOOKOFF by 14:45 for 2k540.",
-          "Chūō-dōri is car-free 13:00–17:00 in fair weather. If you have the manga, finish shopping for gifts or try Taito HEY. Leave Chūō-dōri by 14:55."
+          "Missing manga? Look for the three volumes at BOOKOFF Akihabara Ekimae (10:00–22:00). Leave by 14:45 for 2k540.",
+          "Otherwise, browse Chūō-dōri or try Taito HEY until 14:55. The street is car-free 13:00–17:00 in fair weather. If you ate at Mansei, skip the arcade and go straight to 2k540."
         ],
         "links": [
           {
@@ -569,11 +576,11 @@ window.tripDays = (window.tripDays || []).concat([
       },
       {
         "time": "≈14:55–15:05",
-        "mode": "Walk (10 min)",
+        "mode": "Walk (10–15 min)",
         "title": "Walk to 2k540",
         "status": "Planned",
         "details": [
-          "Follow the tracks north from Chūō-dōri toward Yanaka Coffee in 2k540, unit D-2. Allow about 10–15 min if starting from BOOKOFF."
+          "Head north to Yanaka Coffee in 2k540, unit D-2. From Taito HEY follow the tracks at 14:55. From BOOKOFF leave at 14:45 for the longer walk."
         ],
         "links": [
           {
@@ -583,6 +590,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "From BOOKOFF",
             "url": "https://www.google.com/maps/dir/?api=1&origin=BOOKOFF+Akihabara+Ekimae%2C+Tokyo&destination=Yanaka+Coffee+2k540+Aki-Oka+Artisan%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "From Mansei",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=AKIBA+PLACE%2C+Tokyo&destination=Yanaka+Coffee+2k540+Aki-Oka+Artisan%2C+Tokyo&travelmode=walking"
           }
         ]
       },
@@ -604,7 +615,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Sit down at Yanaka Coffee and use the 2k540 restrooms. Café ASAN is closed Dec 27. Browse a craft studio if early. Leave by 15:25. Shop hours · Dec 27 holiday chart"
+          "Sit down at Yanaka Coffee and use the 2k540 restrooms. Café ASAN is closed Dec 27. Browse a craft studio if early. Leave by 15:25. Shop hours · Dec 27 holiday chart",
+          "If your pantry and toiletries list is done, skip TAKEYA1 and walk straight to Matsuzakaya. Finished shopping? Head to JR Okachimachi instead."
         ],
         "links": [
           {
@@ -618,6 +630,14 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Dec 27 holiday chart",
             "url": "https://www.jrtk.jp/2k540/info/obj/file/000/556/261209-0221_pdfupload.pdf"
+          },
+          {
+            "label": "Straight to Ueno shops",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Yanaka+Coffee+2k540+Aki-Oka+Artisan%2C+Tokyo&destination=Matsuzakaya+Ueno%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "Straight to JR Okachimachi",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Yanaka+Coffee+2k540+Aki-Oka+Artisan%2C+Tokyo&destination=JR+Okachimachi+Station+North+Exit%2C+Tokyo&travelmode=walking"
           }
         ]
       },
@@ -765,14 +785,18 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈16:20–16:30",
         "mode": "Walk (8–12 min)",
         "title": "Walk to Ueno department stores",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "TAKEYA1 → Matsuzakaya / PARCO_ya Ueno. Leave by 16:20."
+          "Leave TAKEYA1 by 16:20 for Matsuzakaya and PARCO_ya Ueno. If the tax counter runs late, skip the department stores and head directly to JR Okachimachi North Gate."
         ],
         "links": [
           {
             "label": "Walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=TAKEYA1%2C+4-33-2+Taito%2C+Tokyo&destination=Matsuzakaya+Ueno%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "Straight to JR Okachimachi",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=TAKEYA1%2C+4-33-2+Taito%2C+Tokyo&destination=JR+Okachimachi+Station+North+Exit%2C+Tokyo&travelmode=walking"
           }
         ]
       },
@@ -805,7 +829,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Choose shoes (PARCO_ya 1F), family chocolates (Matsuzakaya 1F) or the Hokkaido food fair (Matsuzakaya 6F, Dec 11–30, until 19:00 today). Allow time for the M2 tax counter. Leave by 17:22. Hokkaido Food Fair if time"
+          "Pick one priority. Shoes at PARCO_ya 1F, family chocolates at Matsuzakaya 1F or the Hokkaido food fair at Matsuzakaya 6F (Dec 11–30, until 19:00 today). Allow for the M2 tax counter. Aim to leave at 17:15, by 17:22 at the latest. Hokkaido Food Fair if time"
         ],
         "links": [
           {
@@ -819,12 +843,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈17:22–17:37",
+        "time": "≈17:15–17:35",
+        "progressTime": "≈17:22–17:37",
         "mode": "Walk (15–20 min)",
         "title": "Walk to Okachimachi Station",
         "status": "Planned",
         "details": [
-          "Ueno shops → Okachimachi P2 Use JR North Gate. Allow time for stairs."
+          "Ueno shops → JR Okachimachi North Gate → P2. Allow 15–20 min including stairs. Aim for the platform by 17:35 for the 17:42 train."
         ],
         "links": [
           {
@@ -1194,7 +1219,7 @@ window.tripDays = (window.tripDays || []).concat([
     "glance": {
       "route": [
         {"time": "09:51", "title": "Tamachi → Shinagawa", "detail": "Leave from Tamachi platform 3."},
-        {"time": "16:58", "title": "Mita → Haneda Terminal 3", "detail": "Evening trains depart Keikyu Kamata at 18:29 and Tenkūbashi at 19:42."}
+        {"time": "16:58", "title": "Mita → Haneda Terminal 3", "detail": "Ride through to T3 at 17:23 or stop for dinner and a footbath. Leave Kamata at 18:29 and Tenkūbashi at 19:42."}
       ],
       "reservations": [
         {"status": "Tickets", "title": "Aqua Park · ¥2,800", "detail": "Buy online or at the aquarium.", "stop": 6},
@@ -1380,12 +1405,21 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to Vermicular bakery",
         "status": "Planned",
         "details": [
-          "Maxell Aqua Park → Vermicular bakery, NEWoMan Takanawa North 2F."
+          "Maxell Aqua Park → Vermicular bakery, NEWoMan Takanawa North 2F.",
+          "Cold or rainy? Skip the long walk and eat Hirugao EX shio ramen at Shinagawa Prince Hotel, Annex Tower 2F. If skipping NEWoMan, return to Tamachi from Shinagawa P1 at 15:01."
         ],
         "links": [
           {
             "label": "Walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Maxell+Aqua+Park+Shinagawa%2C+Tokyo&destination=Vermicular+Pot+Made+Bakery+NEWoMan+Takanawa%2C+Minato%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "Hirugao EX",
+            "url": "https://tabelog.com/en/tokyo/A1314/A131403/13127961/"
+          },
+          {
+            "label": "Walk to Shinagawa",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Shinagawa+Prince+Hotel+Annex+Tower%2C+Tokyo&destination=Shinagawa+Station+Takanawa+Exit%2C+Tokyo&travelmode=walking"
           }
         ]
       },
@@ -1518,7 +1552,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Browse Bunkitsu Tokyo (South 5F). Sit at Café Ensemble (lounge charge) and use the mall restroom. Leave by 14:30 for the 15:03 train. Tea pop-up · Bookshop & café"
+          "Browse Bunkitsu Tokyo (South 5F), sit at Café Ensemble (lounge charge) and use the mall restroom. If lunch runs late, skip the café. Leave by 14:30 and reach Takanawa Gateway P1 by 14:53 for the 15:03 train. Tea pop-up · Bookshop & café"
         ],
         "links": [
           {
@@ -1614,7 +1648,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Gracery to Mita with luggage",
         "status": "Planned",
         "details": [
-          "Gracery, with suitcase → Mita P1 via A4 A3 has a lift. Allow time to tap in."
+          "Gracery Tamachi → Mita P1 with luggage. Use entrance A4 or the A3 lift. Allow time to tap in."
         ],
         "links": [
           {
@@ -1629,8 +1663,8 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Mita to Keikyu Kamata",
         "status": "Planned",
         "details": [
-          "Mita P1 → Keikyu Kamata P1. Haneda-bound Toei Asakusa/Keikyu express, ¥406 IC. Backup 17:08–17:24. On the backup, go straight to Tenya (Wing Kitchen 1F) for a takeaway tempura bowl. Allow 10–15 min to reach P4. Toei times",
-          "Mita 三田 P1 → Keikyu Kamata 京急蒲田 P1. Haneda-bound Toei Asakusa/Keikyu express. Get off for dinner. Backup 17:08–17:24. Evening commute"
+          "Mita 三田 P1 → Keikyu Kamata 京急蒲田 P1. Toei Asakusa / Keikyu express, ¥406 IC to Kamata. Get off at 17:14 for Aoki. On the 17:08 backup, arrive at 17:24 and go straight to Tenya (Wing Kitchen 1F).",
+          "Stay aboard either Haneda-bound express from Mita P1 to skip dinner and the footbath. The 16:58 reaches T3 at 17:23 and the 17:08 at 17:33."
         ],
         "links": [
           {
@@ -1648,6 +1682,14 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Transit",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Mita%20Station%2C%20Toei%20Asakusa%20Line%2C%20Minato%20City%2C%20Tokyo%2C%20Japan&destination=Keikyu%20Kamata%20Station%2C%20Ota%20City%2C%20Tokyo%2C%20Japan&travelmode=transit"
+          },
+          {
+            "label": "Direct to Haneda T3",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Gracery+Tamachi%2C+Minato+City%2C+Tokyo&destination=Haneda+Airport+Terminal+3%2C+Tokyo&travelmode=transit"
+          },
+          {
+            "label": "Through trains (PDF)",
+            "url": "https://www.keikyu.co.jp/ride/kakueki/pdf/other_weekday.pdf#page=7"
           }
         ]
       },
@@ -1657,7 +1699,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to Tonkatsu Aoki",
         "status": "Planned",
         "details": [
-          "Keikyu Kamata P1 → Tonkatsu Aoki Via West Exit and Asuto Arcade. Tenya is backup."
+          "Keikyu Kamata P1 → Tonkatsu Aoki via West Exit and Asuto Arcade. Skip this walk on the 17:08 backup and pick up dinner at Tenya."
         ],
         "links": [
           {
@@ -1712,7 +1754,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Return to Keikyu Kamata platform 4",
         "status": "Planned",
         "details": [
-          "Tonkatsu Aoki → Keikyu Kamata P4 Return through West Exit. Allow time with luggage."
+          "Tonkatsu Aoki → Keikyu Kamata P4 (2F) via West Exit. Allow 10–15 min with luggage. Be on the platform by 18:20."
         ],
         "links": [
           {
@@ -1735,8 +1777,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Keikyu Kamata P4 → Tenkūbashi P1. Keikyu Airport Line express, ¥180 IC. Backup 18:38–18:44. Keikyu times",
-          "Keikyu Kamata P4 → Tenkūbashi P1 Keikyu Airport Line express. Backup 18:38 → 18:44."
+          "Keikyu Kamata P4 → Tenkūbashi P1. Keikyu Airport Line express, ¥180 IC. Backup 18:38–18:44.",
+          "Get off only for the footbath. If you’re running late or the deck is closed, stay on the Haneda-bound train to T3."
         ],
         "links": [
           {
@@ -1759,7 +1801,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to the Footbath Sky Deck",
         "status": "Conditional",
         "details": [
-          "Tenkūbashi P1 → Footbath Sky Deck Take HICity gate to Zone E rooftop."
+          "Tenkūbashi P1 → Footbath Sky Deck. Use the HICity gate and head to the Zone E rooftop. On the backup train, shorten the soak to keep the 19:20 departure."
         ],
         "links": [
           {
@@ -1774,7 +1816,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Tenkūbashi footbath",
         "status": "Conditional",
         "details": [
-          "Free footbath at Tenkūbashi 天空橋. Bring a towel. If late or closed, continue to T3."
+          "Free footbath at Tenkūbashi 天空橋. Bring a towel. Leave the roof by 19:20 to reach P1 by 19:35."
         ],
         "links": [
           {
@@ -1793,7 +1835,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Return to Tenkūbashi platform 1",
         "status": "Conditional",
         "details": [
-          "Footbath Sky Deck → Tenkūbashi P1 Return by the HICity gate."
+          "Footbath Sky Deck → Tenkūbashi P1 via the HICity gate. Allow 10–15 min."
         ],
         "links": [
           {
@@ -1808,8 +1850,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Tenkūbashi to Haneda Terminal 3",
         "status": "Planned",
         "details": [
-          "Tenkūbashi P1 → Haneda T3 P1. Keikyu Airport Line, ¥150 IC. Backup 20:02–20:04. Allow 10–15 min from the roof to P1 and 10–15 min from T3 P1 to public Arrivals. Keikyu times",
-          "Tenkūbashi P1 → Haneda T3 P1. Keikyu Airport Line, one stop. Backup 20:02–20:04. Showers are on Arrivals 2F. Customs and PAL bag drop are on Departures 3F. Evening commute"
+          "Tenkūbashi P1 → Haneda T3 P1. One stop on the Keikyu Airport Line, ¥150 IC. Backup 20:02–20:04. Allow 10–15 min from T3 P1 to public Arrivals."
         ],
         "links": [
           {
@@ -1832,7 +1873,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to Terminal 3 arrivals",
         "status": "Planned",
         "details": [
-          "Haneda T3 P1 → Arrivals 2F. Public shower and restroom before security, 20:10–21:00. Fee and queue backup in airport route."
+          "Haneda T3 P1 → public Arrivals 2F for the shower and restroom. Skipping the shower? Go straight to Departures 3F for Customs if claiming a refund."
         ],
         "links": [
           {
@@ -1860,7 +1901,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "T3 Arrivals 2F, before security. Walk-in shower, open 24h. ¥1,500 for 30 min with towel. Allow for a queue. If long, use the restroom and continue to Departures. Haneda T3 shower"
+          "T3 Arrivals 2F, before security. Walk-in shower, open 24h. ¥1,500 for 30 min with towel. If you can’t start by 20:30, use the restroom instead to finish by 21:00. Haneda T3 shower"
         ],
         "links": [
           {
@@ -1887,7 +1928,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "T3 showers, 2F → T3 tax-refund kiosk, 3F Only if claiming. Allow time for any Customs inspection."
+          "Claiming a refund? Go from Arrivals 2F to the Departures 3F kiosk before bag drop. Finish any Customs inspection first. From here, Option A upstairs saves a return trip to 2F."
         ],
         "links": [
           {
@@ -1910,7 +1951,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Option B. T3 Arrivals 2F → Capsule Toy Fest, Airport Garden 1F via the covered walkway."
+          "Only if you’re on T3 Arrivals 2F by 21:00 and finished with any Customs checks. Follow the covered walkway to Airport Garden, Grand Foyer 1F. Leave the festival by 21:45."
         ],
         "links": [
           {
@@ -1925,7 +1966,8 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Landside options before bag drop",
         "status": "Optional",
         "details": [
-          "After showering and any Customs check, choose Edo Koji (T3 4F) and the observation deck (5F), or the 21:15–21:45 Capsule Toy Fest (Airport Garden, Grand Foyer 1F). Return from the festival by 22:00. PAL bag drop usually opens about 23:05."
+          "Choose one route before bag drop. A stays in T3 for Edo Koji (4F) and the observation deck (5F). B goes from Arrivals 2F to Airport Garden for Capsule Toy Fest, 21:15–21:45. Be back in T3 by 22:00.",
+          "Check the PAL counter on Departures 3F by 22:55. Bag drop is expected around 23:05."
         ],
         "links": [
           {
@@ -1982,7 +2024,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Option B · Return to Terminal 3",
         "status": "Optional",
         "details": [
-          "Option B. Airport Garden Grand Foyer 1F → Haneda T3 landside via the 2F walkway."
+          "Option B. Return from Airport Garden Grand Foyer 1F via the 2F walkway by 22:00. Stay in T3 and head to PAL check-in on Departures 3F by 22:55."
         ],
         "links": [
           {
@@ -2020,8 +2062,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "PAL bag drop, T3 3F → airside via security and departure immigration. If airside by 23:55 and Tokyo Sky Kitchen is near your gate, try Rokurinsha dipping noodles. If busy, get a rice ball at Udon Stand Tokyo. Leave by 00:10 for the 00:35 gate target or earlier boarding-pass time.",
-          "PAL bag drop, 3F → Haneda T3 airside Clear security and departure immigration."
+          "PAL bag drop on T3 Departures 3F. Clear security and departure immigration, then check the PR423 gate and boarding time before stopping for food.",
+          "If you’re still waiting at 23:55, skip food and go straight to the gate after clearance."
         ],
         "links": [
           {
@@ -2060,7 +2102,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "airside (optional) → Tokyo Sky Kitchen near your gate Rokurinsha or Udon Stand. Leave by 00:10."
+          "Only if airside by 23:55 and Tokyo Sky Kitchen is near your gate. Try Rokurinsha dipping noodles or a rice ball at Udon Stand Tokyo if busy. Leave by 00:10 JST on Dec 29, earlier if boarding requires it."
         ],
         "links": [
           {
@@ -2075,7 +2117,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to the gate-area restroom",
         "status": "Planned",
         "details": [
-          "Dec 29. T3 airside → restroom nearest your gate."
+          "Dec 29. Leave any food stop by 00:10 JST and use the restroom nearest your gate from 00:15 to 00:25. If short on time, go straight to the gate."
         ],
         "links": [
           {
@@ -2090,7 +2132,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to the PR423 gate",
         "status": "Planned",
         "details": [
-          "gate-area restroom → PR423 gate Follow any earlier boarding-pass time."
+          "Gate-area restroom → PR423 gate. Leave by 00:25 JST and reach the gate by 00:35 JST, or earlier if your boarding pass requires it."
         ],
         "links": [
           {
@@ -2105,7 +2147,8 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Airport route if running late",
         "status": "Conditional",
         "items": [
-          "Skip the footbath. From Kamata, stay aboard a Haneda T1/T2-bound train to T3. To skip dinner too, take Mita P1 20:46 → T3 P1 21:13 direct, ¥505. Aim to arrive by 21:15. Direct train"
+          "Stay aboard either Haneda-bound express from Mita P1 to skip dinner and the footbath. The 16:58 reaches T3 at 17:23 and the 17:08 at 17:33.",
+          "If you eat at Kamata but skip the footbath, stay on the Haneda-bound train to T3. Late from Mita? A direct backup leaves P1 at 20:46 and reaches T3 P1 at 21:13 (¥505). Aim to arrive by 21:15."
         ],
         "links": [
           {
@@ -2115,6 +2158,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Monorail",
             "url": "https://www.google.com/maps/search/?api=1&query=Monorail+Hamamatsucho+Station%2C+Tokyo"
+          },
+          {
+            "label": "Through trains (PDF)",
+            "url": "https://www.keikyu.co.jp/ride/kakueki/pdf/other_weekday.pdf#page=7"
           },
           {
             "label": "Direct train",
@@ -2280,7 +2327,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to the gate-area restroom",
         "status": "Planned",
         "details": [
-          "Haneda T3 airside → restroom nearest your gate. Leave any food stop."
+          "Dec 29. Leave any food stop by 00:10 JST and use the restroom nearest your gate from 00:15 to 00:25. If short on time, go straight to the gate."
         ],
         "links": [
           {
@@ -2318,7 +2365,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "gate-area restroom → PR423 gate Follow the earlier time on your boarding pass."
+          "Gate-area restroom → PR423 gate. Leave by 00:25 JST and reach the gate by 00:35 JST, or earlier if your boarding pass requires it."
         ],
         "links": [
           {
@@ -2473,7 +2520,8 @@ window.tripHaneda = [
     "title": "Mita to Keikyu Kamata",
     "status": "Planned",
     "details": [
-      "Mita P1 → Keikyu Kamata P1. Haneda-bound Toei Asakusa/Keikyu express, ¥406 IC. Backup 17:08–17:24. On the backup, go straight to Tenya (Wing Kitchen 1F) for a takeaway tempura bowl. Allow 10–15 min to reach P4. Toei times"
+      "Mita 三田 P1 → Keikyu Kamata 京急蒲田 P1. Toei Asakusa / Keikyu express, ¥406 IC to Kamata. Get off at 17:14 for Aoki. On the 17:08 backup, arrive at 17:24 and go straight to Tenya (Wing Kitchen 1F).",
+      "Stay aboard either Haneda-bound express from Mita P1 to skip dinner and the footbath. The 16:58 reaches T3 at 17:23 and the 17:08 at 17:33."
     ],
     "links": [
       {
@@ -2487,6 +2535,14 @@ window.tripHaneda = [
       {
         "label": "Toei times",
         "url": "https://www.kotsu.metro.tokyo.jp/subway/timetable/asakusa/A08SD.html"
+      },
+      {
+        "label": "Direct to Haneda T3",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Gracery+Tamachi%2C+Minato+City%2C+Tokyo&destination=Haneda+Airport+Terminal+3%2C+Tokyo&travelmode=transit"
+      },
+      {
+        "label": "Through trains (PDF)",
+        "url": "https://www.keikyu.co.jp/ride/kakueki/pdf/other_weekday.pdf#page=7"
       }
     ]
   },
@@ -2496,7 +2552,7 @@ window.tripHaneda = [
     "title": "Walk to Tonkatsu Aoki",
     "status": "Planned",
     "details": [
-      "Keikyu Kamata P1 → Tonkatsu Aoki Via West Exit and Asuto Arcade. Tenya is backup."
+      "Keikyu Kamata P1 → Tonkatsu Aoki via West Exit and Asuto Arcade. Skip this walk on the 17:08 backup and pick up dinner at Tenya."
     ],
     "links": [
       {
@@ -2551,7 +2607,7 @@ window.tripHaneda = [
     "title": "Return to Keikyu Kamata platform 4",
     "status": "Planned",
     "details": [
-      "Tonkatsu Aoki → Keikyu Kamata P4 Return through West Exit. Allow time with luggage."
+      "Tonkatsu Aoki → Keikyu Kamata P4 (2F) via West Exit. Allow 10–15 min with luggage. Be on the platform by 18:20."
     ],
     "links": [
       {
@@ -2574,7 +2630,8 @@ window.tripHaneda = [
       }
     ],
     "details": [
-      "Keikyu Kamata P4 → Tenkūbashi P1. Keikyu Airport Line express, ¥180 IC. Backup 18:38–18:44. Keikyu times"
+      "Keikyu Kamata P4 → Tenkūbashi P1. Keikyu Airport Line express, ¥180 IC. Backup 18:38–18:44.",
+      "Get off only for the footbath. If you’re running late or the deck is closed, stay on the Haneda-bound train to T3."
     ],
     "links": [
       {
@@ -2593,7 +2650,7 @@ window.tripHaneda = [
     "title": "Walk to the Footbath Sky Deck",
     "status": "Conditional",
     "details": [
-      "Tenkūbashi P1 → Footbath Sky Deck Take HICity gate to Zone E rooftop."
+      "Tenkūbashi P1 → Footbath Sky Deck. Use the HICity gate and head to the Zone E rooftop. On the backup train, shorten the soak to keep the 19:20 departure."
     ],
     "links": [
       {
@@ -2608,7 +2665,7 @@ window.tripHaneda = [
     "title": "Tenkūbashi footbath",
     "status": "Conditional",
     "details": [
-      "Free footbath at Tenkūbashi 天空橋. Bring a towel. If late or closed, continue to T3."
+      "Free footbath at Tenkūbashi 天空橋. Bring a towel. Leave the roof by 19:20 to reach P1 by 19:35."
     ],
     "links": [
       {
@@ -2627,7 +2684,7 @@ window.tripHaneda = [
     "title": "Return to Tenkūbashi platform 1",
     "status": "Conditional",
     "details": [
-      "Footbath Sky Deck → Tenkūbashi P1 Return by the HICity gate."
+      "Footbath Sky Deck → Tenkūbashi P1 via the HICity gate. Allow 10–15 min."
     ],
     "links": [
       {
@@ -2642,7 +2699,7 @@ window.tripHaneda = [
     "title": "Tenkūbashi to Haneda Terminal 3",
     "status": "Planned",
     "details": [
-      "Tenkūbashi P1 → Haneda T3 P1. Keikyu Airport Line, ¥150 IC. Backup 20:02–20:04. Allow 10–15 min from the roof to P1 and 10–15 min from T3 P1 to public Arrivals. Keikyu times"
+      "Tenkūbashi P1 → Haneda T3 P1. One stop on the Keikyu Airport Line, ¥150 IC. Backup 20:02–20:04. Allow 10–15 min from T3 P1 to public Arrivals."
     ],
     "links": [
       {
@@ -2661,7 +2718,7 @@ window.tripHaneda = [
     "title": "Walk to Terminal 3 arrivals",
     "status": "Planned",
     "details": [
-      "Haneda T3 P1 → T3 Arrivals 2F  Public shower and restroom before security."
+      "Haneda T3 P1 → public Arrivals 2F for the shower and restroom. Skipping the shower? Go straight to Departures 3F for Customs if claiming a refund."
     ],
     "links": [
       {
@@ -2689,7 +2746,7 @@ window.tripHaneda = [
       }
     ],
     "details": [
-      "T3 Arrivals 2F, before security. Walk-in shower, open 24h. ¥1,500 for 30 min with towel. Allow for a queue. If long, use the restroom and continue to Departures. Haneda T3 shower"
+      "T3 Arrivals 2F, before security. Walk-in shower, open 24h. ¥1,500 for 30 min with towel. If you can’t start by 20:30, use the restroom instead to finish by 21:00. Haneda T3 shower"
     ],
     "links": [
       {
@@ -2716,7 +2773,7 @@ window.tripHaneda = [
       }
     ],
     "details": [
-      "T3 showers, 2F → T3 tax-refund kiosk, 3F Only if claiming. Allow time for any Customs inspection."
+      "Claiming a refund? Go from Arrivals 2F to the Departures 3F kiosk before bag drop. Finish any Customs inspection first. From here, Option A upstairs saves a return trip to 2F."
     ],
     "links": [
       {
@@ -2731,7 +2788,8 @@ window.tripHaneda = [
     "title": "Landside options before bag drop",
     "status": "Optional",
     "details": [
-      "After showering and any Customs check, choose Edo Koji (T3 4F) and the observation deck (5F), or the 21:15–21:45 Capsule Toy Fest (Airport Garden, Grand Foyer 1F). Return from the festival by 22:00. PAL bag drop usually opens about 23:05."
+      "Choose one route before bag drop. A stays in T3 for Edo Koji (4F) and the observation deck (5F). B goes from Arrivals 2F to Airport Garden for Capsule Toy Fest, 21:15–21:45. Be back in T3 by 22:00.",
+      "Check the PAL counter on Departures 3F by 22:55. Bag drop is expected around 23:05."
     ],
     "links": [
       {
@@ -2766,7 +2824,7 @@ window.tripHaneda = [
       }
     ],
     "details": [
-      "Option B. T3 Arrivals 2F → Capsule Toy Fest, Airport Garden 1F via the covered walkway."
+      "Only if you’re on T3 Arrivals 2F by 21:00 and finished with any Customs checks. Follow the covered walkway to Airport Garden, Grand Foyer 1F. Leave the festival by 21:45."
     ],
     "links": [
       {
@@ -2811,7 +2869,7 @@ window.tripHaneda = [
     "title": "Option B · Return to Terminal 3",
     "status": "Optional",
     "details": [
-      "Option B. Airport Garden Grand Foyer 1F → Haneda T3 landside via the 2F walkway."
+      "Option B. Return from Airport Garden Grand Foyer 1F via the 2F walkway by 22:00. Stay in T3 and head to PAL check-in on Departures 3F by 22:55."
     ],
     "links": [
       {
@@ -2849,7 +2907,8 @@ window.tripHaneda = [
       }
     ],
     "details": [
-      "PAL bag drop, T3 3F → airside via security and departure immigration. If airside by 23:55 and Tokyo Sky Kitchen is near your gate, try Rokurinsha dipping noodles. If busy, get a rice ball at Udon Stand Tokyo. Leave by 00:10 for the 00:35 gate target or earlier boarding-pass time."
+      "PAL bag drop on T3 Departures 3F. Clear security and departure immigration, then check the PR423 gate and boarding time before stopping for food.",
+      "If you’re still waiting at 23:55, skip food and go straight to the gate after clearance."
     ],
     "links": [
       {
@@ -2884,7 +2943,7 @@ window.tripHaneda = [
       }
     ],
     "details": [
-      "airside (optional) → Tokyo Sky Kitchen near your gate Rokurinsha or Udon Stand. Leave by 00:10."
+      "Only if airside by 23:55 and Tokyo Sky Kitchen is near your gate. Try Rokurinsha dipping noodles or a rice ball at Udon Stand Tokyo if busy. Leave by 00:10 JST on Dec 29, earlier if boarding requires it."
     ],
     "links": [
       {
@@ -2899,7 +2958,7 @@ window.tripHaneda = [
     "title": "Walk to the gate-area restroom",
     "status": "Planned",
     "details": [
-      "Dec 29. T3 airside → restroom nearest your gate."
+      "Dec 29. Leave any food stop by 00:10 JST and use the restroom nearest your gate from 00:15 to 00:25. If short on time, go straight to the gate."
     ],
     "links": [
       {
@@ -2922,7 +2981,7 @@ window.tripHaneda = [
       }
     ],
     "details": [
-      "gate-area restroom → PR423 gate Follow any earlier boarding-pass time."
+      "Gate-area restroom → PR423 gate. Leave by 00:25 JST and reach the gate by 00:35 JST, or earlier if your boarding pass requires it."
     ],
     "links": [
       {

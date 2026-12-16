@@ -36,7 +36,7 @@ window.tripDays = (window.tripDays || []).concat([
           "backups": [
             {
               "title": "Renga Coffee",
-              "detail": "If still waiting at noon, try pizza toast near JR Kitakata. Leave your last stop by 13:05 and reach the platform by 13:42."
+              "detail": "If still waiting at noon, go straight to Renga opposite JR Kitakata for pizza toast. Leave the café by 13:35."
             }
           ]
         },
@@ -442,12 +442,16 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Meal",
         "status": "Optional",
         "details": [
-          "Hand-cut zaru soba at Kikusui. Scan the rally QR code. Still waiting at noon? Try Renga’s pizza toast near the station. The peanut shop is a 5-minute walk from JR."
+          "Try the hand-cut zaru soba and scan the rally QR code. Still waiting at noon? Skip the peanut shop and walk straight to Renga opposite Kitakata Station for pizza toast."
         ],
         "links": [
           {
             "label": "Google Maps",
             "url": "https://www.google.com/maps/search/?api=1&query=Kikusui+%E3%81%8D%E3%81%8F%E3%81%99%E3%81%84%2C+5062-22+Teramachiminami%2C+Kitakata%2C+Fukushima"
+          },
+          {
+            "label": "Walk to Renga · Google Maps",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kikusui%2C+5062-22+Teramachiminami%2C+Kitakata%2C+Fukushima&destination=Renga+Coffee+%E7%85%89%E7%93%A6%2C+8200-69-1+Machida%2C+Kitakata%2C+Fukushima&travelmode=walking"
           },
           {
             "label": "Kikusui",
@@ -546,7 +550,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Visit",
         "status": "Optional",
         "details": [
-          "Optional seated break at Renga Coffee opposite JR Kitakata. Use the station restroom and reach the platform by 13:42."
+          "If you had lunch at Renga, go straight across to JR Kitakata. Otherwise leave the café by 13:35, earlier for the station restroom. Reach the platform by 13:42."
         ],
         "links": [
           {
@@ -671,7 +675,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Washington Hotel → Aizu-Wakamatsu bay 4. If time allows, buy tomorrow’s ¥3,520 JR through-ticket to Utsunomiya via Kōriyama for the all-local route. Reach bay 4 by 14:50."
+          "If the JR counter is clear, buy tomorrow’s ¥3,520 through-ticket to Utsunomiya via Kōriyama on local trains. If there’s a queue, buy it tomorrow at 11:05. Reach bay 4 by 14:50."
         ],
         "links": [
           {
@@ -686,7 +690,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Bus",
         "status": "Planned",
         "details": [
-          "Aizu-Wakamatsu Station (会津若松駅前), bay 4 → Takinoyu-mae (滝の湯前). Green Haikara-san 383."
+          "Take green Haikara-san 383 from Aizu-Wakamatsu Station (会津若松駅前), bay 4 to Takinoyu-mae (滝の湯前).",
+          "Already at bay 4 with your bags by 14:35? The 14:45 red Akabe 386 gets you there at 15:02."
         ],
         "links": [
           {
@@ -905,7 +910,7 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Optional Kitakata morning",
         "items": [
           "Leave your luggage at Washington Hotel. Take the 08:14 JR train from Aizu-Wakamatsu platform 3 to Kitakata at 08:30 and come back on the 13:52 to Aizu-Wakamatsu platform 2 at 14:08. Skip the excursion if the train connection puts the 15:00 Takinoyu bus at risk.",
-          "Leave your last Kitakata stop by 13:05 and be on the JR platform by 13:42. Keep the 13:52 train as the return even if you shorten lunch or skip the café.",
+          "Leave the peanut shop by 13:05. If you stop at Renga opposite the station, leave by 13:35. Reach the JR platform by 13:42 for the 13:52 train.",
           "If JR is disrupted, the original bus alternatives are 08:31 bus 61 to Kitakata at 09:21 and 13:25 bus 304 back to Aizu-Wakamatsu at 14:17. Confirm Tuesday service before choosing the buses. The 14:15 return bus arrives at 15:04 and misses the main Takinoyu bus.",
           "If you miss the 13:52 train, the 15:53 arrives at 16:16 and requires a later onsen bus."
         ],
@@ -1172,7 +1177,7 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "15:38",
           "title": "Arrive in Utsunomiya",
-          "detail": "Check in at Smile Hotel if convenient. Pick up the separate Wakayama pass at JR West Exit.",
+          "detail": "Ask for the Wakayama pass at JR West Exit on your way to Smile Hotel. If there’s a queue, drop your bags first.",
           "stop": 16,
           "related": [
             {
@@ -1350,12 +1355,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈10:25–10:28",
+        "time": "≈10:22–10:25",
+        "progressTime": "≈10:25–10:28",
         "title": "Takinoyu → Takinoyu-mae",
         "mode": "Walk (1–3 min)",
         "status": "Planned",
         "details": [
-          "Walk from Takinoyu reception to the Takinoyu-mae stop after checkout. Allow 1–3 min and reach the stop by about 10:28."
+          "After checkout, rest in the lobby if available. Leave reception around 10:22 and walk 1–3 min to Takinoyu-mae. Be at the stop by 10:25."
         ],
         "links": [
           {
@@ -1425,7 +1431,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "If needed, buy the ¥3,520 JR through-ticket to Utsunomiya via Kōriyama. Pick up a bento if convenient. Eat while waiting at Shin-Shirakawa or after arrival, and keep the 14-minute Kōriyama transfer for changing platforms."
+          "Buy the ¥3,520 JR through-ticket to Utsunomiya via Kōriyama if you still need it. Skip the bento queue at 11:20 and head to platform 1.",
+          "Keep the 14 minutes at Kōriyama for changing platforms. Eat at Shin-Shirakawa during the 25-minute wait or after arrival."
         ],
         "links": [
           {
@@ -1584,9 +1591,13 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (2–5 min)",
         "status": "Planned",
         "details": [
-          "Follow the JR West Exit signs with your bags. Walk to Smile Hotel or buy your Wakayama pass first if the tourist office is convenient."
+          "Follow the JR West Exit signs. Ask at the tourist office for the Dec 26 Wakayama Farm pass on your way out. If there’s a queue, drop your bags at Smile Hotel and try again when visiting PASEO."
         ],
         "links": [
+          {
+            "label": "Wakayama pass · ask in Japanese",
+            "url": "#dec-23-stop-19"
+          },
           {
             "label": "JR Utsunomiya station map",
             "url": "https://www.jreast.co.jp/estation/stations/248.html"
@@ -1639,7 +1650,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Ask the JR Utsunomiya West Exit tourist office to issue the ¥1,720 Wakayama Farm bus and entry pass for Dec 26. The desk lists 08:30–20:00 with a possible 13:00–14:00 closure. If it cannot issue the pass in advance, pay the bus and farm separately on Dec 26."
+          "At JR Utsunomiya West Exit, ask for the ¥1,720 Wakayama Farm bus and entry pass for Dec 26. The tourist office lists 08:30–20:00 with a possible 13:00–14:00 closure. If it cannot issue the pass in advance, pay the bus and farm separately on Dec 26."
         ],
         "links": [
           {
@@ -1775,7 +1786,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (3–5 min)",
         "status": "Planned",
         "details": [
-          "If you went to Miya Bridge, walk back to JR West Exit and continue to Aogen PASEO on 1F. Otherwise go straight to Aogen shortly before dinner."
+          "From Tully’s or Grand Marché, stay inside PASEO and go down one floor to Aogen on 1F. From Miya Bridge, return via JR West Exit."
         ],
         "links": [
           {
@@ -2426,7 +2437,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Prioritize Tōshōgū if queues build. Cash admission ¥1,600 from 09:00. If using a KKday voucher, redeem it at the shrine’s group counter ⑦."
+          "Cash admission ¥1,600 from 09:00. If using a KKday voucher, redeem it at the shrine’s group counter ⑦.",
+          "Still at Tōshōgū at 10:30? Skip Sanbutsudō and start downhill by 10:45 for Shinkyō Bridge."
         ],
         "links": [
           {
@@ -2472,7 +2484,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (15–20 min)",
         "status": "Conditional",
         "details": [
-          "If skipping Sanbutsudō, Tōshōgū → Shinkyō Bridge Follow the downhill approach directly."
+          "If you skip Sanbutsudō, follow the downhill approach straight from Tōshōgū to Shinkyō Bridge."
         ],
         "links": [
           {
@@ -2533,9 +2545,14 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Yuba ramen at Asaya Rest House, ¥1,300. If unseated by 11:35, use the Shinkyō restroom around 11:55 and buy inari sushi or a bento at Tobu-Nikkō. Finish lunch and restroom by 12:05."
+          "Yuba ramen at Asaya Rest House, ¥1,350. Finish lunch and your restroom stop by 12:05.",
+          "Still waiting at 11:35? Use the Shinkyō restroom, then take the 11:49 or 11:59 bus from stop 7. Buy inari sushi or a bento at Tobu-Nikkō."
         ],
         "links": [
+          {
+            "label": "Asaya menu",
+            "url": "https://www.nikko-asaya.jp/dining.html"
+          },
           {
             "label": "Walking map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Shinkyo+Bridge%2C+Nikko%2C+Tochigi%2C+Japan&destination=Asaya+Rest+House%2C+Nikko%2C+Tochigi%2C+Japan&travelmode=walking"
@@ -2563,9 +2580,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Bus",
         "status": "Planned",
         "details": [
-          "Shinkyō, stop 7 → Tobu-Nikkō, stop 2. Backup bus 12:39–12:46."
+          "From Shinkyō stop 7, take the first bus serving Tobu-Nikkō stop 2. The 12:29 arrives at 12:36.",
+          "The 12:39 arrives at 12:46, leaving only 4 minutes before your 12:50 platform target. The walk takes 5–10 minutes."
         ],
         "links": [
+          {
+            "label": "Tobu winter timetable",
+            "url": "https://www.tobu-bus.com/pc/area/pdf/nikko_timetable_winter_en.pdf?20261118="
+          },
           {
             "label": "Transit map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E7%A5%9E%E6%A9%8B%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E6%97%A5%E5%85%89%E5%B8%82%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&destination=%E6%9D%B1%E6%AD%A6%E6%97%A5%E5%85%89%E9%A7%85%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E6%97%A5%E5%85%89%E5%B8%82%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&travelmode=transit"
@@ -2625,7 +2647,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (2–5 min)",
         "status": "Planned",
         "details": [
-          "Kinugawa-Onsen → Hachiya Café Rest here until 14:45."
+          "Walk to Hachiya Café. Choose a long coffee break or a shorter one before the 14:30 turntable."
         ],
         "links": [
           {
@@ -2647,7 +2669,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Rest over coffee and baumkuchen at Hachiya Café. Optional locomotive turntable around 14:30. Use the station restroom and reach the platform by 14:55. Turntable time"
+          "For the 14:30 locomotive turntable, leave Hachiya Café by 14:27. Otherwise enjoy coffee and baumkuchen until 14:45. Use the station restroom and reach the platform by 14:55."
         ],
         "links": [
           {
@@ -2814,7 +2836,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Try the Tochigi wagyu and Yashio pork hamburg steak at Zonjiyasu, ¥2,640. If full, try Kirasse Honten for gyoza."
+          "Try the Tochigi wagyu and Yashio pork hamburg steak at Zonjiyasu, ¥2,640. If full, try Kirasse Honten for gyoza on B1 of MEGA Don Quijote. From Kirasse, start the lights walk at Banba Square."
         ],
         "links": [
           {
@@ -3243,9 +3265,9 @@ window.tripDays = (window.tripDays || []).concat([
           "detail": "Kanto bus from the West Exit to the onsen terminus."
         },
         {
-          "time": "13:43 · 14:45",
+          "time": "13:43 / 13:46 · 14:45",
           "title": "Return via Kuroiso",
-          "detail": "Board at the terminus at 13:43 or Nakamachi at 13:46. The 14:45 JR train reaches Utsunomiya at 15:38."
+          "detail": "From Jinya, board at Nakamachi at 13:46. From Café Madoka, board the same bus at the terminus at 13:43. The 14:45 JR train reaches Utsunomiya at 15:38."
         }
       ],
       "timed": [
@@ -3265,14 +3287,14 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "11:45",
           "title": "Ginger pork at Jinya",
-          "detail": "Café Madoka is the lunch backup.",
+          "detail": "Walk 4–6 min to Nakamachi after lunch for the 13:46 bus.",
           "status": "Walk-in",
           "stop": 15
         },
         {
           "time": "16:15",
           "title": "Eki no Ichiba food market",
-          "detail": "PASEO 1F.",
+          "detail": "Leave PASEO 1F by 17:10 for the East Exit.",
           "stop": 24
         },
         {
@@ -3561,7 +3583,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (25–30 min)",
         "status": "Planned",
         "details": [
-          "Shika no Yu / footbath → Jinya, Nakamachi Walk downhill from the bath area for lunch."
+          "Walk downhill from the bath area to Jinya in Nakamachi. If the path is icy, stay near the terminus and eat at Café Madoka."
         ],
         "links": [
           {
@@ -3583,7 +3605,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "If icy, Shika no Yu / footbath → Café Madoka by the terminus Take lunch here from 11:00."
+          "If icy, walk to Café Madoka near the terminus for an egg hot sandwich. Lunch starts at 11:00. Take the 13:43 bus across the road."
         ],
         "links": [
           {
@@ -3615,9 +3637,14 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Try the ginger pork set at Jinya in Nakamachi. If full by noon, walk uphill to Café Madoka for an egg hot sandwich. Finish at Jinya around 12:45 for the main return, or board at Nakamachi at 13:46."
+          "Try the ginger pork set at Jinya. After lunch, stay in Nakamachi for the 13:46 bus and save the uphill walk.",
+          "Still waiting at noon? If the path is clear, walk up to Café Madoka for an egg hot sandwich and take the 13:43 bus at the terminus."
         ],
         "links": [
+          {
+            "label": "Short walk to Nakamachi",
+            "url": "#dec-25-stop-19"
+          },
           {
             "label": "Walking map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%B9%BF%E3%81%AE%E6%B9%AF%2C+%E6%B9%AF%E6%9C%AC%2C+Nasu%2C+Tochigi%2C+Japan&destination=%E5%96%AB%E8%8C%B6%E5%BA%97+%E3%81%BE%E3%81%A9%E3%81%8B%2C+%E6%B9%AF%E6%9C%AC%2C+Nasu%2C+Tochigi%2C+Japan&travelmode=walking"
@@ -3638,7 +3665,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (25–35 min)",
         "status": "Conditional",
         "details": [
-          "If Jinya full by noon, Jinya → Café Madoka, opposite terminus Walk uphill for lunch."
+          "If Jinya is full at noon, walk uphill to Café Madoka opposite the terminus. Leave the café by 13:27."
         ],
         "links": [
           {
@@ -3651,9 +3678,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈12:45–13:15",
         "title": "Jinya → Nasu Yumoto Onsen terminus",
         "mode": "Walk (25–35 min)",
-        "status": "Planned",
+        "status": "Optional",
         "details": [
-          "Jinya → Nasu Yumoto Onsen terminus. Walk uphill and browse near the stop. For the shorter route, stay near Jinya and board at Nakamachi."
+          "Only walk uphill if you want to browse near the terminus before the 13:43 bus. The same bus stops near Jinya at 13:46."
         ],
         "links": [
           {
@@ -3668,7 +3695,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (1–3 min)",
         "status": "Conditional",
         "details": [
-          "If lunch at Café Madoka → Nasu Yumoto terminus Use the Kuroiso-bound stop across the road."
+          "From Café Madoka, cross the road to the Kuroiso-bound stop at the terminus. Board at 13:43."
         ],
         "links": [
           {
@@ -3681,9 +3708,9 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "≈13:30–13:36",
         "title": "Jinya → Nakamachi bus stop",
         "mode": "Walk (4–6 min)",
-        "status": "Optional",
+        "status": "Planned",
         "details": [
-          "If staying near Jinya, walk 300 m to the Kuroiso-bound Nakamachi stop. Board at 13:46."
+          "From Jinya, walk 300 m to the Kuroiso-bound Nakamachi (仲町) stop by 13:36. Board at 13:46."
         ],
         "links": [
           {
@@ -3697,16 +3724,21 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "13:43–14:18",
+        "time": "13:43 / 13:46–14:18",
+        "progressTime": "13:43–14:18",
         "title": "Nasu Yumoto Onsen → Kuroiso",
         "mode": "Bus",
         "status": "Planned",
         "details": [
-          "Nasu Yumoto Onsen → Kuroiso West Exit by Kanto bus. Board at the terminus at 13:43 or at Nakamachi at 13:46. Winter timetable"
+          "Board the Kanto bus at Nakamachi at 13:46 after Jinya, or at the terminus at 13:43 after Café Madoka. Get off at Kuroiso West Exit at 14:18."
         ],
         "links": [
           {
-            "label": "Transit map",
+            "label": "From Nakamachi",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BB%B2%E7%94%BA+%E3%83%90%E3%82%B9%E5%81%9C+%E6%B9%AF%E6%9C%AC%2C+Nasu%2C+Tochigi%2C+Japan&destination=%E9%BB%92%E7%A3%AF%E9%A7%85%E8%A5%BF%E5%8F%A3+%E3%83%90%E3%82%B9%E5%81%9C%2C+Nasushiobara%2C+Tochigi%2C+Japan&travelmode=transit"
+          },
+          {
+            "label": "From the terminus",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%82%A3%E9%A0%88%E6%B9%AF%E6%9C%AC%E6%B8%A9%E6%B3%89%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E9%82%A3%E9%A0%88%E7%94%BA%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&destination=%E9%BB%92%E7%A3%AF%E9%A7%85%E8%A5%BF%E5%8F%A3%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E9%82%A3%E9%A0%88%E5%A1%A9%E5%8E%9F%E5%B8%82%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&travelmode=transit"
           },
           {
@@ -3783,7 +3815,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Browse the food stalls at Eki no Ichiba, PASEO 1F."
+          "Browse the food stalls on PASEO 1F until 17:10. If you arrive on the later train at 17:09, skip the market and go straight to the East Exit."
         ],
         "links": [
           {
@@ -3793,12 +3825,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈17:20–17:30",
+        "time": "≈17:10–17:20",
+        "progressTime": "≈17:20–17:30",
         "title": "Eki no Ichiba → JR Utsunomiya East Exit",
         "mode": "Walk (5–10 min)",
         "status": "Planned",
         "details": [
-          "Eki no Ichiba → JR Utsunomiya East Exit Cross the station via the public passage."
+          "Cross the station via the public passage to the East Exit. Aim to be outside by 17:20."
         ],
         "links": [
           {
@@ -3808,12 +3841,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈17:30–17:42",
+        "time": "≈17:20–17:32",
+        "progressTime": "≈17:30–17:42",
         "title": "JR Utsunomiya East Exit → Shichirinbo",
         "mode": "Walk (8–12 min)",
         "status": "Planned",
         "details": [
-          "JR Utsunomiya East Exit → Shichirinbo Shukugō Reserved Christmas BBQ dinner."
+          "Walk to Shichirinbo Shukugō. Arriving at 17:32 gives you 13 minutes before your 17:45 reservation."
         ],
         "links": [
           {
@@ -4198,7 +4232,7 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "time": "11:20–12:42",
           "title": "Tobu-Utsunomiya → JR Ashikaga",
-          "detail": "Change at Shin-Tochigi and Tochigi."
+          "detail": "Get off at Tobu-Ekimae by 11:05 for this train. Change at Shin-Tochigi and Tochigi."
         },
         {
           "time": "19:50–21:13",
@@ -4474,9 +4508,14 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Bus",
         "status": "Planned",
         "details": [
-          "Wakayama Farm → Tobu-Ekimae on Kanto bus 01 toward Utsunomiya."
+          "Take Kanto bus 01 toward Utsunomiya. Get off at Tobu-Ekimae at 11:02 for the 11:20 train.",
+          "Still on the way to Tobu-Ekimae at 11:05? Stay aboard to JR Utsunomiya. Take the 11:52 from platform 7 via Oyama for Ashikaga at 13:42."
         ],
         "links": [
+          {
+            "label": "Later trains via Oyama",
+            "url": "#dec-26-notes-5"
+          },
           {
             "label": "Transit map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E8%8B%A5%E7%AB%B9%E3%81%AE%E6%9D%9C%E8%8B%A5%E5%B1%B1%E8%BE%B2%E5%A0%B4%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&destination=%E6%9D%B1%E6%AD%A6%E9%A7%85%E5%89%8D%20%E3%83%90%E3%82%B9%E5%81%9C%2C%20%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%2C%20%E6%A0%83%E6%9C%A8%E7%9C%8C%2C%20Japan&travelmode=transit"
@@ -4489,7 +4528,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (12–15 min)",
         "status": "Planned",
         "details": [
-          "Tobu-Ekimae → Tobu-Utsunomiya platform Walk about 300 m, then follow platform signs."
+          "Walk about 300 m straight to Tobu-Utsunomiya and follow the platform signs. Aim to reach the platform by 11:17."
         ],
         "links": [
           {
@@ -4549,7 +4588,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (5–8 min)",
         "status": "Planned",
         "details": [
-          "Tobu Tochigi → JR Tochigi, Ryōmō Line platform Exit Tobu, enter JR and check the board."
+          "Exit Tobu, enter JR and check the Ryōmō Line board. The walk takes 5–8 minutes of the 10-minute connection. If you miss the 12:13, the next listed train leaves at 13:13."
         ],
         "links": [
           {
@@ -4583,12 +4622,16 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (10–15 min)",
         "status": "Planned",
         "details": [
-          "JR Ashikaga, North Exit → Men Kappou Nakagawa If full, continue to Dainichi Chaya for lunch."
+          "Take the North Exit for Men Kappou Nakagawa. If you arrive on the later train at 13:42, walk straight to Dainichi Chaya for lunch."
         ],
         "links": [
           {
             "label": "Walking map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=JR+Ashikaga+Station+North+Exit%2C+Ashikaga%2C+Tochigi%2C+Japan&destination=%E3%82%81%E3%82%93%E5%89%B2%E7%83%B9+%E3%81%AA%E3%81%8B%E5%B7%9D%2C+%E9%80%9A2-2659%2C+Ashikaga%2C+Tochigi%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Direct to Dainichi Chaya",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=JR+Ashikaga+Station+North+Exit%2C+Ashikaga%2C+Tochigi%2C+Japan&destination=%E5%A4%A7%E6%97%A5%E8%8C%B6%E5%B1%8B%2C+%E9%91%81%E9%98%BF%E5%AF%BA%2C+Ashikaga%2C+Tochigi%2C+Japan&travelmode=walking"
           }
         ]
       },
@@ -4610,7 +4653,7 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Order the herring soba at Nakagawa, a favorite of local poet Mitsuo Aida. If full, try potato yakisoba and onion shumai at Dainichi Chaya. Tabelog"
+          "Order the herring soba at Nakagawa, a favorite of local poet Mitsuo Aida. If Nakagawa is full, continue to Dainichi Chaya for potato yakisoba and onion shumai."
         ],
         "links": [
           {
@@ -4690,12 +4733,16 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (5–10 min)",
         "status": "Optional",
         "details": [
-          "Bannaji temple hall → Ashikaga Gakkō Library exhibit, 15:10–15:35."
+          "Walk to Ashikaga Gakkō for the 15:10 library exhibit. If running late, skip the school and walk directly to JR Ashikaga for the 16:16 train."
         ],
         "links": [
           {
             "label": "Walking map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%91%81%E9%98%BF%E5%AF%BA+%E6%9C%AC%E5%A0%82%2C+Ashikaga%2C+Tochigi%2C+Japan&destination=%E5%8F%B2%E8%B7%A1%E8%B6%B3%E5%88%A9%E5%AD%A6%E6%A0%A1%2C+Ashikaga%2C+Tochigi%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Direct to JR Ashikaga",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%91%81%E9%98%BF%E5%AF%BA+%E6%9C%AC%E5%A0%82%2C+Ashikaga%2C+Tochigi%2C+Japan&destination=JR+Ashikaga+Station+North+Exit%2C+Ashikaga%2C+Tochigi%2C+Japan&travelmode=walking"
           }
         ]
       },
@@ -4713,7 +4760,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Ashikaga Gakkō, ¥480. Visit the library exhibit on Japan in early Chinese texts, 15:10–15:35. The Hōjō interior and part of the south-garden path are closed. Leave by 15:45 for JR P1. Backup train 16:56. School notice"
+          "Ashikaga Gakkō, ¥480. Visit the library exhibit on Japan in early Chinese texts, 15:10–15:35. The Hōjō interior and part of the south-garden path are closed.",
+          "If running late, skip the school. Leave by 15:45 to reach JR platform 1 by 16:00 for the 16:16 train. The backup leaves at 16:56."
         ],
         "links": [
           {
@@ -4807,12 +4855,13 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈17:10–17:30",
+        "time": "≈17:00–17:20",
+        "progressTime": "≈17:10–17:30",
         "title": "West Gate → Wisteria restaurant",
         "mode": "Walk (10–20 min)",
         "status": "Planned",
         "details": [
-          "Flower Park West Gate → Wisteria restaurant Follow the illuminated route to the Flower Stage."
+          "Follow the illuminated route to the Flower Stage. Join the Wisteria line by 17:20 to allow 60–75 minutes for the queue and dinner before the drone show."
         ],
         "links": [
           {
@@ -4822,7 +4871,8 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "17:30",
+        "time": "17:20",
+        "progressTime": "17:30",
         "title": "Dinner at Wisteria",
         "mode": "Dinner",
         "status": "Planned",
@@ -4844,7 +4894,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "At Wisteria opposite the Flower Stage, choose Shimotsuke beef hamburg steak (¥2,420) or black-truffle omelet rice gratin (¥1,958). Still waiting at 17:50? Get Sano ramen at the Soup & Food Corner, ¥850. Park menu"
+          "At Wisteria opposite the Flower Stage, choose Shimotsuke beef hamburg steak (¥2,420) or black-truffle omelet rice gratin (¥1,958).",
+          "Still waiting at 17:50? Get Sano ramen at the Soup & Food Corner near the Main Gate, ¥850. Leave dinner by 18:35 for the drone viewing area."
         ],
         "links": [
           {
@@ -4927,7 +4978,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Train",
         "status": "Planned",
         "details": [
-          "Ashikaga Flower Park → Oyama P8 on the JR Ryōmō Line. At Oyama, check the board for the Utsunomiya train."
+          "Take the JR Ryōmō Line to Oyama platform 8. If crowds delay you, the next listed train leaves at 20:22. Check the board at Oyama for the next Utsunomiya train."
         ],
         "links": [
           {
@@ -5067,7 +5118,7 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "Dinner, drone show and early-return backup",
         "items": [
-          "17:30 — Wisteria, Flower Park Walk in opposite the Flower Stage for local Shimotsuke beef.",
+          "17:20 — Join the line at Wisteria opposite the Flower Stage for local Shimotsuke beef.",
           "Dinner backup — Soup & Food Corner. Inside the Main Gate, on the right as you enter. Check service on arrival and allow time to find a viewing spot by 18:50. If leaving before the show, take 19:18 → Oyama 19:53 and 20:10 → Utsunomiya 20:36. Menu Drone show",
           "Wisteria. The park restaurant takes evening walk-ins. Allow 60–75 minutes from joining the line to finishing dinner. Head for the station by 18:50 if taking the first train. Wisteria on Tabelog",
           "19:00 · Ashikaga Flower Park drone show. Dec 26 is the first night of the revised program. Watch for the giant wisteria and flower blossoms formed by 600 drones. The park may change the time or cancel for weather. Park program",
