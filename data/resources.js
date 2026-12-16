@@ -268,7 +268,7 @@ window.tripResources = [
       {
         "title": "Dec 17 · Nihombashi",
         "items": [
-          "Esthe Pro Labo collagen tea, 10 bags ¥2,160. Takashimaya New Building 5F. Ask “コラーゲンティーはありますか？” An extra box is optional.",
+          "Esthe Pro Labo collagen tea, 10 bags ¥2,160. Takashimaya New Building 5F. Ask “コラーゲン フェイシャル ハーブティー グランプロは ありますか？” An extra box is optional.",
           "Sealed Japanese Pokémon booster at Pokémon Center Tokyo DX, about ¥180–¥360. Try Hareruya2 Tower in Akihabara on Dec 27 as a backup.",
           "Optional Mary’s Fancy Chocolate, 12 pieces ¥702 or 20 pieces ¥1,296, at Takashimaya Main B1. Dec 27 backup is Matsuzakaya Ueno 1F. Morozoff cookies are ¥648 for six."
         ],

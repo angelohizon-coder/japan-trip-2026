@@ -184,7 +184,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Check out and leave your bags until the afternoon",
-            "phrase": "チェックアウトを おねがいします。午後まで、にもつを あずかって いただけますか？",
+            "phrase": "チェックアウトを おねがいします。\n今日の 午後まで、にもつを あずかって いただけますか？",
             "meaning": "I’d like to check out. Could you hold my luggage until this afternoon?"
           }
         ],
@@ -224,7 +224,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Paper ticket to Kitakata",
-            "phrase": "きたかたまでの かたみちきっぷを、大人一人分 おねがいします。",
+            "phrase": "きたかたまで、かたみちの きっぷを 大人 1まい おねがいします。",
             "meaning": "One adult one-way ticket to Kitakata, please."
           }
         ],
@@ -306,7 +306,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Bannai Shokudō · chashu ramen",
-            "phrase": "チャーシューメンを 一つ おねがいします。",
+            "phrase": "肉そばを 一つ おねがいします。",
             "meaning": "One bowl of chashu ramen, please."
           }
         ],
@@ -337,7 +337,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Kura no Sato adult admission",
-            "phrase": "大人一人分の にゅうかんけんを おねがいします。",
+            "phrase": "入場けんを 大人 1まい おねがいします。",
             "meaning": "One adult admission ticket, please."
           }
         ],
@@ -377,7 +377,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Hasegawa woodblock print exhibition admission",
-            "phrase": "はせがわ ゆういちの はんがてんを 見たいです。大人一人分の けんを おねがいします。",
+            "phrase": "はせがわ ゆういちの はんがてんを 見たいです。\n大人 1まい おねがいします。",
             "meaning": "I’d like to see the Yūichi Hasegawa woodblock print exhibition. One adult ticket, please."
           }
         ],
@@ -562,7 +562,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Renga Coffee · seated break",
-            "phrase": "一人です。あいている せきは ありますか？\nおすすめの 飲み物は 何ですか？",
+            "phrase": "一人ですが、あいている せきは ありますか？\nおすすめの 飲み物は 何ですか？",
             "meaning": "Just one person. Is a seat available? What drink do you recommend?"
           }
         ],
@@ -593,7 +593,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Paper ticket back to Aizu-Wakamatsu",
-            "phrase": "あいづわかまつまでの かたみちきっぷを、大人一人分 おねがいします。",
+            "phrase": "あいづわかまつまで、かたみちの きっぷを 大人 1まい おねがいします。",
             "meaning": "One adult one-way ticket to Aizu-Wakamatsu, please."
           }
         ],
@@ -666,8 +666,8 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Dec 23 local through-ticket to Utsunomiya via Kōriyama",
-            "phrase": "明日、12月23日の きっぷを おねがいします。こおりやまけいゆで うつのみやまで、かたみち いちまいです。ざいらいせんだけで 行きます。",
-            "meaning": "One one-way ticket to Utsunomiya via Kōriyama for tomorrow, Dec 23, please. I’m taking conventional rail only."
+            "phrase": "明日、12月23日に こおりやまを 通って、うつのみやまで ざいらいせんだけで 行きます。\nかたみちの きっぷを 今日 1まい 買えますか？",
+            "meaning": "I’m going to Utsunomiya via Kōriyama tomorrow, Dec 23, using only conventional trains. Can I buy one one-way ticket today?"
           }
         ],
         "details": [
@@ -708,8 +708,8 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Check in to the hotel",
-            "phrase": "チェックインを おねがいします。よやくの かくにんがめんを お見せします。",
-            "meaning": "I’d like to check in. I’ll show you my reservation confirmation."
+            "phrase": "チェックインを おねがいします。\nこちらが よやくの かくにんがめんです。",
+            "meaning": "I’d like to check in. Here’s my reservation confirmation."
           },
           {
             "label": "Confirm breakfast and checkout times",
@@ -718,8 +718,8 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Ask when the Noh-stage projection starts",
-            "phrase": "のうぶたいの 上映は 何時からですか？",
-            "meaning": "What time does the Noh-stage projection start?"
+            "phrase": "今夜、のうぶたいで 上映は ありますか？\n何時からですか？",
+            "meaning": "Is there a projection on the Noh stage tonight? What time does it start?"
           }
         ],
         "details": [
@@ -778,8 +778,8 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Barley tea and soft-serve",
-            "phrase": "むぎ茶と ソフトクリームを おねがいします。",
-            "meaning": "Barley tea and soft-serve, please."
+            "phrase": "むぎ茶と ソフトクリームは どこで もらえますか？",
+            "meaning": "Where can I get the barley tea and soft-serve?"
           }
         ],
         "details": [
@@ -820,8 +820,8 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Optional add-on · Aizu jidori chicken",
-            "phrase": "あいづじどりの ほおばやきを ついかで おねがいします。",
-            "meaning": "I'd like to add Aizu jidori chicken grilled on a magnolia leaf, please."
+            "phrase": "あいづじどりの ほおばやきを ついかできますか？",
+            "meaning": "Could I add the Aizu jidori chicken grilled on a magnolia leaf?"
           },
           {
             "label": "Confirm your dinner sitting",
@@ -1302,7 +1302,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Find the fresh mochi and Aizu imoni",
-            "phrase": "つきたての おもちと、あいづの「いもに」は どこですか？",
+            "phrase": "つきたての おもちと、あいづの「いもに」は どこに ありますか？",
             "meaning": "Where can I find the fresh mochi and Aizu imoni stew?"
           }
         ],
@@ -1415,12 +1415,12 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Local through-ticket to Utsunomiya via Kōriyama",
-            "phrase": "こおりやまけいゆで、うつのみやまでの かたみちじょうしゃけんを いちまい おねがいします。ざいらいせんだけで 行きます。",
+            "phrase": "こおりやまを 通って、うつのみやまで ざいらいせんだけで 行きます。\nかたみちの きっぷを 1まい おねがいします。",
             "meaning": "One one-way ticket to Utsunomiya via Kōriyama, please. I’m taking conventional rail only."
           },
           {
             "label": "Ask the shop for a bento to take with you",
-            "phrase": "おすすめの おべんとうは どれですか？ 一つ おねがいします。",
+            "phrase": "おすすめの おべんとうは どれですか？\nでは、それを 一つ おねがいします。",
             "meaning": "Which bento do you recommend? I’ll take one, please."
           }
         ],
@@ -1602,8 +1602,8 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Check in to the hotel",
-            "phrase": "チェックインを おねがいします。よやくの かくにんがめんを お見せします。",
-            "meaning": "I’d like to check in. I’ll show you my reservation confirmation."
+            "phrase": "チェックインを おねがいします。\nこちらが よやくの かくにんがめんです。",
+            "meaning": "I’d like to check in. Here’s my reservation confirmation."
           },
           {
             "label": "Ask to have your luggage held",
@@ -1634,7 +1634,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Ask for a Wakayama Farm bus and entry pass dated Dec 26",
-            "phrase": "わかやまのうじょうの バスと にゅうえんが セットになった きっぷを、12月26日の分で、いちまい おねがいします。今日 買えますか？",
+            "phrase": "わかやまのうじょうの バスと 入場けんの セットは、12月26日の分を 今日 買えますか？\n大人 一人分です。",
             "meaning": "Could I buy one Wakayama Farm bus and admission pass today for Dec 26?"
           }
         ],
@@ -1706,7 +1706,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Tully’s · today's hot coffee, Short",
-            "phrase": "本日の コーヒーを ショートで おねがいします。",
+            "phrase": "本日の コーヒーを、ホットの ショートサイズで 一つ おねがいします。",
             "meaning": "A Short hot coffee of the day, please."
           },
           {
@@ -1805,7 +1805,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Ask about the wait for one",
-            "phrase": "一人ですが、どのくらい 待ちますか？",
+            "phrase": "一人ですが、待ち時間は どのくらいですか？",
             "meaning": "I'm dining alone. How long is the wait?"
           },
           {
@@ -2359,7 +2359,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Taiyū-in adult admission",
-            "phrase": "たいゆういんだけの はいかんけんを、大人一人分 おねがいします。",
+            "phrase": "たいゆういんだけの はいかんけんを、大人 1まい おねがいします。",
             "meaning": "One adult admission ticket for Taiyū-in only, please."
           }
         ],
@@ -2416,7 +2416,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Tōshōgū adult admission at the shrine",
-            "phrase": "大人一人分の はいかんけんを おねがいします。",
+            "phrase": "はいかんけんを 大人 1まい おねがいします。",
             "meaning": "One adult shrine admission ticket, please."
           },
           {
@@ -2528,7 +2528,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Tobu-Nikkō backup · inari sushi or a bento",
-            "phrase": "いなりずしか おべんとうは ありますか？",
+            "phrase": "いなりずしや おべんとうは ありますか？",
             "meaning": "Do you have inari sushi or a bento?"
           }
         ],
@@ -2581,8 +2581,8 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Paper base fare to Kinugawa-Onsen",
-            "phrase": "きぬがわおんせんまでの じょうしゃけんを いちまい おねがいします。エスエルの ざせきけんは 持っています。",
-            "meaning": "One base-fare ticket to Kinugawa-Onsen, please. I already have the steam-train seat ticket."
+            "phrase": "エスエルの ざせきしていけんは 持っています。\nきぬがわおんせんまでの じょうしゃけんだけ、1まい おねがいします。",
+            "meaning": "I already have my steam train seat reservation. Just one base-fare ticket to Kinugawa-Onsen, please."
           }
         ],
         "details": [
@@ -2809,8 +2809,8 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Kirasse Honten backup · gyoza",
-            "phrase": "ぎょうざを おねがいします。",
-            "meaning": "Gyoza, please."
+            "phrase": "ぎょうざを 一人前 おねがいします。",
+            "meaning": "One serving of gyoza, please."
           }
         ],
         "details": [
@@ -3450,7 +3450,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Ask about the path to Sesshō-seki",
-            "phrase": "せっしょうせきまでの 道は、今日 通れますか？ こおっていますか？",
+            "phrase": "せっしょうせきまでの 道は 今日 通れますか？\n道は こおっていますか？",
             "meaning": "Is the path to Sesshō-seki open today? Is it icy?"
           }
         ],
@@ -3537,7 +3537,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Shika no Yu adult bath admission",
-            "phrase": "大人一人分の にゅうよくけんを おねがいします。",
+            "phrase": "にゅうよくけんを 大人 1まい おねがいします。",
             "meaning": "One adult bath ticket, please."
           }
         ],
@@ -3600,7 +3600,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Jinya · ginger pork set",
-            "phrase": "ぶたの しょうがやきていしょくを おねがいします。",
+            "phrase": "ぶたの しょうがやき ていしょくを おねがいします。",
             "meaning": "The ginger pork set, please."
           },
           {
@@ -3835,7 +3835,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Check in for the 17:45 reservation",
-            "phrase": "午後5時45分の よやくです。一人です。",
+            "phrase": "午後5時45分に 一人で よやくしています。",
             "meaning": "I have a 17:45 reservation for one."
           }
         ],
@@ -4360,7 +4360,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Ask the Wakayama Farm bus fare if paying separately",
-            "phrase": "わかやまのうじょうまで、大人一人 いくらですか？",
+            "phrase": "わかやまのうじょうまでの バス代は、大人 一人 いくらですか？",
             "meaning": "How much is the bus fare to Wakayama Farm for one adult?"
           }
         ],
@@ -4398,7 +4398,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Wakayama Farm adult admission if paying separately",
-            "phrase": "大人一人分の にゅうえんけんを おねがいします。",
+            "phrase": "入場けんを 大人 1まい おねがいします。",
             "meaning": "One adult farm admission ticket, please."
           }
         ],
@@ -4439,7 +4439,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Matcha in a bamboo cup",
-            "phrase": "たけの うつわの まっちゃを おねがいします。",
+            "phrase": "まっちゃを たけの うつわで おねがいします。",
             "meaning": "Matcha in a bamboo cup, please."
           }
         ],
@@ -4605,8 +4605,8 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Dainichi Chaya backup · potato yakisoba and onion shumai",
-            "phrase": "じゃがいも入りの やきそばと、たまねぎしゅうまいを おねがいします。",
-            "meaning": "Potato yakisoba and onion shumai, please."
+            "phrase": "ポテト入りの やきそばと、あしかがシュウマイを おねがいします。",
+            "meaning": "Potato yakisoba and Ashikaga onion shumai, please."
           }
         ],
         "details": [
@@ -4655,8 +4655,8 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Dainichi Chaya · potato yakisoba and onion shumai",
-            "phrase": "じゃがいも入りの やきそばと、たまねぎしゅうまいを おねがいします。",
-            "meaning": "Potato yakisoba and onion shumai, please."
+            "phrase": "ポテト入りの やきそばと、あしかがシュウマイを おねがいします。",
+            "meaning": "Potato yakisoba and Ashikaga onion shumai, please."
           }
         ],
         "details": [
@@ -4708,7 +4708,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Ashikaga Gakkō adult admission",
-            "phrase": "大人一人分の にゅうじょうけんを おねがいします。",
+            "phrase": "入場けんを 大人 1まい おねがいします。",
             "meaning": "One adult entry ticket, please."
           }
         ],
@@ -4788,7 +4788,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Ashikaga Flower Park evening admission",
-            "phrase": "大人一人分の 夜の にゅうえんけんを おねがいします。",
+            "phrase": "夜の にゅうえんけんを 大人 1まい おねがいします。",
             "meaning": "One adult evening admission ticket, please."
           }
         ],
@@ -4829,12 +4829,12 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Wisteria · Shimotsuke beef hamburg steak",
-            "phrase": "しもつけぎゅうの ハンバーグを おねがいします。",
-            "meaning": "The Shimotsuke beef hamburg steak, please."
+            "phrase": "しもつけぎゅうの ハンバーグを、トリュフソースで おねがいします。",
+            "meaning": "The Shimotsuke beef hamburg steak with truffle sauce, please."
           },
           {
             "label": "Wisteria · black-truffle omelet rice gratin",
-            "phrase": "黒トリュフの オムライスグラタンを おねがいします。",
+            "phrase": "黒トリュフの オムドリアを おねがいします。",
             "meaning": "The black-truffle omelet rice gratin, please."
           },
           {

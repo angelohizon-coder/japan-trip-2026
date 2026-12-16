@@ -155,7 +155,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Leave bags before check-in",
-            "phrase": "チェックインの 前に、にもつを あずかって いただけますか。",
+            "phrase": "チェックインまで、にもつを あずかって いただけますか？",
             "meaning": "Could you hold my luggage before check-in?"
           }
         ],
@@ -243,7 +243,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Yamachō backup · Rolled omelette skewer",
-            "phrase": "たまごやきの くしを 1本 おねがいします。",
+            "phrase": "くしに さした たまごやきを 1本 おねがいします。",
             "meaning": "One rolled omelette skewer, please."
           },
           {
@@ -356,12 +356,12 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "MG 1/100 Sazabi Ver.Ka",
-            "phrase": "エムジーの 100分の1、サザビー バージョンカトキは ありますか。",
+            "phrase": "エムジーの 100分の1の サザビー、バージョンカトキは ありますか？",
             "meaning": "Do you have the MG 1/100 Sazabi Ver.Ka?"
           },
           {
             "label": "Optional HG 1/144 Aerial Rebuild",
-            "phrase": "エイチジーの 144分の1、ガンダムエアリアル かいしゅうがたは ありますか。",
+            "phrase": "エイチジーの 144分の1の ガンダムエアリアル かいしゅうがたは ありますか？",
             "meaning": "Do you have the HG 1/144 Gundam Aerial Rebuild?"
           }
         ],
@@ -403,18 +403,18 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Kaiyodo Danbo Mini NR034",
-            "phrase": "ダンボー・ミニの エヌアール034は ありますか。",
+            "phrase": "リボルテックの ダンボーミニ、エヌアール034は ありますか？",
             "meaning": "Do you have the Danbo Mini NR034?"
           },
           {
             "label": "Spider-Man No Way Home BE@RBRICK",
-            "phrase": "スパイダーマン ノー・ウェイ・ホームの ベアブリックは ありますか。",
-            "meaning": "Do you have the Spider-Man: No Way Home BE@RBRICK?"
+            "phrase": "「スパイダーマン ノー・ウェイ・ホーム」の ベアブリック チェイスは ありますか？",
+            "meaning": "Do you have the Spider-Man: No Way Home BE@RBRICK CHASE?"
           },
           {
             "label": "Card Labo Meowth Art Rare singles",
-            "phrase": "エム6エーの ニャースの アートレアを さがしています。115と117と120は ばら売りで ありますか。",
-            "meaning": "I'm looking for the M6a Meowth Art Rares. Do you have 115/103, 117/103, and 120/103 as singles?"
+            "phrase": "エムろくエーの ニャースの アートレアを さがしています。\n115ばんの アローラニャース、117ばんの ガラルニャース、120ばんの ニャースは、シングルで 買えますか？",
+            "meaning": "Do you have these M6a Art Rares as singles? Alolan Meowth 115/103, Galarian Meowth 117/103 and Meowth 120/103."
           }
         ],
         "details": [
@@ -470,17 +470,17 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Motomura 130 g beef-cutlet set",
-            "phrase": "130グラムの 牛カツの ていしょくを おねがいします。",
+            "phrase": "130グラムの 牛カツていしょくを おねがいします。",
             "meaning": "The 130-gram beef-cutlet set, please."
           },
           {
             "label": "Ask for one seat",
-            "phrase": "一人です。せきは ありますか。",
+            "phrase": "一人です。あいている せきは ありますか？",
             "meaning": "Just one person. Is there a seat available?"
           },
           {
             "label": "Mansei backup · Pork-cutlet sandwich",
-            "phrase": "万かつサンドを 一つ、お持ち帰りで おねがいします。",
+            "phrase": "まんかつサンドを 一つ、持ち帰りで おねがいします。",
             "meaning": "One Man-katsu pork-cutlet sandwich to take away, please."
           },
           {
@@ -531,12 +531,12 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "BOOKOFF backup · The three used volume ones",
-            "phrase": "「ルリドラゴン」「ふらいんぐうぃっち」「そうそうのフリーレン」の 中古の1かんは、それぞれ ありますか。",
+            "phrase": "「ルリドラゴン」「ふらいんぐうぃっち」「そうそうのフリーレン」の 1かんを さがしています。\nそれぞれ 中古は ありますか？",
             "meaning": "Do you have used copies of volume 1 of RuriDragon, Flying Witch and Frieren?"
           },
           {
             "label": "Hareruya2 backup · Japanese Pokémon booster",
-            "phrase": "日本語の ポケモンカードで、まだ 開けていない パックは ありますか。",
+            "phrase": "ポケモンカードの みかいふうの かくちょうパックは ありますか？\n日本語ばんを さがしています。",
             "meaning": "Do you have a sealed Japanese Pokémon booster pack?"
           }
         ],
@@ -599,8 +599,8 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Ask to sit in",
-            "phrase": "一人です。お店の 中で おねがいします。",
-            "meaning": "Just one person. For here, please."
+            "phrase": "一人です。ここで 飲んでも いいですか？",
+            "meaning": "Just one person. May I drink my coffee here?"
           }
         ],
         "details": [
@@ -645,17 +645,17 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Ito En 100% matcha, 30 g",
-            "phrase": "いとうえんの まっちゃ100パーセント、30グラムは ありますか。",
-            "meaning": "Do you have the 30-gram Ito En 100% matcha?"
+            "phrase": "いとうえんの「お〜いお茶」の まっちゃは ありますか？\nまっちゃ100パーセントの 30グラム入りを さがしています。",
+            "meaning": "Do you have the 30 g pack of Ito En Oi Ocha 100% matcha?"
           },
           {
             "label": "Uji hojicha KitKat 10-pack",
-            "phrase": "うじ ほうじ茶の キットカット、10こ入りは ありますか。",
+            "phrase": "うじほうじ茶の キットカットで、10まい入りは ありますか？",
             "meaning": "Do you have the 10-pack of Uji hojicha KitKats?"
           },
           {
             "label": "Find the furikake",
-            "phrase": "ふりかけは どこですか。",
+            "phrase": "ふりかけは どこですか？",
             "meaning": "Where is the furikake seasoning?"
           }
         ],
@@ -694,27 +694,27 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "&honey Melty styling stick 4.0",
-            "phrase": "アンドハニー メルティの スタイリングスティック 4.0は ありますか。",
-            "meaning": "Do you have the &honey Melty styling stick 4.0?"
+            "phrase": "アンドハニー メルティの マトメイクスティック、スーパーホールド 4.0は ありますか？",
+            "meaning": "Do you have the &honey Melty Matomake styling stick, Super Hold 4.0?"
           },
           {
             "label": "Find Rohto eye drops",
-            "phrase": "ロートの 目ぐすりは どこですか。",
+            "phrase": "ロートの 目ぐすりは どこですか？",
             "meaning": "Where are the Rohto eye drops?"
           },
           {
             "label": "Bioré UV Aqua Rich Watery Gel, 70 mL",
-            "phrase": "ビオレ ユーブイ アクアリッチの ウォータリージェル、70ミリリットルは ありますか。",
+            "phrase": "ビオレ ユーブイ アクアリッチの ウォータリージェルで、70ミリリットル入りは ありますか？",
             "meaning": "Do you have the 70 mL Bioré UV Aqua Rich Watery Gel?"
           },
           {
             "label": "Acnes 25 Medical Mist b, 100 mL",
-            "phrase": "アクネス25 メディカルミスト ビー、100ミリリットルは ありますか。",
+            "phrase": "アクネス25の メディカルミスト ビーで、100ミリリットル入りは ありますか？",
             "meaning": "Do you have the 100 mL Acnes 25 Medical Mist b?"
           },
           {
             "label": "Melano CC serum, 20 mL",
-            "phrase": "メラノ シーシーの びようえき、20ミリリットルは ありますか。",
+            "phrase": "メラノ シーシーの びようえきで、20ミリリットル入りは ありますか？",
             "meaning": "Do you have the 20 mL Melano CC serum?"
           },
           {
@@ -785,22 +785,22 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Onitsuka Tiger MEXICO 66, yellow and black",
-            "phrase": "オニツカタイガーの メキシコ66で、きいろと 黒の くつは ありますか。はいてみても いいですか。",
+            "phrase": "オニツカタイガーの メキシコ66で、きいろと 黒の ものは ありますか？\nはいてみても いいですか？",
             "meaning": "Do you have the yellow-and-black Onitsuka Tiger MEXICO 66? May I try on a pair?"
           },
           {
             "label": "Mary’s Fancy Chocolate 12- or 20-piece box",
-            "phrase": "メリーの ファンシーチョコレートで、12こ入りか 20こ入りは ありますか。",
+            "phrase": "メリーの ファンシーチョコレートで、12こ入りか 20こ入りは ありますか？",
             "meaning": "Do you have a 12- or 20-piece box of Mary’s Fancy Chocolate?"
           },
           {
             "label": "Find the Hokkaido food fair",
-            "phrase": "北海道の ぶっさんてんは どこですか。",
+            "phrase": "北海道の ぶっさんてんは どこですか？",
             "meaning": "Where is the Hokkaido food fair?"
           },
           {
             "label": "Find the tax-free counter",
-            "phrase": "めんぜいの てつづきは どこで できますか。",
+            "phrase": "めんぜいの てつづきは どこで できますか？",
             "meaning": "Where can I complete the tax-free procedure?"
           }
         ],
@@ -923,7 +923,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Torikizoku option · Counter seat and yakitori",
-            "phrase": "一人です。カウンターの せきは ありますか。とりももと ねぎの やきとりを、タレで おねがいします。",
+            "phrase": "一人です。カウンターの せきは あいていますか？\nももきぞくやきを、たれで おねがいします。",
             "meaning": "Just one person. Is there a counter seat? Chicken thigh and leek skewers with tare sauce, please."
           }
         ],
@@ -954,7 +954,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Find bread and bottled coffee",
-            "phrase": "パンと ボトルの コーヒーは どこですか。",
+            "phrase": "パンと ペットボトルの コーヒーは どこに ありますか？",
             "meaning": "Where are the bread and bottled coffee?"
           }
         ],
@@ -1256,7 +1256,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Check out and leave your bags",
-            "phrase": "チェックアウトを おねがいします。午後まで にもつを あずかって いただけますか。",
+            "phrase": "チェックアウトを おねがいします。\n午後まで にもつを あずかって いただけますか？",
             "meaning": "I'd like to check out. Could you hold my luggage until the afternoon?"
           }
         ],
@@ -1337,7 +1337,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Find the 11:30 dolphin show",
-            "phrase": "11時30分の イルカショーは どこで 見られますか。",
+            "phrase": "11時30分の イルカショーは どこで 見られますか？",
             "meaning": "Where can I see the 11:30 dolphin show?"
           }
         ],
@@ -1397,12 +1397,12 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Vermicular curry bun to take away",
-            "phrase": "カレーパンを 一つ、お持ち帰りで おねがいします。",
+            "phrase": "カレーパンを 一つ、持ち帰りで おねがいします。",
             "meaning": "One curry bun to take away, please."
           },
           {
             "label": "Seijo Ishii backup · Find the bento",
-            "phrase": "おべんとうは どこですか。",
+            "phrase": "おべんとうは どこですか？",
             "meaning": "Where are the bento boxes?"
           },
           {
@@ -1508,12 +1508,12 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Check for cinnamon-sugar churros",
-            "phrase": "シナモンシュガーの チュロスは ありますか？ あれば 一つ おねがいします。",
+            "phrase": "シナモンシュガーの チュロスは ありますか？\nあれば 一つ おねがいします。",
             "meaning": "Do you have cinnamon-sugar churros? If so, one please."
           },
           {
             "label": "Ask about the lounge",
-            "phrase": "一人です。ラウンジを 使いたいです。料金は いくらですか。",
+            "phrase": "一人です。ラウンジを 使いたいのですが、料金は いくらですか？",
             "meaning": "Just one person. I'd like to use the lounge. How much is the charge?"
           }
         ],
@@ -1674,17 +1674,17 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Tonkatsu Aoki pork-loin set",
-            "phrase": "ロースカツの ていしょくを おねがいします。",
+            "phrase": "ロースカツていしょくを おねがいします。",
             "meaning": "The pork-loin cutlet set, please."
           },
           {
             "label": "Ask for one counter seat",
-            "phrase": "一人です。カウンターの せきは ありますか。",
+            "phrase": "一人です。カウンターの せきは あいていますか？",
             "meaning": "Just one person. Is there a counter seat available?"
           },
           {
             "label": "Tenya backup · Tempura rice bowl to take away",
-            "phrase": "天どんを 一つ、お持ち帰りで おねがいします。",
+            "phrase": "天どんを 一つ、持ち帰りで おねがいします。",
             "meaning": "One tempura rice bowl to take away, please."
           }
         ],
@@ -1730,7 +1730,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Check the train stops at Tenkūbashi",
-            "phrase": "この 電車は、てんくうばしに 止まりますか。",
+            "phrase": "この 電車は てんくうばしに 止まりますか？",
             "meaning": "Does this train stop at Tenkūbashi?"
           }
         ],
@@ -1855,7 +1855,7 @@ window.tripDays = (window.tripDays || []).concat([
           },
           {
             "label": "Confirm the towel",
-            "phrase": "タオルは ついていますか。",
+            "phrase": "タオルは ついていますか？",
             "meaning": "Is a towel included?"
           }
         ],
@@ -1882,8 +1882,8 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Find the customs verification kiosk",
-            "phrase": "めんぜいで 買った 物が あります。ぜいかんの かくにんは どこで できますか。",
-            "meaning": "I bought tax-free items. Where can I complete customs verification?"
+            "phrase": "すみません。めんぜいの てつづきで、ぜいかんの かくにんを うけたいです。\nキオスクたんまつは どこですか？",
+            "meaning": "Excuse me, where is the kiosk for customs verification of my tax-free purchases?"
           }
         ],
         "details": [
@@ -1905,7 +1905,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Find the change machine",
-            "phrase": "りょうがえの きかいは どこですか。",
+            "phrase": "すみません。りょうがえきは どこですか？",
             "meaning": "Where is the change machine?"
           }
         ],
@@ -2313,7 +2313,7 @@ window.tripDays = (window.tripDays || []).concat([
         "orders": [
           {
             "label": "Find the gate for PR423",
-            "phrase": "ピーアール423びんの とうじょう口は どこですか。",
+            "phrase": "ピーアール423びんの とうじょうぐちは どこですか？",
             "meaning": "Where is the boarding gate for flight PR423?"
           }
         ],
@@ -2513,17 +2513,17 @@ window.tripHaneda = [
     "orders": [
       {
         "label": "Tonkatsu Aoki pork-loin set",
-        "phrase": "ロースカツの ていしょくを おねがいします。",
+        "phrase": "ロースカツていしょくを おねがいします。",
         "meaning": "The pork-loin cutlet set, please."
       },
       {
         "label": "Ask for one counter seat",
-        "phrase": "一人です。カウンターの せきは ありますか。",
+        "phrase": "一人です。カウンターの せきは あいていますか？",
         "meaning": "Just one person. Is there a counter seat available?"
       },
       {
         "label": "Tenya backup · Tempura rice bowl to take away",
-        "phrase": "天どんを 一つ、お持ち帰りで おねがいします。",
+        "phrase": "天どんを 一つ、持ち帰りで おねがいします。",
         "meaning": "One tempura rice bowl to take away, please."
       }
     ],
@@ -2569,7 +2569,7 @@ window.tripHaneda = [
     "orders": [
       {
         "label": "Check the train stops at Tenkūbashi",
-        "phrase": "この 電車は、てんくうばしに 止まりますか。",
+        "phrase": "この 電車は てんくうばしに 止まりますか？",
         "meaning": "Does this train stop at Tenkūbashi?"
       }
     ],
@@ -2684,7 +2684,7 @@ window.tripHaneda = [
       },
       {
         "label": "Confirm the towel",
-        "phrase": "タオルは ついていますか。",
+        "phrase": "タオルは ついていますか？",
         "meaning": "Is a towel included?"
       }
     ],
@@ -2711,8 +2711,8 @@ window.tripHaneda = [
     "orders": [
       {
         "label": "Find the customs verification kiosk",
-        "phrase": "めんぜいで 買った 物が あります。ぜいかんの かくにんは どこで できますか。",
-        "meaning": "I bought tax-free items. Where can I complete customs verification?"
+        "phrase": "すみません。めんぜいの てつづきで、ぜいかんの かくにんを うけたいです。\nキオスクたんまつは どこですか？",
+        "meaning": "Excuse me, where is the kiosk for customs verification of my tax-free purchases?"
       }
     ],
     "details": [
@@ -2761,7 +2761,7 @@ window.tripHaneda = [
     "orders": [
       {
         "label": "Find the change machine",
-        "phrase": "りょうがえの きかいは どこですか。",
+        "phrase": "すみません。りょうがえきは どこですか？",
         "meaning": "Where is the change machine?"
       }
     ],
@@ -2917,7 +2917,7 @@ window.tripHaneda = [
     "orders": [
       {
         "label": "Find the gate for PR423",
-        "phrase": "ピーアール423びんの とうじょう口は どこですか。",
+        "phrase": "ピーアール423びんの とうじょうぐちは どこですか？",
         "meaning": "Where is the boarding gate for flight PR423?"
       }
     ],

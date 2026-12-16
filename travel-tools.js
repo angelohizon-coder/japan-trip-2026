@@ -110,24 +110,24 @@
       title: 'Directions to the Ekitabi Desk',
       activity: 'Aizu-Wakamatsu platform 2 to the Ekitabi Desk',
       action: 'Show staff the directions question',
-      phrase: 'すみません。\n2ばんせんから、駅たびデスクまで どうやって 行けば いいですか？\n12月20日に 使う おおうちじゅくの わりびききっぷを 買いたいです。',
-      meaning: 'Excuse me. How do I get from platform 2 to the Ekitabi Desk? I would like to buy the Ōuchi-juku discount pass for December 20.'
+      phrase: 'すみません。2ばんせんから 駅たびデスクへは どう 行けば いいですか？\n12月 はつかに 使う「おおうちじゅく きょうつう わりびききっぷ」を 買いたいです。',
+      meaning: 'Excuse me, how do I get from platform 2 to the Ekitabi Desk? I’d like to buy the Ōuchi-juku combined discount pass for December 20.'
     },
     20: {
       id: 'tadami-staff-dialog',
       title: 'Tadami Line tickets',
       activity: 'Buy Dec 21 Tadami Line tickets',
       action: 'Show ticket request in Japanese',
-      phrase: 'すみません。12月21日に 使う ただみせんの きっぷを おねがいします。\nあいづわかまつから あいづみやしたまでの かたみちを いちまい。\nあいづみやしたから あいづわかまつまでの かたみちも いちまい おねがいします。\n\nどちらも 12月21日に 使えますか？',
-      meaning: 'Excuse me. I’d like Tadami Line tickets for December 21. One one-way ticket from Aizu-Wakamatsu to Aizu-Miyashita, and one one-way ticket from Aizu-Miyashita to Aizu-Wakamatsu, please. Can I use both tickets on December 21?'
+      phrase: 'すみません。12月21日に ただみせんで あいづわかまつから あいづみやしたまで 行って、同じ日に 帰ります。\n行きと 帰りの かたみちきっぷを 紙で 1まいずつ、今日 買えますか？',
+      meaning: 'I’m taking the Tadami Line from Aizu-Wakamatsu to Aizu-Miyashita and back on December 21. Can I buy two one-way paper tickets today, one for each direction?'
     },
     24: {
       id: 'nikko-staff-dialog',
       title: 'Tobu-Nikkō steam train platform',
       activity: 'SL Taiju Futara 72 · Tobu-Nikkō → Kinugawa-Onsen',
       action: 'Show staff the platform question',
-      phrase: '13時03分発、きぬがわおんせん行きの 「エスエル たいじゅ ふたら72ごう」は、\nとうぶにっこう駅の 何ばんせんから 発車しますか？',
-      meaning: 'Which platform at Tobu-Nikkō does the 13:03 SL Taiju Futara 72 to Kinugawa-Onsen depart from?'
+      phrase: 'すみません。13時03分発の「エスエル たいじゅ ふたら72ごう」で きぬがわおんせんまで 行きます。\n何ばんせんから のれば いいですか？',
+      meaning: 'Excuse me, I’m taking the 13:03 SL Taiju Futara 72 to Kinugawa-Onsen. Which platform should I use?'
     }
   };
 
@@ -189,6 +189,10 @@
       const select = element('select', 'travel-option-select');
       select.id = `${card.id}-option`;
       label.htmlFor = select.id;
+      // Keep the native phone picker while letting the selected label wrap.
+      const picker = element('div', 'travel-option-picker');
+      const selection = element('span', 'travel-option-text', options[0].label);
+      selection.setAttribute('aria-hidden', 'true');
       for (const [index, option] of options.entries()) {
         const choice = element('option', '', option.label);
         choice.value = index;
@@ -196,22 +200,20 @@
       }
       select.addEventListener('change', () => {
         const selected = options[Number(select.value)];
+        selection.textContent = selected.label;
         phrase.textContent = selected.phrase;
         meaning.textContent = selected.meaning;
       });
-      dialog.append(label, select);
+      picker.append(selection, select);
+      dialog.append(label, picker);
     }
 
     const form = element('form', 'travel-staff-close');
     form.method = 'dialog';
     const close = element('button', 'travel-action', 'Close');
     close.type = 'submit';
-    if (card.orders) {
-      title.tabIndex = -1;
-      title.autofocus = true;
-    } else {
-      close.autofocus = true;
-    }
+    title.tabIndex = -1;
+    title.autofocus = true;
     form.append(close);
     dialog.append(phrase, meaning, form);
     document.body.append(dialog);
@@ -329,7 +331,10 @@
   const airportRoute = document.getElementById('haneda-route');
   if (airportRoute) addOrderTools(airportRoute, window.tripHaneda || []);
   travelPanel();
-  window.addEventListener('hashchange', travelPanel);
+  window.addEventListener('hashchange', () => {
+    document.querySelector('.travel-staff-dialog[open]')?.close();
+    travelPanel();
+  });
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) travelPanel();
   });

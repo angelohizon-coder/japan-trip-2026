@@ -102,6 +102,7 @@
   font-weight: 700;
   line-height: 1.6;
   line-break: strict;
+  word-break: keep-all;
   white-space: pre-line;
   overflow-wrap: anywhere;
 }
@@ -126,7 +127,7 @@
 }
 
 .travel-route-select,
-.travel-option-select {
+.travel-option-picker {
   width: 100%;
   max-width: 24rem;
   min-height: 48px;
@@ -135,6 +136,41 @@
   background: var(--white);
   color: var(--ink);
   padding: 7px 9px;
+  cursor: pointer;
+}
+
+.travel-option-picker {
+  position: relative;
+  padding-right: 34px;
+  display: flex;
+  align-items: center;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.travel-option-picker::after {
+  content: '';
+  position: absolute;
+  right: 14px;
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+  pointer-events: none;
+}
+
+.travel-option-picker:focus-within {
+  outline: 3px solid #a34b31;
+  outline-offset: 4px;
+}
+
+.travel-option-select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
   cursor: pointer;
 }
 
