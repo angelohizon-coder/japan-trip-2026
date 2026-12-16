@@ -131,7 +131,11 @@ function addGallery(panel, photos) {
 function activityKey(event, day) {
   const nextDay = day === 28 && /^≈?00:\d{2}/.test(event.time) && days.find(entry => entry.day === 29)?.timeline.some(item =>
     item.time === event.time && item.title === event.title);
-  return JSON.stringify([event.progressDay ?? (nextDay ? 29 : day), event.progressTime || event.time, event.title]);
+  return JSON.stringify([event.progressDay ?? (nextDay ? 29 : day), event.progressTime || event.time, event.progressTitle || event.title]);
+}
+
+function itineraryStopNumber(event, index) {
+  return event.stopNumber ?? index + 1;
 }
 
 function readProgress() {
@@ -426,15 +430,16 @@ function eventList(timeline, id, activityDay, resume) {
   const isDayTimeline = id === `dec-${activityDay}`;
   const weather = window.tripWeatherTimeline?.(activityDay);
   const stops = timeline.map((event, index) => {
-    const stopId = `${id}-stop-${index + 1}`;
+    const number = itineraryStopNumber(event, index);
+    const stopId = `${id}-stop-${number}`;
     const card = element('li', 'event');
     card.id = stopId;
     card.tabIndex = -1;
-    return { event, index, key: activityKey(event, activityDay), stopId, card };
+    return { event, number, key: activityKey(event, activityDay), stopId, card };
   }).sort((first, second) => {
     // An added stop can be displayed earlier without changing the published links.
-    const firstPosition = first.event.afterStop ?? (first.index + 1);
-    const secondPosition = second.event.afterStop ?? (second.index + 1);
+    const firstPosition = first.event.afterStop ?? first.number;
+    const secondPosition = second.event.afterStop ?? second.number;
     return firstPosition - secondPosition;
   });
   const stopsByKey = new Map(stops.map(stop => [stop.key, stop]));
@@ -476,12 +481,12 @@ function eventList(timeline, id, activityDay, resume) {
     update();
   }
 
-  for (const { event, index, key, card } of stops) {
+  for (const { event, number, key, card } of stops) {
     const meta = element('div', 'event-meta');
     meta.append(element('span', 'event-time', event.time));
     if (event.mode) meta.append(element('span', 'event-mode', event.mode));
     if (event.status) meta.append(statusBadge(event.status));
-    const priority = isDayTimeline ? priorityStops.get(index + 1) : undefined;
+    const priority = isDayTimeline ? priorityStops.get(number) : undefined;
     if (priority) {
       card.classList.add('event-priority');
       meta.append(statusBadge(priority.type.startsWith('If ') ? priority.type : 'Must do'));
@@ -617,7 +622,7 @@ function dailyPriorities(day, id) {
   section.setAttribute('aria-labelledby', title.id);
   const list = element('ul', 'daily-priority-list');
   for (const priority of priorities) {
-    const event = day.timeline[priority.stop - 1];
+    const event = day.timeline.find((item, index) => itineraryStopNumber(item, index) === priority.stop);
     if (!event) continue;
     const row = element('li');
     const link = glanceStopLink(id, priority.stop, 'daily-priority-link');
@@ -749,7 +754,9 @@ function setDate(day) {
 function applyHash() {
   if (tripMenu.open) tripMenu.close();
   if (stopList.open) stopList.close();
-  const hash = window.location.hash.slice(1);
+  const requested = window.location.hash.slice(1);
+  const hash = window.tripStopRedirects?.get(requested) || requested;
+  if (hash !== requested) history.replaceState(history.state, '', `#${hash}`);
   const match = /^dec-(\d{2})(?:-|$)/.exec(hash);
   const day = match ? Number(match[1]) : null;
   if (dateAnchors.has(day)) {

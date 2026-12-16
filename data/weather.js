@@ -135,7 +135,7 @@ window.tripWeather = {
     '070000': {
       name: 'Aizu',
       temperatureLocation: 'Aizu-Wakamatsu',
-      issued: '2026-12-16T11:00:00+09:00',
+      issued: '2026-12-16T17:00:00+09:00',
       days: {
         '2026-12-19': { min: 2, max: 7, condition: 'Cloudy with occasional rain or snow', probability: 60 },
         '2026-12-20': { min: 0, max: 3, condition: 'Cloudy with brief snow', probability: 50 },
@@ -158,8 +158,8 @@ window.tripWeather = {
     18: ['yokohama'],
     19: ['aizu'],
     20: ['ouchiJuku', 'aizu'],
-    21: ['tadami', 'aizu'],
-    22: ['kitakata', 'higashiyama'],
+    21: ['aizu'],
+    22: ['aizu', 'tadami', 'kitakata', 'higashiyama'],
     23: ['higashiyama', 'utsunomiya'],
     24: ['nikko', 'kinugawa'],
     25: ['nasu', 'utsunomiya'],
@@ -174,13 +174,10 @@ window.tripWeather = {
     18: [['00:00', 'tokyo'], ['09:38', null], ['10:25', 'yokohama'], ['20:15', null], ['21:04', 'tokyo']],
     19: [['00:00', 'tokyo'], ['08:07', null], ['11:21', 'aizu']],
     20: [['00:00', 'aizu'], ['09:02', null], ['10:50', 'ouchiJuku'], ['12:35', null], ['14:08', 'aizu']],
-    21: [
-      ['00:00', 'aizu'], ['06:08', null], ['07:29', 'tadami', 'Mishima area'],
-      ['08:15', 'tadami'], ['10:30', 'tadami', 'Mishima area'], ['12:57', null], ['14:15', 'aizu']
-    ],
+    21: [['00:00', 'aizu']],
     22: [
-      ['00:00', 'aizu'], ['08:14', null], ['08:30', 'kitakata'], ['13:52', null],
-      ['14:08', 'aizu'], ['15:00', null], ['15:35', 'higashiyama']
+      ['00:00', 'aizu'], ['06:08', null], ['07:29', 'tadami', 'Mishima area'],
+      ['09:15', null], ['10:32', 'aizu'], ['15:00', null], ['15:35', 'higashiyama']
     ],
     23: [
       ['00:00', 'higashiyama'], ['10:35', null], ['10:55', 'aizu'],

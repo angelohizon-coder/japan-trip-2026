@@ -255,7 +255,9 @@
       if (!start || /^(?:Flight|(?:Steam )?Train|Bus|Car)$/i.test(event.mode)) return null;
       const clock = start[1] + ':' + start[2];
       const tripDay = day === 28 && clock < '02:00' ? 29 : day;
-      const segment = timelineLocations[tripDay]?.findLast(([from]) => from <= clock);
+      const segment = event.weatherLocation
+        ? [clock, event.weatherLocation, event.weatherPlace]
+        : timelineLocations[tripDay]?.findLast(([from]) => from <= clock);
       if (!segment?.[1]) return null;
 
       const [, key, place] = segment;

@@ -2692,7 +2692,7 @@ window.tripDays = (window.tripDays || []).concat([
         },
         {
           "time": "16:40–16:55 JST",
-          "title": "Buy Dec 21 Tadami tickets",
+          "title": "Buy Dec 22 Tadami tickets",
           "detail": "Aizu-Wakamatsu JR counter. ¥1,820 for two one-way tickets.",
           "stop": 25
         },
@@ -2730,7 +2730,7 @@ window.tripDays = (window.tripDays || []).concat([
         },
         {
           "status": "Planned",
-          "title": "Dec 21 Tadami Line fares",
+          "title": "Dec 22 Tadami Line fares",
           "detail": "Ask for two dated one-way tickets, ¥910 each.",
           "stop": 25
         }
@@ -3251,14 +3251,14 @@ window.tripDays = (window.tripDays || []).concat([
       },
       {
         "time": "16:40–16:55 JST",
-        "title": "Buy Dec 21 Tadami Line tickets",
+        "title": "Buy Dec 22 Tadami Line tickets",
         "mode": "Errand",
         "status": "Planned",
         "details": [
           "After reaching the station area from Pâtisserie Ar., go to Midori-no-Madoguchi, just right of the JR gates. The ticket counter is open 07:00–19:00.",
-          "Ask for two dated one-way paper tickets for Monday, Dec 21, one each way between Aizu-Wakamatsu and Aizu-Miyashita. ¥910 each, ¥1,820 total. Both local trains are unreserved. Confirm that both tickets show Dec 21.",
-          "If you cannot get the outbound ticket today, use the Aizu-Wakamatsu ticket machine from 05:00 tomorrow. Carry cash. If you still need the return fare, take a numbered boarding slip at Aizu-Miyashita and pay at Aizu-Wakamatsu.",
-          "After tickets, pick up bread, bottled coffee and a lunch sandwich for tomorrow at Food Hall Pivot. Leave by 17:54 for Marumo."
+          "Ask for two dated one-way paper tickets for Tuesday, Dec 22, one each way between Aizu-Wakamatsu and Aizu-Miyashita. ¥910 each, ¥1,820 total. Both trains are unreserved. If you already bought Dec 21 tickets, show them at the counter and ask to change the date.",
+          "Confirm both tickets show Dec 22. If you still need the outbound ticket, use the Aizu-Wakamatsu ticket machine from 05:00 on Dec 22. For a missing return fare, take a numbered boarding slip and pay in Aizu-Wakamatsu. Carry cash.",
+          "Pick up bread and bottled coffee for Dec 21 at Food Hall Pivot. Leave by 17:54 for Marumo. The night before Tadami, pack a fresh snack or lunch."
         ],
         "links": [
           {
@@ -3272,8 +3272,13 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "JR advance-sale rules",
             "url": "https://www.jreast.co.jp/kippu/02.html"
+          },
+          {
+            "label": "Dec 22 Tadami departure",
+            "url": "#dec-22-stop-42"
           }
-        ]
+        ],
+        "progressTitle": "Buy Dec 21 Tadami Line tickets"
       },
       {
         "time": "≈17:54–17:59",
@@ -3331,7 +3336,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 3–6 min",
         "status": "Planned",
         "details": [
-          "Rest at Washington Hotel after dinner. Tomorrow starts at 04:55 and includes Ōmachi Central Park in the evening, so you can skip tonight’s loop."
+          "Rest at Washington Hotel after dinner. If reception confirmed the Monday laundry service, leave the clothes with the desk. The evening lights walk is optional."
         ],
         "links": [
           {
@@ -3399,7 +3404,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Personal",
         "status": "Planned",
         "details": [
-          "Shower and change into dry socks. If skipping the walk, start earlier. Pack tomorrow’s Tadami tickets, gloves, cash, spare socks and a snack or packed lunch."
+          "Shower and change into dry socks. Dec 21 stays in Aizu. Keep the Dec 22 Tadami tickets together and pack your warm layers and a fresh snack tomorrow."
         ],
         "links": [
           {
@@ -3416,12 +3421,21 @@ window.tripDays = (window.tripDays || []).concat([
         "afterStop": 28.5,
         "details": [
           "At reception, leave your clothes for Monday processing only if staff agreed to hold the bag overnight and confirm pickup after dinner on Dec 21. The hotel lists a 10:00 cutoff for same-day 18:00 completion on service days. There is no Sunday cleaning.",
-          "Agree the price and garment care first. Leave one dry set, spare socks and your warm layers out of the bag for Tadami. If Sunday handoff is unavailable, use the Smile Hotel backup and leave for the train at 05:45 as planned."
+          "Agree the price and garment care first. Keep a dry set and spare socks for Tuesday’s train ride. If Sunday handoff is unavailable, use the Smile Hotel backup."
         ],
         "links": [
-          { "label": "Washington Hotel cleaning hours", "url": "https://travel.rakuten.co.jp/HOTEL/651/CUSTOM/GW651241212171059.html" },
-          { "label": "Dec 21 evening collection", "url": "#dec-21-stop-31" },
-          { "label": "Smile Hotel backup", "url": "#dec-23-stop-18" }
+          {
+            "label": "Washington Hotel cleaning hours",
+            "url": "https://travel.rakuten.co.jp/HOTEL/651/CUSTOM/GW651241212171059.html"
+          },
+          {
+            "label": "Dec 21 evening collection",
+            "url": "#dec-21-stop-31"
+          },
+          {
+            "label": "Smile Hotel backup",
+            "url": "#dec-23-stop-18"
+          }
         ],
         "orders": [
           {
@@ -3528,11 +3542,11 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "title": "Buy Dec 21 Tadami Line tickets",
+        "title": "Buy Dec 22 Tadami Line tickets",
         "items": [
           "Planned · Use the Aizu-Wakamatsu JR ticket counter at 16:40–16:55 after the café. The counter is open 07:00–19:00.",
-          "Request two one-way tickets dated Dec 21, Aizu-Wakamatsu to Aizu-Miyashita and back. ¥910 each. Both trains are unreserved.",
-          "Conditional · If the counter cannot issue the outbound ticket, use the station ticket machine from 05:00 on Dec 21. For the return without a ticket, take a numbered boarding slip and pay on arrival in Aizu-Wakamatsu."
+          "Request two one-way tickets dated Dec 22, Aizu-Wakamatsu to Aizu-Miyashita and back. ¥910 each. Both trains are unreserved.",
+          "Conditional · If the counter cannot issue the outbound ticket, use the station ticket machine from 05:00 on Dec 22. For the return without a ticket, take a numbered boarding slip and pay on arrival in Aizu-Wakamatsu."
         ],
         "links": [
           {
@@ -3549,107 +3563,26 @@ window.tripDays = (window.tripDays || []).concat([
   },
   {
     "day": 21,
-    "title": "Tadami River Bridge and Aizu-Wakamatsu",
+    "title": "Aizu-Wakamatsu rain plan",
     "glance": {
       "route": [
         {
-          "time": "06:08–07:29",
-          "title": "Aizu-Wakamatsu → Aizu-Miyashita",
-          "detail": "JR Tadami 423D from platform 4. Cross the First Tadami River Bridge around 07:23. Check JR status for both directions before leaving."
-        },
-        {
-          "time": "09:15–10:32",
-          "title": "Early return to Aizu-Wakamatsu",
-          "detail": "Recommended train-only plan. Stay near Aizu-Miyashita Station for JR Tadami 426D. You’ll cross the bridge again."
-        },
-        {
-          "time": "08:10–08:15",
-          "title": "Optional viewpoint bus",
-          "detail": "Take the 08:10 bus only if conditions look good and you’re comfortable switching to a later return. At Mishima-juku, confirm a return seat before leaving the roadside station."
-        },
-        {
-          "time": "12:57–14:15",
-          "title": "Later Tadami return options",
-          "detail": "Take 12:57 after the 10:20 bus or if you miss 09:15. Take 16:03 only if needed. In Aizu at 17:24, go straight to dinner."
+          "time": "Morning · flexible",
+          "title": "Stay near Washington Hotel and JR Aizu-Wakamatsu",
+          "detail": "Choose a short indoor outing or a rest. The Tadami trip moves to Dec 22."
         }
       ],
       "timed": [
         {
-          "time": "06:08",
-          "title": "Tadami Line across the First Bridge",
-          "detail": "Aizu-Wakamatsu platform 4. Check both directions for disruptions.",
-          "stop": 3,
-          "related": [
-            {
-              "stop": 30,
-              "label": "Local backup if trains are disrupted"
-            }
-          ]
+          "time": "11:00 · optional",
+          "title": "Suehiro Kaeigura brewery tour",
+          "detail": "Go if the walk is comfortable.",
+          "status": "Optional",
+          "stop": 30
         },
         {
-          "time": "By 09:00",
-          "title": "Confirm a return bus if visiting the viewpoint",
-          "detail": "Reserve the ≈10:20 bus in person before climbing.",
-          "stop": 6,
-          "status": "Conditional"
-        },
-        {
-          "time": "≈09:01 & ≈09:20",
-          "title": "Tadami bridge crossings",
-          "detail": "Watch from viewpoint B if the steps are safe.",
-          "status": "Conditional",
-          "stop": 8
-        },
-        {
-          "time": "09:15",
-          "title": "Recommended train-only return",
-          "detail": "Stay near Aizu-Miyashita Station. Back in Aizu-Wakamatsu at 10:32.",
-          "stop": 29,
-          "related": [
-            {
-              "stop": 16,
-              "label": "12:57 train fallback"
-            },
-            {
-              "stop": 20,
-              "label": "16:03 last workable return for dinner"
-            }
-          ]
-        },
-        {
-          "time": "11:30",
-          "title": "Yakisoba ramen at Futaba",
-          "status": "Conditional",
-          "stop": 14,
-          "backups": [
-            {
-              "title": "Nakanoya",
-              "detail": "If Futaba is full, try Aizu chicken-and-egg rice by the town hall."
-            },
-            {
-              "title": "Packed sandwich",
-              "detail": "If still waiting at noon, eat your packed sandwich and reach the JR platform by 12:40."
-            }
-          ],
-          "detail": "Optional lunch only if staying for the 12:57 train."
-        },
-        {
-          "time": "12:57",
-          "title": "Later return to Aizu-Wakamatsu",
-          "detail": "Use after the viewpoint or if you miss 09:15. Platform by 12:40.",
-          "stop": 16,
-          "related": [
-            {
-              "stop": 20,
-              "label": "16:03 backup train"
-            }
-          ],
-          "status": "Conditional"
-        },
-        {
-          "time": "14:50",
-          "title": "Optional Terminal Café",
-          "detail": "If you need to check the Takinoyu dinner, do it earlier in the day.",
+          "time": "14:50 · optional",
+          "title": "Terminal Café and ryokan dinner check",
           "status": "Optional",
           "stop": 18
         },
@@ -3659,21 +3592,16 @@ window.tripDays = (window.tripDays || []).concat([
           "detail": "Arrive by 17:50.",
           "status": "Booked",
           "stop": 24
+        },
+        {
+          "time": "After dinner",
+          "title": "Collect hotel laundry",
+          "status": "Conditional",
+          "detail": "Only if you dropped off clothes for Monday service.",
+          "stop": 31
         }
       ],
       "reservations": [
-        {
-          "status": "Conditional",
-          "title": "Mishima-juku return bus",
-          "detail": "Only if taking the viewpoint detour. Reserve the ≈10:20 bus by 09:00. ¥500 cash each way.",
-          "stop": 6,
-          "related": [
-            {
-              "stop": 12,
-              "label": "Return bus pickup"
-            }
-          ]
-        },
         {
           "status": "Booked",
           "title": "Tsuru Ga Aizu Honten",
@@ -3689,21 +3617,9 @@ window.tripDays = (window.tripDays || []).concat([
       ],
       "stops": [
         {
-          "title": "Cross the First Tadami River Bridge by train",
-          "detail": "Around 07:23 aboard the 06:08 train.",
-          "stop": 3,
-          "related": [
-            {
-              "stop": 8,
-              "label": "Optional viewpoint walk"
-            }
-          ]
-        },
-        {
-          "title": "Futaba Shokudō",
-          "detail": "Lunch near the station if staying for the 12:57 train.",
-          "stop": 14,
-          "status": "Conditional"
+          "title": "Indoor time in Aizu",
+          "detail": "Brewery tour, lunch or station café if you feel like going out.",
+          "stop": 30
         },
         {
           "title": "Terminal Café & Shop",
@@ -3720,431 +3636,20 @@ window.tripDays = (window.tripDays || []).concat([
     },
     "timeline": [
       {
-        "time": "04:55 wake · 05:15 breakfast",
-        "title": "Early breakfast and wash-up",
-        "mode": "Breakfast",
-        "status": "Planned",
-        "details": [
-          "Use the hotel restroom and wash up 05:00–05:12. At 05:15, have bread and coffee bought the night before. Bring the dated tickets, gloves, spare socks, a packed sandwich and cash. Return to Washington Hotel tonight.",
-          "Before leaving, check the Tadami Line status for both the 06:08 outbound and your planned return. If service looks uncertain before you leave, use the Aizu city backup and keep dinner."
-        ],
-        "links": [
-          {
-            "label": "luggage storage",
-            "url": "https://en.washington-hotels.jp/aizuwakamatsu/faq/"
-          },
-          {
-            "label": "JR East train status",
-            "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
-          },
-          {
-            "label": "Aizu city backup",
-            "url": "#dec-21-stop-30"
-          }
-        ]
-      },
-      {
-        "time": "≈05:45–05:55",
-        "title": "Washington Hotel → Aizu-Wakamatsu platform 4",
-        "mode": "Walk (5–10 min)",
-        "status": "Planned",
-        "details": [
-          "Leave Washington Hotel by 05:45 and reach Aizu-Wakamatsu platform 4 by 05:55. Take only your day bag.",
-          "If you still need the outbound ticket, leave earlier and use the station ticket machine, open from 05:00, before the 06:08 train."
-        ],
-        "links": [
-          {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
-          },
-          {
-            "label": "Aizu-Wakamatsu JR ticket office",
-            "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=18"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "06:08–07:29",
-        "title": "Aizu-Wakamatsu → Aizu-Miyashita",
-        "mode": "Train",
-        "status": "Planned",
-        "details": [
-          "Aizu-Wakamatsu P4 → Aizu-Miyashita. JR Tadami 423D toward Koide.",
-          "First Tadami River Bridge around 07:23. After you get off at 07:29, stay near the station for the 09:15 train back. You’ve already seen the bridge from the train."
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&destination=Aizu-Miyashita%20Station%2C%20Mishima%2C%20Fukushima%2C%20Japan&travelmode=transit"
-          },
-          {
-            "label": "06:08 JR Tadami Line train",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/085/087401.html"
-          },
-          {
-            "label": "Recommended 09:15 return",
-            "url": "#dec-21-stop-29"
-          },
-          {
-            "label": "Aizu city backup",
-            "url": "#dec-21-stop-30"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "≈07:29–07:34",
-        "title": "Aizu-Miyashita platform → station bus stop",
-        "mode": "Walk (2–5 min)",
-        "status": "Conditional",
-        "details": [
-          "For the optional viewpoint detour only, go to Aizu-Miyashita Ekimae. Exit the station and turn left. If taking the 09:15 train back, stay near JR."
-        ],
-        "links": [
-          {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "08:10–08:15",
-        "title": "Aizu-Miyashita → Mishima-juku",
-        "mode": "Bus",
-        "status": "Conditional",
-        "details": [
-          "Optional viewpoint detour. Board the 08:10 at Aizu-Miyashita Ekimae (会津宮下駅前), left of the JR exit. Reach the stop by 07:55. Pay ¥500 cash on exit at Mishima-juku (道の駅 尾瀬街道みしま宿). Runs Mon–Sat.",
-          "Take this bus only if roads and trails look safe and you’re comfortable using a later train back. Confirm the scheduled return service before boarding. If the 08:10 bus is cancelled or you skip it, stay near JR for the 09:15 return."
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%E5%89%8D%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&destination=%E9%81%93%E3%81%AE%E9%A7%85%20%E5%B0%BE%E7%80%AC%E8%A1%97%E9%81%93%E3%81%BF%E3%81%97%E3%81%BE%E5%AE%BF%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&travelmode=transit"
-          },
-          {
-            "label": "Google Maps",
-            "url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+1417+%E5%AE%AE%E4%B8%8B+%E4%B8%89%E5%B3%B6%E7%94%BA+%E7%A6%8F%E5%B3%B6%E7%9C%8C"
-          },
-          {
-            "label": "Stop photo",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4182.html"
-          },
-          {
-            "label": "Town timetable",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/2353.pdf"
-          },
-          {
-            "label": "Mishima Town bus and viewpoint guide",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4824.html"
-          },
-          {
-            "label": "If cancelled · lunch in Miyashita",
-            "url": "#dec-21-stop-13"
-          },
-          {
-            "label": "Go straight to the 09:15 return",
-            "url": "#dec-21-stop-29"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "≈08:15–08:18",
-        "title": "Mishima-juku bus reservation counter",
-        "mode": "Walk / Reservation",
-        "status": "Conditional",
-        "details": [
-          "If you took the bus, reserve the ≈10:20 return at the roadside counter by 09:00. Confirm the pickup point and a seat before starting up the trail.",
-          "If full, the ≈13:20 bus can be booked by noon for the 16:03 train. Only take that option if your return seat is confirmed and JR is running. If neither seat is available, ask staff to help arrange a ride back. Keep the 18:00 dinner protected."
-        ],
-        "links": [
-          {
-            "label": "Site",
-            "url": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/11010_3_mishima.pdf"
-          },
-          {
-            "label": "Mishima Town bus and viewpoint guide",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4824.html"
-          },
-          {
-            "label": "Town bus instructions",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/2351.pdf"
-          }
-        ],
-        "progressDay": 22,
-        "orders": [
-          {
-            "label": "Mishima-juku · reserve the 10:20 return bus",
-            "phrase": "あいづみやした駅までの 帰りの バスを よやくしたいです。\n10時20分ごろの バスを 一人分 おねがいします。",
-            "meaning": "I’d like to reserve one seat on the return bus to Aizu-Miyashita Station around 10:20."
-          },
-          {
-            "label": "Mishima-juku · request the 13:20 backup",
-            "phrase": "10時20分の バスが いっぱいなら、13時20分ごろに あいづみやした駅へ 行く バスを 一人分 よやくできますか？",
-            "meaning": "If the 10:20 bus is full, can I reserve one seat on the bus to Aizu-Miyashita Station around 13:20?"
-          },
-          {
-            "label": "Mishima-juku · confirm the pickup point",
-            "phrase": "帰りの バスは どこから のりますか？",
-            "meaning": "Where do I board the return bus?"
-          }
-        ],
-        "orderAction": "Ask in Japanese"
-      },
-      {
-        "time": "≈08:25–08:40",
-        "title": "Mishima-juku → viewpoint B",
-        "mode": "Walk (10–15 min)",
-        "status": "Conditional",
-        "details": [
-          "Only climb after you have a confirmed return ride and staff say the trail is safe. If icy, stay at the roadside station and skip the trail."
-        ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "08:40",
-        "title": "First Tadami River Bridge crossings",
-        "mode": "Visit",
-        "status": "Conditional",
-        "details": [
-          "Optional photos from viewpoint B. Watch trains cross the First Tadami River Bridge (第1只見川橋梁) at ≈09:01 and ≈09:20 if path conditions and your return allow. Your 06:08 train already crosses around 07:23."
-        ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          },
-          {
-            "label": "Tadami Line bridge crossings",
-            "url": "https://tadami-line.jp/en/zekkei/"
-          },
-          {
-            "label": "Cross the bridge by train",
-            "url": "#dec-21-stop-3"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "≈09:21–09:35",
-        "title": "Viewpoint B → Mishima-juku",
-        "mode": "Walk (10–15 min)",
-        "status": "Conditional",
-        "details": [
-          "Viewpoint B → Mishima-juku roadside station. Retrace the steps."
-        ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "≈09:35–10:05",
-        "title": "Restroom and warm-up",
-        "mode": "Restroom / Break",
-        "status": "Conditional",
-        "details": [
-          "Use the roadside station restroom and warm up indoors. Get a hot drink if the shop is open. For the 10:20 bus, reach the pickup point by 10:10."
-        ],
-        "links": [
-          {
-            "label": "Trail",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          }
-        ],
-        "progressDay": 22,
-        "orders": [
-          {
-            "label": "Mishima-juku roadside station · ask about hot drinks",
-            "phrase": "あたたかい 飲み物は 何が ありますか？",
-            "meaning": "What hot drinks do you have?"
-          }
-        ],
-        "orderAction": "Ask in Japanese"
-      },
-      {
-        "time": "≈10:05–10:08",
-        "title": "Walk to the reserved bus pickup",
-        "mode": "Walk (1–3 min)",
-        "status": "Conditional",
-        "details": [
-          "Go to the pickup point agreed at the counter. If you reserved the later bus, confirm when to return."
-        ],
-        "links": [
-          {
-            "label": "Site",
-            "url": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/11010_3_mishima.pdf"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "≈10:20–10:30 or 13:20–13:30",
-        "title": "Mishima-juku → Aizu-Miyashita",
-        "mode": "Bus",
-        "status": "Conditional",
-        "details": [
-          "Mishima-juku (道の駅 尾瀬街道みしま宿) → Aizu-Miyashita Station (会津宮下駅). Pay ¥500 cash on the reserved town bus. For the 10:20 bus, be at the pickup point by 10:10.",
-          "If taking a confirmed 13:20 bus, use the 16:03 train. Have your packed lunch and handle the Takinoyu dinner check early. Skip the café and market in Aizu."
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E9%81%93%E3%81%AE%E9%A7%85%20%E5%B0%BE%E7%80%AC%E8%A1%97%E9%81%93%E3%81%BF%E3%81%97%E3%81%BE%E5%AE%BF%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&destination=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%E5%89%8D%2C%20%E4%B8%89%E5%B3%B6%E7%94%BA%2C%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%2C%20Japan&travelmode=transit"
-          },
-          {
-            "label": "Google Maps",
-            "url": "https://www.google.com/maps?cid=10252826772852122981"
-          },
-          {
-            "label": "Route and service days",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/bus.html"
-          },
-          {
-            "label": "Dinner check · Japanese script",
-            "url": "#dec-21-stop-18"
-          },
-          {
-            "label": "Later bus · 16:03 backup train",
-            "url": "#dec-21-stop-20"
-          }
-        ],
-        "progressDay": 22,
-        "progressTime": "≈10:20–10:30"
-      },
-      {
-        "time": "≈11:25–11:30",
-        "title": "Aizu-Miyashita → Futaba Shokudō",
-        "mode": "Walk (2–5 min)",
-        "status": "Conditional",
-        "details": [
-          "Optional lunch only if staying for the 12:57 train. Futaba opens at 11:30. Karankoron café is closed on Mondays, so have a warm drink or snack with you."
-        ],
-        "links": [
-          {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E5%8F%8C%E8%91%89%E9%A3%9F%E5%A0%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%A4%A7%E6%B2%BC%E9%83%A1%E4%B8%89%E5%B3%B6%E7%94%BA%E5%AE%AE%E4%B8%8B%E5%AE%AE%E4%B8%8B209&travelmode=walking"
-          },
-          {
-            "label": "Mishima dining hours",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/6160.html"
-          },
-          {
-            "label": "Monday closure · Karankoron",
-            "url": "https://www.town.mishima.fukushima.jp/ekisai/spot/visit-karankoron.html"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "11:30",
-        "title": "Yakisoba ramen at Futaba Shokudō",
-        "mode": "Meal",
-        "status": "Conditional",
-        "orders": [
-          {
-            "label": "Futaba · yakisoba ramen",
-            "phrase": "やきそばラーメンを 一つ おねがいします。",
-            "meaning": "One yakisoba ramen, please."
-          },
-          {
-            "label": "Nakanoya backup · chicken-and-egg rice bowl",
-            "phrase": "あいづじどりの 親子どんを 一つ おねがいします。",
-            "meaning": "One Aizu chicken-and-egg rice bowl, please."
-          }
-        ],
-        "details": [
-          "Try yakisoba ramen at Futaba. If full, try Nakanoya by the town hall for Aizu chicken-and-egg rice. Still waiting at noon? Eat your packed sandwich. Reach the platform by 12:40."
-        ],
-        "links": [
-          {
-            "label": "Google Maps",
-            "url": "https://www.google.com/maps/search/?api=1&query=Futaba+Shokudo%2C+209+Miyashita%2C+Mishima%2C+Fukushima"
-          },
-          {
-            "label": "Futaba",
-            "url": "https://tabelog.com/fukushima/A0706/A070602/7005354/"
-          },
-          {
-            "label": "Nakanoya",
-            "url": "https://tabelog.com/fukushima/A0706/A070602/7003896/"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "≈12:33–12:40",
-        "title": "Futaba Shokudō → Aizu-Miyashita platform",
-        "mode": "Walk (3–7 min)",
-        "status": "Conditional",
-        "details": [
-          "Futaba Shokudō → Aizu-Miyashita platform Allow time for the platform and winter footing."
-        ],
-        "links": [
-          {
-            "label": "Walking map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%8C%E8%91%89%E9%A3%9F%E5%A0%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C%E5%A4%A7%E6%B2%BC%E9%83%A1%E4%B8%89%E5%B3%B6%E7%94%BA%E5%AE%AE%E4%B8%8B%E5%AE%AE%E4%B8%8B209&destination=%E4%BC%9A%E6%B4%A5%E5%AE%AE%E4%B8%8B%E9%A7%85%2C+%E4%B8%89%E5%B3%B6%E7%94%BA%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
-        "time": "12:57–14:15",
-        "title": "Aizu-Miyashita → Aizu-Wakamatsu",
-        "mode": "Train",
-        "status": "Conditional",
-        "details": [
-          "Use the 12:57 if you took the confirmed 10:20 bus or missed the 09:15 train. Be at the station by 12:40 and confirm the platform for JR Tadami 428D. Arrive at Aizu-Wakamatsu at 14:15."
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Miyashita%20Station%2C%20Mishima%2C%20Fukushima%2C%20Japan&destination=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&travelmode=transit"
-          },
-          {
-            "label": "12:57 JR Tadami Line train",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/010/011631.html"
-          },
-          {
-            "label": "Aizu-Miyashita JR departures",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0015/0015020.html"
-          },
-          {
-            "label": "Preferred 09:15 return",
-            "url": "#dec-21-stop-29"
-          },
-          {
-            "label": "16:03 backup train",
-            "url": "#dec-21-stop-20"
-          }
-        ],
-        "progressDay": 22
-      },
-      {
         "time": "≈14:45–14:49",
         "title": "Aizu-Wakamatsu Station to Terminal Café & Shop",
         "mode": "Walk · 2–5 min",
         "status": "Optional",
         "details": [
-          "If the 12:57 train worked, cross the JR forecourt to Terminal Café & Shop in the bus terminal."
+          "If you want a café break, cross the JR forecourt to Terminal Café & Shop inside the bus terminal."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Terminal+Cafe+%26+Shop%2C+Wakamatsu+Ekimae+Bus+Terminal%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "stopNumber": 17
       },
       {
         "time": "14:50–15:20",
@@ -4152,9 +3657,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Café",
         "status": "Optional",
         "details": [
-          "Sit down for hot matcha milk at Terminal Café & Shop in the bus terminal. Closes 17:00.",
-          "Check your Dec 22 booking before leaving for Tadami. If you need the inn to add dinner or confirm the sitting, call during reception hours as soon as practical. Use this Japanese script from anywhere.",
-          "If taking the 16:03 train, finish the dinner check before boarding. The café is optional."
+          "Optional hot matcha milk at Terminal Café & Shop. Closes 17:00.",
+          "Check whether your Dec 22 Takinoyu stay includes dinner. If room-only, contact the inn during reception hours today to confirm the meal. The Japanese script works from anywhere."
         ],
         "links": [
           {
@@ -4181,7 +3685,8 @@ window.tripDays = (window.tripDays || []).concat([
             "phrase": "12月22日の しゅくはくを 一人分 よやくしています。\n夕食は ついていますか？ ついていなければ、ついかできますか？\n夕食は 何時からですか？",
             "meaning": "I have a room reservation for one on December 22. Is dinner included? If it isn’t, can I add it? What time does dinner start?"
           }
-        ]
+        ],
+        "stopNumber": 18
       },
       {
         "time": "≈15:20–15:25",
@@ -4208,35 +3713,8 @@ window.tripDays = (window.tripDays || []).concat([
             "meaning": "Do you have any Aizu apples?"
           }
         ],
-        "orderAction": "Ask in Japanese"
-      },
-      {
-        "time": "16:03–17:24",
-        "title": "Backup Tadami train to Aizu-Wakamatsu",
-        "status": "Conditional",
-        "mode": "Train",
-        "details": [
-          "Use 16:03 if you took the confirmed ≈13:20 bus or missed the 12:57 train. It arrives in Aizu-Wakamatsu at 17:24 when on time. Check JR status and ask station staff for help if your return is disrupted.",
-          "Skip the café and market. Walk directly from JR Aizu-Wakamatsu to Tsuru Ga and arrive by 17:50 for the 18:00 booking."
-        ],
-        "links": [
-          {
-            "label": "Aizu-Miyashita JR departures",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0015/0015020.html"
-          },
-          {
-            "label": "Google Maps · station to Tsuru Ga",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Tsuru+Ga+Aizu+Honten%2C+6-12+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
-          },
-          {
-            "label": "18:00 dinner at Tsuru Ga",
-            "url": "#dec-21-stop-24"
-          },
-          {
-            "label": "JR East train status",
-            "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
-          }
-        ]
+        "orderAction": "Ask in Japanese",
+        "stopNumber": 19
       },
       {
         "time": "≈16:15–16:29",
@@ -4244,14 +3722,15 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 10–15 min",
         "status": "Optional",
         "details": [
-          "Only continue to Mamma-ja for more winter produce if back in Aizu early enough. Leave the market by 17:25."
+          "Optional if roads are comfortable. Continue to Mamma-ja only if you still want winter produce. Leave by 17:25."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Food+Hall+Pivot+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E9%A7%85%E9%A3%9F%E5%93%81%E9%A4%A8%E3%83%94%E3%83%9C%E3%83%83%E3%83%88%2C+1-10+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=JA+Aizu+Mamma-ja+Farmers+Market+%E3%81%BE%E3%82%93%E3%81%BE%E3%83%BC%E3%81%98%E3%82%83%2C+49-1+Ogimachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "stopNumber": 21
       },
       {
         "time": "16:30",
@@ -4259,8 +3738,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shopping",
         "status": "Optional",
         "details": [
-          "After browsing apples at Food Hall Pivot, shop for winter produce at Mamma-ja. Leave by 17:25 for dinner. Market closes 18:00.",
-          "Skip the market if returning on the 16:03 train."
+          "Optional winter produce at Mamma-ja, open until 18:00. Leave by 17:25 and use the station shops if the walk looks uncomfortable."
         ],
         "links": [
           {
@@ -4275,7 +3753,8 @@ window.tripDays = (window.tripDays || []).concat([
             "meaning": "Which vegetables are in season now?"
           }
         ],
-        "orderAction": "Ask in Japanese"
+        "orderAction": "Ask in Japanese",
+        "stopNumber": 22
       },
       {
         "time": "≈17:25–17:47",
@@ -4283,7 +3762,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 15–25 min",
         "status": "Conditional",
         "details": [
-          "Leave Mamma-ja by 17:25. If skipping the market or arriving on the backup train at 17:24, walk straight from the JR station. Reach Tsuru Ga by 17:50."
+          "Leave Mamma-ja by 17:25 if you go. If skipping the market, walk straight from JR Aizu-Wakamatsu. Reach Tsuru Ga by 17:50."
         ],
         "links": [
           {
@@ -4294,7 +3773,8 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · station to Tsuru Ga",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu+Station%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Tsuru+Ga+Aizu+Honten%2C+6-12+Ekimaemachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "stopNumber": 23
       },
       {
         "time": "18:00",
@@ -4330,7 +3810,8 @@ window.tripDays = (window.tripDays || []).concat([
             "phrase": "カルビの ようがんやきを 一つ おねがいします。",
             "meaning": "One order of lava-grilled short rib, please."
           }
-        ]
+        ],
+        "stopNumber": 24
       },
       {
         "time": "≈19:30–19:40",
@@ -4353,7 +3834,8 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Hotel and laundry pickup",
             "url": "#dec-21-stop-31"
           }
-        ]
+        ],
+        "stopNumber": 25
       },
       {
         "time": "≈20:32–20:44",
@@ -4372,7 +3854,8 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Google Maps · grocery",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima&destination=Lion+Dor+Ekimae+%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BC%E3%83%AB%E9%A7%85%E5%89%8D%E5%BA%97%2C+Aizuwakamatsu%2C+Fukushima&travelmode=walking"
           }
-        ]
+        ],
+        "stopNumber": 26
       },
       {
         "time": "≈20:58–21:00",
@@ -4391,20 +3874,26 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Conditional laundry pickup",
             "url": "#dec-21-stop-31"
           }
-        ]
+        ],
+        "stopNumber": 27
       },
       {
         "time": "21:05–21:35",
-        "title": "Shower and pack for Kitakata and Takinoyu",
+        "title": "Shower and pack for Tadami and Takinoyu",
         "mode": "Personal",
         "status": "Planned",
         "details": [
-          "Shower and pack at Washington Hotel. Set out tomorrow’s clothes and breakfast. Arrange the room checkout and ask about holding your luggage on Dec 22 while you visit Kitakata."
+          "Set out your Dec 22 Tadami tickets, gloves and dry socks. Buy bread, coffee and a fresh snack or packed lunch.",
+          "Arrange an early checkout and confirm that reception can hold your suitcase from about 05:30. Keep only your day bag with you on Tadami."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=7-Eleven+Aizu+Byakkomachi%2C+213-3+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&destination=Aizuwakamatsu+Washington+Hotel%2C+201+Byakkomachi%2C+Aizuwakamatsu%2C+Fukushima%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Early checkout and bag drop",
+            "url": "#dec-22-stop-4"
           }
         ],
         "orders": [
@@ -4412,68 +3901,56 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Washington Hotel · ask for next-day bag storage",
             "phrase": "明日の 朝 チェックアウトします。\nきたかたから もどるまで、にもつを あずかって いただけますか？",
             "meaning": "I’ll check out tomorrow morning. Could you hold my luggage until I return from Kitakata?"
+          },
+          {
+            "label": "Washington Hotel · early checkout and bag storage",
+            "phrase": "明日の 朝5時半ごろに チェックアウトします。午後まで、にもつを あずかって いただけますか？",
+            "meaning": "I’ll check out around 5:30 tomorrow morning. Could you hold my luggage until the afternoon?"
           }
         ],
-        "orderAction": "Ask in Japanese"
+        "orderAction": "Ask in Japanese",
+        "stopNumber": 28,
+        "progressTitle": "Shower and pack for Kitakata and Takinoyu"
       },
       {
-        "time": "09:15–10:32",
-        "title": "Early Tadami return to Aizu-Wakamatsu",
-        "mode": "Train",
-        "status": "Planned",
-        "afterStop": 8.5,
-        "details": [
-          "Recommended return after crossing the bridge on the 06:08 train. Stay at or near Aizu-Miyashita Station. Bring a hot drink and snack. Karankoron café is closed Monday.",
-          "Be back on the platform by 09:00. Board JR Tadami 426D to Aizu-Wakamatsu at 09:15. You’ll cross the First Tadami River Bridge again around 09:20.",
-          "If this train is missed or cancelled, check the 12:57 with JR. Use 16:03 only if needed and go straight to Tsuru Ga when you get back."
-        ],
-        "links": [
-          {
-            "label": "Transit map",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Miyashita%20Station%2C%20Mishima%2C%20Fukushima%2C%20Japan&destination=Aizu-Wakamatsu%20Station%2C%20Aizuwakamatsu%2C%20Fukushima%2C%20Japan&travelmode=transit"
-          },
-          {
-            "label": "09:15 JR Tadami timetable · English",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/085/087431.html"
-          },
-          {
-            "label": "JR East train status",
-            "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
-          },
-          {
-            "label": "12:57 fallback",
-            "url": "#dec-21-stop-16"
-          },
-          {
-            "label": "16:03 backup",
-            "url": "#dec-21-stop-20"
-          }
-        ]
-      },
-      {
-        "time": "Morning · if JR is disrupted",
-        "title": "Aizu city backup if Tadami service is disrupted",
+        "time": "Morning · flexible",
+        "title": "Easy morning and indoor options in Aizu",
         "mode": "Visit",
-        "status": "Conditional",
-        "afterStop": 2.5,
+        "status": "Planned",
+        "afterStop": 0,
         "details": [
-          "Before leaving Aizu-Wakamatsu, check both Tadami directions. If the outbound or return looks unreliable, stay in town and keep the 18:00 dinner.",
-          "Keep the day simple. Try the 11:00 Suehiro Kaeigura brewery tour if the walk is comfortable, or spend the morning near the station. The Aizu weather backup has the local options."
+          "Stay in Aizu-Wakamatsu today. Tadami is on Dec 22. Slow morning near Washington Hotel or the station if it is wet.",
+          "If the walk is comfortable, try the 11:00 Suehiro Kaeigura brewery tour. Takino’s wappa-meshi is a lunch option; use a station meal if you prefer less walking. Keep the 18:00 Tsuru Ga reservation."
         ],
         "links": [
           {
             "label": "JR East train status",
             "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
-          },
-          {
-            "label": "Aizu weather backup",
-            "url": "#dec-21-notes-6"
           },
           {
             "label": "Booked 18:00 dinner",
             "url": "#dec-21-stop-24"
+          },
+          {
+            "label": "Aizu rain options",
+            "url": "#dec-21-notes-2"
+          },
+          {
+            "label": "Dec 22 Tadami outing",
+            "url": "#dec-22-stop-42"
+          },
+          {
+            "label": "Suehiro Kaeigura brewery",
+            "url": "https://www.aizukanko.com/spot/14"
+          },
+          {
+            "label": "Takino",
+            "url": "https://www.aizukanko.com/spot/1197"
           }
-        ]
+        ],
+        "stopNumber": 30,
+        "progressTitle": "Aizu city backup if Tadami service is disrupted",
+        "progressTime": "Morning · if JR is disrupted"
       },
       {
         "time": "≈21:00 · if dropped off",
@@ -4501,74 +3978,18 @@ window.tripDays = (window.tripDays || []).concat([
             "meaning": "Excuse me, is my laundry ready? I’d like to pick it up."
           }
         ],
-        "orderAction": "Ask in Japanese"
+        "orderAction": "Ask in Japanese",
+        "stopNumber": 31
       }
     ],
     "notes": [
       {
-        "title": "Tadami tickets and boarding",
-        "items": [
-          "Take the two one-way tickets dated Dec 21 if you bought them on Dec 20. ¥910 each way. The 06:08 departure is from platform 4.",
-          "If you still need the outbound ticket, buy it at the Aizu-Wakamatsu machine from 05:00 before the 06:08 train. For a missing return fare, take a numbered boarding slip at Aizu-Miyashita and pay on arrival in Aizu-Wakamatsu. Carry cash."
-        ],
-        "links": [
-          {
-            "label": "JR boarding guide",
-            "url": "https://media.jreast.co.jp/articles/6249"
-          },
-          {
-            "label": "Aizu-Wakamatsu JR ticket office",
-            "url": "https://media.jreast.co.jp/articles/6596"
-          },
-          {
-            "label": "Aizu-Wakamatsu JR ticket office",
-            "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=18"
-          }
-        ]
-      },
-      {
-        "title": "Mishima town-bus tickets and reservation",
-        "items": [
-          "Optional detour only. The 08:10 town bus is ¥500 cash each way. Reserve the 10:20 return at the roadside counter by 09:00. The 13:20 backup must be reserved by noon and requires a later JR train.",
-          "Other bookings can change the return route and time. Confirm the pickup point at the counter.",
-          "Mishima Town trail sign Town bus timetable Viewpoint access and map Boarding stop photo",
-          "Confirm a seat and the pickup point before exploring. The train-only plan returns at 09:15 without using a bus."
-        ],
-        "links": [
-          {
-            "label": "Mishima bus instructions",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4242.html"
-          },
-          {
-            "label": "Mishima Town trail sign",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/image/5577.JPG"
-          },
-          {
-            "label": "Town bus timetable",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/2353.pdf"
-          },
-          {
-            "label": "Viewpoint access and map",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/4824.html"
-          },
-          {
-            "label": "Boarding stop photo",
-            "url": "https://www.town.mishima.fukushima.jp/site/kankou/bus.html"
-          },
-          {
-            "label": "Official bus instructions",
-            "url": "https://www.town.mishima.fukushima.jp/uploaded/attachment/2351.pdf"
-          }
-        ]
-      },
-      {
         "title": "Tsuru Ga, Washington Hotel and tomorrow’s ryokan dinner",
         "items": [
-          "Booked · Be at Tsuru Ga by 17:50 for the 18:00 reservation. If coming back on the 16:03 train, skip the café and market and walk directly from JR Aizu-Wakamatsu.",
-          "Check the Dec 22 Takinoyu booking before the train. If room-only, contact the inn during reception hours as early as practical and confirm the sitting.",
+          "Booked · Be at Tsuru Ga by 17:50 for the 18:00 reservation.",
+          "Check your Dec 22 Takinoyu booking today. If room-only, ask the inn about dinner during reception hours.",
           "Optional · If you plan to use the ryokan’s 18:00 shuttle on Dec 22, ask the inn to reserve it by 19:00 today and confirm where to board and when it arrives.",
-          "Return to Washington Hotel tonight. Collect any laundry at reception after dinner. Confirm bag storage for checkout, buy tomorrow’s breakfast if needed and pack for the ryokan.",
-          "The train-only round trip costs ¥1,820. The optional town bus adds ¥1,000 round trip. Meals are separate."
+          "Return to Washington Hotel tonight. Collect any laundry at reception after dinner. Confirm early checkout and bag storage, buy breakfast and pack for Tuesday."
         ],
         "links": [
           {
@@ -4594,65 +4015,9 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "title": "Tadami departures and bridge crossings",
+        "title": "Rainy-day options in Aizu",
         "items": [
-          "Train-only plan. Take 06:08 from Aizu-Wakamatsu platform 4, cross the First Tadami River Bridge around 07:23 and arrive at Aizu-Miyashita at 07:29. The 09:15 return reaches Aizu-Wakamatsu at 10:32.",
-          "Viewpoint detour. The 08:10 bus only makes sense if a later return fits your day and conditions look good. Confirm a return seat and safe steps before climbing. From viewpoint B, crossings are around 09:01 and 09:20.",
-          "Return options. Use 12:57 → 14:15 after the 10:20 bus or if you miss the 09:15 train. If you must take 16:03 → 17:24, head directly to dinner on arrival.",
-          "If you see a JR disruption notice, check which trains are actually running in both directions. Use the local Aizu plan if you cannot confirm your return before departure."
-        ],
-        "links": [
-          {
-            "label": "06:08 JR Tadami Line train",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/085/087401.html"
-          },
-          {
-            "label": "12:57 JR Tadami Line train",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/010/011631.html"
-          },
-          {
-            "label": "Aizu-Miyashita JR departures",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0015/0015020.html"
-          },
-          {
-            "label": "Tadami Line bridge crossings",
-            "url": "https://tadami-line.jp/en/zekkei/"
-          },
-          {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/262d1p.html"
-          },
-          {
-            "label": "Station timetable",
-            "url": "https://timetables.jreast.co.jp/en/2612/timetable/tt0018/0018010.html"
-          },
-          {
-            "label": "Full timetable",
-            "url": "https://timetables.jreast.co.jp/2612/timetable-v/262u1p.html"
-          },
-          {
-            "label": "09:15 return · English",
-            "url": "https://timetables.jreast.co.jp/en/2612/train/085/087431.html"
-          },
-          {
-            "label": "JR East train status",
-            "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
-          }
-        ]
-      },
-      {
-        "title": "Town bus departures",
-        "items": [
-          "Direction Station → roadside · Depart 08:10 · Arrive 08:15 · Reserve by Fixed service",
-          "Direction Roadside → station · Depart ~10:20 · Arrive ~10:30 · Reserve by 09:00",
-          "Direction Roadside → station · Depart ~13:20 · Arrive ~13:30 · Reserve by 12:00"
-        ],
-        "links": []
-      },
-      {
-        "title": "Winter backup in Aizu",
-        "items": [
-          "If train service is disrupted or your return is uncertain, stay in Aizu-Wakamatsu. Keep the morning easy. Choose the 09:45 Akabe to Sazaedō if paths are safe, the 11:00 Suehiro Kaeigura brewery tour, or rest near the station. At noon, try Takino’s wappa-meshi or Marumo Shokudō if full.",
+          "Choose the 11:00 Suehiro Kaeigura brewery tour if the walk is comfortable, or stay near the station. Takino is an option for wappa-meshi at lunch. Keep outdoors and shopping flexible.",
           "Return to the Washington Hotel tonight and keep the 18:00 reservation at Tsuru Ga."
         ],
         "links": [
@@ -4667,6 +4032,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "JR East train status",
             "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
+          },
+          {
+            "label": "Dec 22 Tadami itinerary",
+            "url": "#dec-22-stop-42"
           }
         ]
       }

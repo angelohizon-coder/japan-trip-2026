@@ -6,7 +6,7 @@ window.tripResources = [
     "anchors": [
       { "label": "Dec 18 · Klook Shinkansen ticket pickup", "href": "#dec-18-stop-31" },
       { "label": "Dec 19 · Klook pickup if still needed", "href": "#dec-19-stop-3" },
-      { "label": "Dec 20 · Tadami ticket-counter script", "href": "#dec-20-stop-25" },
+      { "label": "Dec 20 · Ticket-counter script for Dec 22 Tadami", "href": "#dec-20-stop-25" },
       { "label": "Aizu Bus one-day pass guide", "href": "#aizu-bus-pass" }
     ],
     "notes": [
@@ -81,11 +81,12 @@ window.tripResources = [
         "status": "Planned"
       },
       {
-        "title": "Dec 20 · Buy Tadami Line tickets for Dec 21",
+        "title": "Dec 20 · Buy Tadami Line tickets for Dec 22",
         "items": [
           "16:40–16:55 on Dec 20, while you’re near Aizu-Wakamatsu Station. Use the Midori-no-Madoguchi to the right of the JR gates. The counter is open 07:00–19:00.",
-          "Ask for two dated Dec 21 one-way tickets, Aizu-Wakamatsu → Aizu-Miyashita and Aizu-Miyashita → Aizu-Wakamatsu. ¥910 each, ¥1,820 total. Both local trains have unreserved seating. Check both tickets show Dec 21.",
-          "If you still need the outbound ticket on Dec 21, allow extra time to use the station machine before the 06:08 train. The 09:15 return uses the same return ticket. The Mishima-juku bus is only for the conditional viewpoint detour."
+          "Ask for two one-way tickets dated Dec 22, Aizu-Wakamatsu → Aizu-Miyashita and Aizu-Miyashita → Aizu-Wakamatsu. ¥910 each, ¥1,820 total. Seating is unreserved. Check both tickets show Dec 22.",
+          "If you already have tickets dated Dec 21, bring them to the JR counter and ask about changing the date.",
+          "If you still need the outbound ticket on Dec 22, allow extra time to use the station machine before the 06:08 train. Use the Dec 22 return ticket for the 09:15 train. The Mishima-juku bus is only for the conditional viewpoint detour."
         ],
         "links": [
           {
@@ -500,7 +501,7 @@ window.tripResources = [
         "title": "Dec 22 · JR station to Takinoyu",
         "items": [
           "15:00–15:35 on green Haikara-san 383. Board at JR Aizu-Wakamatsu Station bay 4. Get off at Takinoyu-mae (瀧の湯前) in Higashiyama Onsen for the inn.",
-          "Your alternate red Akabe 386 rides from bay 4 are 14:45–15:02 or 15:45–16:02. If you miss the 13:52 Kitakata return, aim for green Haikara-san 383 at 17:00–17:35. Green Haikara-san 384 at 18:05–18:27 is the later option. Contact the inn if your dinner timing changes.",
+          "Your alternate red Akabe 386 rides from bay 4 are 14:45–15:02 or 15:45–16:02. If your JR return is delayed, collect your bags before you take the next bus that serves Takinoyu-mae. Later green buses are 17:00–17:35 on 383 and 18:05–18:27 on 384. Contact the inn if your dinner timing changes.",
           "Use the weekday timetables on page 1. Check that the bus serves Takinoyu-mae, since some departures skip the onsen stops."
         ]
       },
@@ -562,8 +563,9 @@ window.tripResources = [
         "title": "Which fare to use on this trip",
         "items": [
           "Dec 19. Pay ¥500 total for the two scheduled red Akabe rides to Iimoriyama-shita and Tsurugajō Iriguchi. If you add a third loop ride, the ¥700 pass saves ¥50 on fares.",
-          "Dec 21. The train-only plan uses the two JR paper tickets. The conditional Mishima town bus costs ¥500 each way. If you switch to the Aizu weather backup and take only one Akabe ride, pay ¥250.",
-          "Dec 22 and 23. Pay ¥250 per day for the single scheduled Haikara-san ride. Each day needs its own fare.",
+          "Dec 21 in Aizu. Pay ¥250 if you take one Akabe ride.",
+          "Dec 22. Use the two JR paper tickets for Tadami. The conditional Mishima town bus costs ¥500 each way. The Haikara-san to Takinoyu costs ¥250.",
+          "Dec 23. Pay ¥250 for the Haikara-san from Takinoyu to Aizu-Wakamatsu Station.",
           "At Tsuruga Castle the pass gives 10% off the combined castle keep and Rinkaku ticket. Check the operator’s list for other participating attractions and shops."
         ]
       }
@@ -584,11 +586,11 @@ window.tripResources = [
         "href": "#dec-20-notes"
       },
       {
-        "label": "Dec 21 · Tadami and Mishima",
+        "label": "Dec 21 · Aizu",
         "href": "#dec-21-notes"
       },
       {
-        "label": "Dec 22 · Kitakata and Higashiyama Onsen",
+        "label": "Dec 22 · Tadami, Mishima and Higashiyama Onsen",
         "href": "#dec-22-notes"
       },
       {

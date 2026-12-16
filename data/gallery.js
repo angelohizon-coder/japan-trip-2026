@@ -196,16 +196,6 @@ window.tripGalleries = {
   ],
   "21": [
     {
-      "src": "assets/first-tadami-river-bridge-february-2020.jpg",
-      "alt": "A Tadami Line train on the First Tadami River Bridge in snowy February 2020.",
-      "caption": "First Tadami River Bridge, February 2020.",
-      "author": "MaedaAkihiko",
-      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tadami-Line-First-Bridge-Winter.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "crop": "Resized"
-    },
-    {
       "src": "assets/lake-inawashiro-from-nagahama-regional-photo-outside-the-dec-22.jpg",
       "alt": "Lake Inawashiro from Nagahama",
       "caption": "Lake Inawashiro from Nagahama (regional photo, outside the Dec 21 route)",
@@ -221,7 +211,7 @@ window.tripGalleries = {
       "src": "assets/suehiro-sake-brewery.jpg",
       "alt": "Suehiro Sake Brewery",
       "caption": "Suehiro Sake Brewery",
-      "description": "Dec 21 winter backup if snow cancels the Tadami outing. Winter tours at 11:00, 13:00 and 15:00. Closed on the second Wednesday.",
+      "description": "An indoor option for Dec 21 in Aizu-Wakamatsu. Winter tours at 11:00, 13:00 and 15:00. Closed on the second Wednesday.",
       "author": "皓月旗",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:%E6%9C%AB%E5%BB%A3%E9%85%92%E9%80%A0_2020.jpg",
       "license": "CC BY-SA 4.0",
@@ -234,7 +224,7 @@ window.tripGalleries = {
       "src": "assets/five-topping-wappa-meshi-at-takino.jpg",
       "alt": "Five-topping wappa-meshi at Takino",
       "caption": "Five-topping wappa-meshi at Takino",
-      "description": "Dec 21 lunch backup if snow cancels the Tadami outing. Aizu’s steamed rice dish in a wooden box.",
+      "description": "A lunch option for Dec 21 in Aizu-Wakamatsu. Aizu’s steamed rice dish in a wooden box.",
       "author": "くろふね (Kurofune)",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E7%A8%AE%E8%BC%AA%E7%AE%B1%EF%BC%88%E7%94%B0%E5%AD%A3%E9%87%8E%E3%83%BB%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%EF%BC%8920230702-P1027970.jpg",
       "license": "CC BY 4.0",
@@ -267,6 +257,16 @@ window.tripGalleries = {
     }
   ],
   "22": [
+    {
+      "src": "assets/first-tadami-river-bridge-february-2020.jpg",
+      "alt": "A Tadami Line train on the First Tadami River Bridge in snowy February 2020.",
+      "caption": "First Tadami River Bridge, February 2020.",
+      "author": "MaedaAkihiko",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tadami-Line-First-Bridge-Winter.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "crop": "Resized"
+    },
     {
       "src": "assets/traditional-storehouse-at-kitakata-kura-no-sato.jpg",
       "alt": "Traditional storehouse at Kitakata Kura no Sato",

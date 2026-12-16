@@ -44,7 +44,7 @@
     const mode = event.mode || '';
     const items = (event.orders || []).map(option => option.label);
     return record({
-      id: section + '-stop-' + (position + 1),
+      id: section + '-stop-' + itineraryStopNumber(event, position),
       title: event.title,
       meta: [date, event.time, mode].filter(Boolean).join(' · '),
       details,

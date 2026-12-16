@@ -19,18 +19,17 @@ window.tripPriorities = {
   20: [
     { stop: 9, time: '10:30', title: 'Take the shuttle to Ōuchi-juku', type: 'Main stop', detail: 'Show your confirmation at Yunokami Onsen. See the thatched main street while you are there.' },
     { stop: 16, time: '12:35', title: 'Take the return shuttle', type: 'Connection', detail: 'Protect the return to Yunokami Onsen for the 13:30 train.' },
-    { stop: 25, time: '16:40–16:55', title: 'Buy the Dec 21 Tadami tickets', type: 'For Dec 21', detail: 'Ask for one dated one-way ticket in each direction at the Aizu-Wakamatsu JR counter.' },
+    { stop: 25, time: '16:40–16:55', title: 'Buy the Dec 22 Tadami tickets', type: 'For Dec 22', detail: 'Ask for two one-way tickets dated Dec 22. Take any Dec 21 tickets to the counter to ask about changing the date.' },
     { stop: 33, time: 'After dinner', title: 'Leave laundry with reception', type: 'If accepted', detail: 'Drop it off for Monday processing only if the hotel confirms evening pickup.' }
   ],
   21: [
-    { stop: 3, time: '06:08', title: 'Take the Tadami Line to Aizu-Miyashita', type: 'Main stop', detail: 'Board at Aizu-Wakamatsu platform 4. Your train crosses the first bridge at about 07:23.' },
-    { stop: 29, time: '09:15–10:32', title: 'Take the train back to Aizu-Wakamatsu', type: 'Main stop', detail: 'Wait near Aizu-Miyashita Station. Take the 12:57 if you miss the 09:15.' },
     { stop: 24, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' },
     { stop: 31, time: 'After dinner', title: 'Collect laundry at reception', type: 'If dropped off' }
   ],
   22: [
-    { stop: 4, time: 'Before 08:14', title: 'Check out and leave bags at Washington Hotel', type: 'Hotel checkout' },
-    { stop: 23, time: '13:52', title: 'Return from Kitakata on time', type: 'If visiting Kitakata', detail: 'Arrive at 14:08 and collect your bags before heading to the bus bay.' },
+    { stop: 4, time: '≈05:30', title: 'Check out and leave bags at Washington Hotel', type: 'Hotel checkout', detail: 'Arrange the early handoff the night before. Leave for the station by 05:45.' },
+    { stop: 42, time: '06:08', title: 'Cross the First Tadami River Bridge', type: 'Main stop', detail: 'Board on platform 4. Check both directions with JR before leaving.' },
+    { stop: 68, time: '09:15–10:32', title: 'Return to Aizu-Wakamatsu', type: 'Connection', detail: 'Stay near Aizu-Miyashita Station. The 12:57 is the first fallback.' },
     { stop: 26, time: '15:00', title: 'Take the bus to Takinoyu', type: 'Connection', detail: 'Board green Haikara-san 383 at Aizu-Wakamatsu Station bay 4.' },
     { stop: 29, time: '15:55–16:35', title: 'Take the waterfall-view bath at Takinoyu', type: 'Main stop' }
   ],
@@ -72,8 +71,8 @@ window.tripShortcuts = {
   18: { stop: 17, text: 'Skip the stamp rally. Leave World Porters by 15:25 for the 15:40 museum ticket pickup.' },
   19: { stop: 23, text: 'If the hotel agrees to evening check-in, walk from Eki Café straight to dinner. Arrive by 17:50.' },
   20: { stop: 15, text: 'Wrap up the village walk by 12:20 and head to the entrance for the 12:35 shuttle.' },
-  21: { stop: 29, text: 'You cross the bridge on the 06:08 train. Skip the town bus and viewpoint and take the 09:15 back.' },
-  22: { stop: 22, text: 'Skip coffee and go straight to the Kitakata platform by 13:42 for the 13:52 train.' },
+  21: { stop: 30, text: 'Keep the morning near the hotel or station. Tadami is on Dec 22. Keep your 18:00 dinner.' },
+  22: { stop: 68, text: 'Take the train-only route to protect your ryokan check-in. Cross on the 06:08 and return at 09:15.' },
   23: { stop: 8, text: 'Buy the through-ticket first. Leave the bento queue by 11:20 for platform 1.' },
   24: { stop: 15, text: 'Still waiting for lunch at 11:35? Take the 11:49 or 11:59 bus from Shinkyō and eat at the station.' },
   25: { stop: 19, text: 'After lunch at Jinya, skip the uphill walk. Board the same bus at Nakamachi at 13:46.' },

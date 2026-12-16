@@ -15,15 +15,14 @@
     ],
     20: [
       { stop: 21, time: '15:30', title: 'Last entry at Fukunishi Honten', detail: 'Final day of the Four Seasons scroll exhibition.' },
-      { stop: 25, time: '19:00', title: 'JR ticket counter closes', detail: 'Buy the Dec 21 Tadami tickets near the station around 16:40.' }
+      { stop: 25, time: '19:00', title: 'JR ticket counter closes', detail: 'Buy the Dec 22 Tadami tickets near the station around 16:40.' }
     ],
     21: [
-      { stop: 2, time: '05:55', title: 'Reach Aizu-Wakamatsu platform 4', detail: 'Check JR service, then board the 06:08 for the bridge crossing.' },
-      { stop: 29, time: '09:00', title: 'Reach the platform for the 09:15 train', detail: 'This is the train-only plan. The 12:57 is the next service if you miss it.' },
       { stop: 24, time: '17:50', title: 'Arrive at Tsuru Ga Aizu Honten', detail: 'Dinner is reserved for 18:00.' }
     ],
     22: [
-      { stop: 22, time: '13:42', title: 'Reach the Kitakata platform', detail: 'The 13:52 train reaches Aizu-Wakamatsu at 14:08.' },
+      { stop: 41, time: '05:55', title: 'Reach Aizu-Wakamatsu platform 4', detail: 'Check JR service, then board the 06:08 for the bridge crossing.' },
+      { stop: 68, time: '09:00', title: 'Reach the platform for the 09:15 train', detail: 'For the train-only plan. The 12:57 is the next option if you miss it.' },
       { stop: 25, time: '14:50', title: 'Reach Aizu-Wakamatsu bus bay 4', detail: 'Collect bags first. Haikara-san for Takinoyu leaves at 15:00.' }
     ],
     23: [
@@ -117,10 +116,21 @@
     20: {
       id: 'tadami-staff-dialog',
       title: 'Tadami Line tickets',
-      activity: 'Buy Dec 21 Tadami Line tickets',
+      activity: 'Buy Dec 22 Tadami Line tickets',
       action: 'Show ticket request in Japanese',
-      phrase: 'すみません。12月21日に ただみせんで あいづわかまつから あいづみやしたまで 行って、同じ日に 帰ります。\n行きと 帰りの かたみちきっぷを 紙で 1まいずつ、今日 買えますか？',
-      meaning: 'I’m taking the Tadami Line from Aizu-Wakamatsu to Aizu-Miyashita and back on December 21. Can I buy two one-way paper tickets today, one for each direction?'
+      optionLabel: 'Choose a ticket question',
+      orders: [
+        {
+          label: 'Buy tickets for Dec 22',
+          phrase: 'すみません。12月22日に ただみせんで あいづわかまつから あいづみやしたまで 行って、同じ日に 帰ります。\n行きと 帰りの かたみちきっぷを 紙で 1まいずつ、今日 買えますか？',
+          meaning: 'I’m taking the Tadami Line from Aizu-Wakamatsu to Aizu-Miyashita and back on December 22. Can I buy two one-way paper tickets today, one for each direction?'
+        },
+        {
+          label: 'Ask to change tickets dated Dec 21',
+          phrase: 'すみません。この 2まいの きっぷは 12月21日の ものです。12月22日に かえられますか？',
+          meaning: 'Excuse me, these two tickets are dated December 21. Can I change them to December 22?'
+        }
+      ]
     },
     24: {
       id: 'nikko-staff-dialog',
@@ -254,7 +264,7 @@
   function addOrderTools(section, timeline) {
     for (const [index, event] of timeline.entries()) {
       if (!event.orders?.length) continue;
-      const stopId = `${section.id}-stop-${index + 1}`;
+      const stopId = `${section.id}-stop-${itineraryStopNumber(event, index)}`;
       const actions = document.getElementById(stopId)?.querySelector('.event-actions');
       if (!actions) continue;
       const button = phraseButton({
