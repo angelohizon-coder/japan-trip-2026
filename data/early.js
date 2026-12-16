@@ -3585,10 +3585,9 @@ window.tripDays = (window.tripDays || []).concat([
       "timed": [
         {
           "time": "08:30",
-          "title": "Take JR to Lake Inawashiro",
+          "title": "Aizu-Wakamatsu → Inawashiro",
           "detail": "Check trains, the return bus and local road conditions.",
-          "stop": 32,
-          "related": [{ "stop": 30, "label": "Aizu backup if service is disrupted" }]
+          "stop": 32
         },
         {
           "time": "09:37",
@@ -3956,46 +3955,6 @@ window.tripDays = (window.tripDays || []).concat([
         "progressTitle": "Shower and pack for Kitakata and Takinoyu"
       },
       {
-        "time": "Morning · flexible",
-        "title": "Easy morning and indoor options in Aizu",
-        "mode": "Visit",
-        "status": "Conditional",
-        "afterStop": 0,
-        "details": [
-          "If trains are disrupted or winter road conditions make the lake visit impractical, stay near Washington Hotel or the station. The Tadami outing is on Dec 22.",
-          "If the walk is comfortable, try the 11:00 Suehiro Kaeigura brewery tour. Takino’s wappa-meshi is a lunch option; use a station meal if you prefer less walking. Keep the 18:00 Tsuru Ga reservation."
-        ],
-        "links": [
-          {
-            "label": "JR East train status",
-            "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
-          },
-          {
-            "label": "Booked 18:00 dinner",
-            "url": "#dec-21-stop-24"
-          },
-          {
-            "label": "Aizu rain options",
-            "url": "#dec-21-notes-2"
-          },
-          {
-            "label": "Dec 22 Tadami outing",
-            "url": "#dec-22-stop-42"
-          },
-          {
-            "label": "Suehiro Kaeigura brewery",
-            "url": "https://www.aizukanko.com/spot/14"
-          },
-          {
-            "label": "Takino",
-            "url": "https://www.aizukanko.com/spot/1197"
-          }
-        ],
-        "stopNumber": 30,
-        "progressTitle": "Aizu city backup if Tadami service is disrupted",
-        "progressTime": "Morning · if JR is disrupted"
-      },
-      {
         "time": "≈21:00 · if dropped off",
         "title": "Collect laundry at Washington Hotel",
         "mode": "Hotel",
@@ -4043,7 +4002,7 @@ window.tripDays = (window.tripDays || []).concat([
           { "label": "11:30 JR rapid", "url": "https://timetables.jreast.co.jp/en/2612/train/025/025911.html" },
           { "label": "Local bus timetable", "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/07_kitakubo-kinnohashi.pdf?t=1#page=1" },
           { "label": "Taxi and bus access", "url": "https://www.bandaisan.or.jp/access-2/" },
-          { "label": "Aizu alternative", "url": "#dec-21-stop-30" }
+          { "label": "JR East service status", "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx" }
         ],
         "orders": [
           {

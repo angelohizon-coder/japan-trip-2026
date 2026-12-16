@@ -23,7 +23,7 @@ window.tripPriorities = {
     { stop: 33, time: 'After dinner', title: 'Leave laundry with reception', type: 'If accepted', detail: 'Drop it off for Monday processing only if the hotel confirms evening pickup.' }
   ],
   21: [
-    { stop: 32, time: '08:30–08:56', title: 'Take the train to Lake Inawashiro', type: 'Main stop', detail: 'Connect to the 09:28 bus. Start at Nagahama if clear or the Noguchi Museum if wet.' },
+    { stop: 32, time: '08:30–08:56', title: 'Aizu-Wakamatsu → Inawashiro', type: 'Main stop', detail: 'Board at platform 1. Take the 09:28 bus to the lake or the Noguchi Museum.' },
     { stop: 36, time: '13:58–14:31', title: 'Return to Aizu-Wakamatsu', type: 'Connection', detail: 'Catch the 13:14 bus from Nagahama or 13:18 from the Noguchi Museum.' },
     { stop: 24, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' },
     { stop: 31, time: 'After dinner', title: 'Collect laundry at reception', type: 'If dropped off' }
