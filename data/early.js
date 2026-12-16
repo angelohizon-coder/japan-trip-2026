@@ -2004,7 +2004,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Bus",
         "status": "Planned",
         "details": [
-          "Aizu-Wakamatsu bay 4 → Iimoriyama-shita 飯盛山下（いいもりやました）. Red Akabe 385, ¥250."
+          "Aizu-Wakamatsu bay 4 → Iimoriyama-shita 飯盛山下（いいもりやました）. Red Akabe 385, ¥250.",
+          "The two planned Akabe rides cost ¥500 total. Buy the ¥700 day pass before boarding if you plan a third city-loop ride."
         ],
         "links": [
           {
@@ -2022,6 +2023,18 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Aizu Bus route map in English (PDF)",
             "url": "https://www.aizubus.com/rosen/pdf/machinaka-shuyu-bus_map_en.pdf?20261130_20_32_43="
+          },
+          {
+            "label": "Aizu Bus one-day pass guide",
+            "url": "#aizu-bus-pass"
+          }
+        ],
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Bus ticket counter · one adult day pass",
+            "phrase": "すみません。ハイカラさんと あかべぇの 一日フリーきっぷを、大人 一人分 おねがいします。",
+            "meaning": "One adult Haikara-san and Akabe one-day pass, please."
           }
         ]
       },
@@ -2391,8 +2404,8 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "Rail and local bus backups",
         "items": [
-          "Conditional · If you miss the 10:15, take the 11:15 from Kōriyama platform 1 to Aizu-Wakamatsu platform 1 at 12:31. Buy the pass and drop bags, then board red Akabe 385 at 13:45 from bay 4 (Iimoriyama 13:50) and red Akabe 386 at 14:50 for Tsurugajō Iriguchi at 15:16.",
-          "Conditional · If the Ban-etsu West Line is suspended, check the Kōriyama West Exit bay 4 coach. The 10:10 reaches Wakamatsu-ekimae at 11:13 and costs ¥1,400. Prioritize the pass by 17:00 and the 18:00 dinner. The Shinjuku coach is another backup. Change the coach seat reservation before boarding a later service."
+          "Conditional · If you miss the 10:15, take the 11:15 from Kōriyama platform 1 to Aizu-Wakamatsu platform 1 at 12:31. Buy tomorrow’s Ōuchi-juku pass and drop bags, then board red Akabe 385 at 13:45 from bay 4 (Iimoriyama 13:50) and red Akabe 386 at 14:50 for Tsurugajō Iriguchi at 15:16.",
+          "Conditional · If the Ban-etsu West Line is suspended, check the Kōriyama West Exit bay 4 coach. The 10:10 reaches Wakamatsu-ekimae at 11:13 and costs ¥1,400. Prioritize the Ōuchi-juku pass by 17:00 and the 18:00 dinner. The Shinjuku coach is another backup. Change the coach seat reservation before boarding a later service."
         ],
         "links": [
           {

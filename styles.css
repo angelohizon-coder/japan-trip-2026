@@ -178,6 +178,19 @@ h4 { line-height: 1.25; }
 .plain-list li + li, .event-details li + li { margin-top: 7px; }
 .event-details li, .note-body li { font-size: .93rem; }
 .time-guide { color: var(--muted); font-size: .86rem; margin-bottom: 13px; }
+.timeline-weather-guide { margin-block: 1px 10px; }
+.timeline-weather-guide a { color: var(--green); font-weight: 700; }
+.event-weather {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 1px 7px;
+  margin-top: 5px;
+  color: var(--green);
+  font-size: .82rem;
+}
+.event-weather-temp { font-size: .95rem; font-variant-numeric: tabular-nums; }
+.event-weather-label { color: var(--muted); }
 .timeline { display: grid; gap: 9px; list-style: none; margin: 0; padding: 0; }
 .finished-activities { margin-top: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
 .finished-summary { min-height: 48px; padding: 12px 14px; cursor: pointer; color: var(--green); font-size: .93rem; font-weight: 760; }

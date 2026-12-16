@@ -57,9 +57,11 @@ function addLinks(parent, links) {
     if (seen.has(link.url)) continue;
     seen.add(link.url);
     const label = isMap(link) && !/my maps|google maps/i.test(link.label) ? `${link.label} · Google Maps` : link.label;
-    const anchor = externalLink(label, link.url, isMap(link) ? 'linked linked-map' : 'linked');
+    const local = /^#[\w-]+$/.test(link.url);
+    const anchor = local ? element('a', 'linked', label) : externalLink(label, link.url, isMap(link) ? 'linked linked-map' : 'linked');
     if (anchor) {
-      const arrow = element('span', 'link-arrow', '↗');
+      if (local) anchor.href = link.url;
+      const arrow = element('span', 'link-arrow', local ? '›' : '↗');
       arrow.setAttribute('aria-hidden', 'true');
       anchor.append(arrow);
       list.append(anchor);
@@ -298,6 +300,7 @@ function timelineToolbar(stops, id) {
 function eventList(timeline, id, activityDay) {
   const priorityStops = new Map((window.tripPriorities?.[activityDay] || []).map(entry => [entry.stop, entry]));
   const isDayTimeline = id === `dec-${activityDay}`;
+  const weather = window.tripWeatherTimeline?.(activityDay);
   const stops = timeline.map((event, index) => {
     const stopId = `${id}-stop-${index + 1}`;
     const card = element('li', 'event');
@@ -353,6 +356,8 @@ function eventList(timeline, id, activityDay) {
       meta.append(statusBadge(priority.type.startsWith('If ') ? priority.type : 'Must do'));
     }
     card.append(meta, element('h4', '', event.title));
+    const forecast = weather?.addStop(event);
+    if (forecast) card.append(forecast);
     addList(card, displayDetails(event), 'event-details');
     addLinks(card, event.links);
     addProgress(card, event, key, updateTimeline);
@@ -364,6 +369,10 @@ function eventList(timeline, id, activityDay) {
   }
   updateFinishedCount();
   const section = document.createDocumentFragment();
+  if (weather) {
+    weather.render();
+    section.append(weather.guide);
+  }
   section.append(toolbar, events, finished);
   return section;
 }

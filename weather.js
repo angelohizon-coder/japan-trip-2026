@@ -1,8 +1,9 @@
 (() => {
   if (!window.tripWeather) return;
-  const { locations, days, regionalOutlook = {} } = window.tripWeather;
+  const { locations, days, timelineLocations = {}, regionalOutlook = {} } = window.tripWeather;
   const points = Object.entries(locations);
   const sections = new Map();
+  const timelines = [];
   const dayMs = 86_400_000;
   const refreshMs = 3 * 60 * 60 * 1000;
   const retryMs = 60_000;
@@ -16,6 +17,8 @@
     timezone: 'auto',
     forecast_days: forecastDays
   });
+  const dailyForecastUrl = forecastUrl.href;
+  forecastUrl.searchParams.set('hourly', 'temperature_2m,weather_code');
 
   const conditions = {
     0: 'Clear', 1: 'Mostly clear', 2: 'Partly cloudy', 3: 'Overcast',
@@ -60,8 +63,12 @@
     return '2026-12-' + day;
   }
 
+  function zoneLabel(zone) {
+    return zone === 'Asia/Manila' ? 'PHT' : 'JST';
+  }
+
   function timeStamp(epoch, zone) {
-    return timeFormats.get(zone).format(epoch) + (zone === 'Asia/Manila' ? ' PHT' : ' JST');
+    return timeFormats.get(zone).format(epoch) + ' ' + zoneLabel(zone);
   }
 
   function ownForecast(data) {
@@ -72,7 +79,8 @@
   function loadSnapshot() {
     try {
       const saved = JSON.parse(localStorage.getItem(cacheKey));
-      if (saved?.source === forecastUrl.href && Number.isFinite(saved.fetchedAt) && ownForecast(saved.data)) {
+      if ([forecastUrl.href, dailyForecastUrl].includes(saved?.source) &&
+          Number.isFinite(saved.fetchedAt) && ownForecast(saved.data)) {
         return saved;
       }
     } catch {
@@ -199,12 +207,80 @@
 
   function renderAll() {
     for (const view of sections.values()) render(view);
+    for (const view of timelines) renderTimeline(view);
+  }
+
+  function forecastAt({ index, date, hour }) {
+    const hourly = snapshot?.data[index]?.hourly;
+    const sample = hourly?.time?.indexOf(date + 'T' + hour);
+    if (sample == null || sample < 0) return null;
+    const temperature = hourly.temperature_2m?.[sample];
+    if (!Number.isFinite(temperature)) return null;
+    return { temperature, condition: conditions[hourly.weather_code?.[sample]] };
+  }
+
+  function renderStop(stop) {
+    const forecast = forecastAt(stop);
+    stop.badge.hidden = !forecast;
+    if (!forecast) return false;
+
+    const point = points[stop.index][1];
+    stop.temperature.textContent = Math.round(forecast.temperature) + '\u00a0°C';
+    const label = stop.hour + ' ' + zoneLabel(timeZone(point)) + ' · ' + stop.place;
+    stop.description.textContent = forecast.condition ? forecast.condition + ' · ' + label : label;
+    return true;
+  }
+
+  function renderTimeline(view) {
+    let visible = false;
+    for (const stop of view.stops) visible = renderStop(stop) || visible;
+    const fresh = snapshot && navigator.onLine && !requestFailed && Date.now() - snapshot.fetchedAt < refreshMs;
+    view.message.textContent = visible ?
+      (fresh ? 'Weather shown uses the outdoor forecast for each stop’s local start hour. ' : 'Saved outdoor forecasts for each stop’s local start hour. ') :
+      (loading ? 'Loading hourly weather. ' : 'Hourly weather is unavailable for this timeline. ');
+  }
+
+  function timeline(day) {
+    const guide = element('p', 'time-guide timeline-weather-guide');
+    const message = element('span');
+    message.setAttribute('role', 'status');
+    const link = element('a', '', 'Daily forecast');
+    link.href = '#dec-' + day + '-weather';
+    guide.append(message, link);
+    const view = { stops: [], message };
+    timelines.push(view);
+
+    function addStop(event) {
+      const start = /^(?:≈\s*|(?:By|After)\s+)?([01]\d|2[0-3]):([0-5]\d)/i.exec(event.time);
+      if (!start || /^(?:Flight|(?:Steam )?Train|Bus|Car)$/i.test(event.mode)) return null;
+      const clock = start[1] + ':' + start[2];
+      const tripDay = day === 28 && clock < '02:00' ? 29 : day;
+      const segment = timelineLocations[tripDay]?.findLast(([from]) => from <= clock);
+      if (!segment?.[1]) return null;
+
+      const [, key, place] = segment;
+      const badge = element('p', 'event-weather');
+      const temperature = element('strong', 'event-weather-temp');
+      const description = element('span', 'event-weather-label');
+      badge.append(temperature, description);
+      const stop = {
+        index: points.findIndex(([name]) => name === key),
+        date: localDate(tripDay),
+        hour: start[1] + ':00',
+        place: place || locations[key].name,
+        badge, temperature, description
+      };
+      view.stops.push(stop);
+      return badge;
+    }
+
+    return { guide, addStop, render: () => renderTimeline(view) };
   }
 
   async function refresh() {
     const now = Date.now();
     if (loading || !navigator.onLine || now - lastAttempt < retryMs ||
-        (snapshot && now - snapshot.fetchedAt < refreshMs)) return;
+        (snapshot?.source === forecastUrl.href && now - snapshot.fetchedAt < refreshMs)) return;
 
     const withinWindow = Object.entries(days).some(([day, keys]) => keys.some(key => {
       const distance = daysAhead(localDate(day), locations[key], now);
@@ -279,6 +355,7 @@
   }
 
   window.tripWeatherSection = section;
+  window.tripWeatherTimeline = timeline;
   window.addEventListener('online', () => { renderAll(); refresh(); });
   window.addEventListener('offline', renderAll);
   document.addEventListener('visibilitychange', () => {

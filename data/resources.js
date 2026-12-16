@@ -6,7 +6,8 @@ window.tripResources = [
     "anchors": [
       { "label": "Dec 18 · Klook Shinkansen ticket pickup", "href": "#dec-18-stop-31" },
       { "label": "Dec 19 · Klook pickup if still needed", "href": "#dec-19-stop-3" },
-      { "label": "Dec 20 · Tadami ticket-counter script", "href": "#dec-20-stop-25" }
+      { "label": "Dec 20 · Tadami ticket-counter script", "href": "#dec-20-stop-25" },
+      { "label": "Aizu Bus one-day pass guide", "href": "#aizu-bus-pass" }
     ],
     "notes": [
       {
@@ -476,6 +477,7 @@ window.tripResources = [
       }
     ],
     "anchors": [
+      {"label": "Aizu Bus one-day pass guide", "href": "#aizu-bus-pass"},
       {"label": "Dec 19 · Bus to Sazaedō", "href": "#dec-19-stop-13"},
       {"label": "Dec 19 · Bus to Tsuruga Castle", "href": "#dec-19-stop-17"},
       {"label": "Dec 22 · Bus to Takinoyu", "href": "#dec-22-stop-26"},
@@ -503,6 +505,62 @@ window.tripResources = [
         "items": [
           "10:35–10:55 on green Haikara-san 383, after a slow morning and checkout. Wait at Takinoyu-mae (瀧の湯前) by 10:25 and ride to JR Aizu-Wakamatsu Station (会津若松駅前).",
           "This leaves 35 minutes before the 11:30 JR rapid to Kōriyama. Use the weekday Haikara-san timetable. Ask reception for a taxi if the bus is disrupted."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aizu-bus-pass",
+    "title": "Haikara-san and Akabe one-day pass",
+    "intro": "¥700 for adults and ¥350 for children ages 6–12. Ride either Aizu-Wakamatsu city loop as often as you like on the same calendar day. Adult single fares are ¥250, so the pass saves money from the third ride.",
+    "links": [
+      {
+        "label": "Buy the digital pass on RYDE",
+        "url": "https://pass.ryde-go.com/products/41N3XL4SN13Q"
+      },
+      {
+        "label": "Official fares and pass discounts",
+        "url": "https://www.aizubus.com/rosen/machinaka-shuyu"
+      }
+    ],
+    "anchors": [
+      {"label": "English route map and timetables", "href": "#aizu-bus"},
+      {"label": "Dec 19 · First Akabe ride and Japanese script", "href": "#dec-19-stop-13"}
+    ],
+    "notes": [
+      {
+        "title": "Buy and use the pass",
+        "items": [
+          "Paper pass. Buy it before boarding at the Wakamatsu Station Bus Terminal counter (06:20–18:30 JST) or the station-front bus information desk (09:30–14:30 JST). Both are near JR Aizu-Wakamatsu Station. The loops leave from bay 4 outside the JR station.",
+          "Digital pass. Buy through RYDE or find まちなか周遊バス１日フリー乗車券 in Samurai MaaS. Activate the pass on the day you ride. RYDE expires at 23:59 JST that day.",
+          "Board through the front and take a numbered slip if the machine issues one. When you get off at the front, put the slip in the fare box and show the driver your paper pass or active ticket screen."
+        ],
+        "links": [
+          {
+            "label": "Bus terminal location",
+            "url": "https://www.aizubus.com/company/map_wakamatsu_station_bus_terminal"
+          },
+          {
+            "label": "Official counter hours",
+            "url": "https://www.fukushima-koutu.co.jp/previous-news/article.html?news=3369"
+          },
+          {
+            "label": "Samurai MaaS mobile ticket shop",
+            "url": "https://app.samurai.ms/ja/"
+          },
+          {
+            "label": "Operator riding instructions",
+            "url": "https://www.aizubus.com/sightseeing/bus/aizu-in_sendai"
+          }
+        ]
+      },
+      {
+        "title": "Which fare to use on this trip",
+        "items": [
+          "Dec 19. Pay ¥500 total for the two scheduled red Akabe rides to Iimoriyama-shita and Tsurugajō Iriguchi. If you add a third loop ride, the ¥700 pass saves ¥50 on fares.",
+          "Dec 21. Pay the JR Tadami Line and Mishima town bus fares separately. If you switch to the Aizu weather backup and take only the planned Akabe ride, pay ¥250.",
+          "Dec 22 and 23. Pay ¥250 per day for the single scheduled Haikara-san ride. Each day needs its own fare.",
+          "At Tsuruga Castle the pass gives 10% off the combined castle keep and Rinkaku ticket. Check the operator’s list for other participating attractions and shops."
         ]
       }
     ]

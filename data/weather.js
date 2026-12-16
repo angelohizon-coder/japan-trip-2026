@@ -167,5 +167,38 @@ window.tripWeather = {
     27: ['tokyo'],
     28: ['tokyo', 'haneda'],
     29: ['haneda', 'manila']
+  },
+  // Start times are local to the stop. A null entry ends coverage between destinations.
+  timelineLocations: {
+    17: [['06:00', 'manila'], ['09:05', null], ['14:10', 'haneda'], ['16:40', null], ['17:17', 'tokyo']],
+    18: [['00:00', 'tokyo'], ['09:38', null], ['10:25', 'yokohama'], ['20:15', null], ['21:04', 'tokyo']],
+    19: [['00:00', 'tokyo'], ['08:07', null], ['11:21', 'aizu']],
+    20: [['00:00', 'aizu'], ['09:02', null], ['10:50', 'ouchiJuku'], ['12:35', null], ['14:08', 'aizu']],
+    21: [
+      ['00:00', 'aizu'], ['06:08', null], ['07:29', 'tadami', 'Mishima area'],
+      ['08:15', 'tadami'], ['10:30', 'tadami', 'Mishima area'], ['12:57', null], ['14:15', 'aizu']
+    ],
+    22: [
+      ['00:00', 'aizu'], ['08:14', null], ['08:30', 'kitakata'], ['13:52', null],
+      ['14:08', 'aizu'], ['15:00', null], ['15:35', 'higashiyama']
+    ],
+    23: [
+      ['00:00', 'higashiyama'], ['10:35', null], ['10:55', 'aizu'],
+      ['11:30', null], ['15:38', 'utsunomiya']
+    ],
+    24: [
+      ['00:00', 'utsunomiya'], ['07:38', null], ['08:20', 'nikko', 'Nikkō area'],
+      ['08:51', 'nikko'], ['12:36', 'nikko', 'Nikkō area'], ['13:03', null],
+      ['14:06', 'kinugawa'], ['15:06', null], ['17:02', 'utsunomiya']
+    ],
+    25: [['00:00', 'utsunomiya'], ['07:38', null], ['09:25', 'nasu'], ['13:43', null], ['15:38', 'utsunomiya']],
+    26: [
+      ['00:00', 'utsunomiya'], ['08:25', null], ['08:49', 'wakayamaFarm'], ['10:41', null],
+      ['11:02', 'utsunomiya'], ['11:20', null], ['12:42', 'ashikagaFlowerPark', 'Ashikaga area'],
+      ['16:22', 'ashikagaFlowerPark'], ['19:50', null], ['21:13', 'utsunomiya']
+    ],
+    27: [['00:00', 'utsunomiya'], ['07:18', null], ['09:22', 'tokyo']],
+    28: [['00:00', 'tokyo'], ['16:58', null], ['17:14', 'haneda', 'Haneda area'], ['19:43', 'haneda']],
+    29: [['00:00', 'haneda'], ['01:35', null], ['05:25', 'manila']]
   }
 };
