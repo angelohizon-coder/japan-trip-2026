@@ -110,7 +110,7 @@
       title: 'Directions to the Ekitabi Desk',
       activity: 'Aizu-Wakamatsu platform 2 to the Ekitabi Desk',
       action: 'Show staff the directions question',
-      phrase: 'すみません。\nにばんせんから、えきたびですくまで どうやって いけば いいですか？\nじゅうにがつ はつかに つかう おおうちじゅくの わりびききっぷを かいたいです。',
+      phrase: 'すみません。\n2ばんせんから、駅たびデスクまで どうやって 行けば いいですか？\n12月20日に 使う おおうちじゅくの わりびききっぷを 買いたいです。',
       meaning: 'Excuse me. How do I get from platform 2 to the Ekitabi Desk? I would like to buy the Ōuchi-juku discount pass for December 20.'
     },
     20: {
@@ -118,7 +118,7 @@
       title: 'Tadami Line tickets',
       activity: 'Buy Dec 21 Tadami Line tickets',
       action: 'Show ticket request in Japanese',
-      phrase: 'すみません。じゅうにがつ にじゅういちにちに つかう ただみせんの きっぷを おねがいします。\nあいづわかまつから あいづみやしたまでの かたみちを いちまい。\nあいづみやしたから あいづわかまつまでの かたみちも いちまい おねがいします。\n\nどちらも じゅうにがつ にじゅういちにちに つかえますか？',
+      phrase: 'すみません。12月21日に 使う ただみせんの きっぷを おねがいします。\nあいづわかまつから あいづみやしたまでの かたみちを いちまい。\nあいづみやしたから あいづわかまつまでの かたみちも いちまい おねがいします。\n\nどちらも 12月21日に 使えますか？',
       meaning: 'Excuse me. I’d like Tadami Line tickets for December 21. One one-way ticket from Aizu-Wakamatsu to Aizu-Miyashita, and one one-way ticket from Aizu-Miyashita to Aizu-Wakamatsu, please. Can I use both tickets on December 21?'
     },
     24: {
@@ -126,7 +126,7 @@
       title: 'Tobu-Nikkō steam train platform',
       activity: 'SL Taiju Futara 72 · Tobu-Nikkō → Kinugawa-Onsen',
       action: 'Show staff the platform question',
-      phrase: '13時03分発、鬼怒川温泉行きの「SL大樹ふたら72号」は、東武日光駅の何番線から発車しますか？',
+      phrase: '13時03分発、きぬがわおんせん行きの 「エスエル たいじゅ ふたら72ごう」は、\nとうぶにっこう駅の 何ばんせんから 発車しますか？',
       meaning: 'Which platform at Tobu-Nikkō does the 13:03 SL Taiju Futara 72 to Kinugawa-Onsen depart from?'
     }
   };
