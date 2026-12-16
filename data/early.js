@@ -690,6 +690,11 @@ window.tripDays = (window.tripDays || []).concat([
           "detail": "JR from Tokyo platform 6 to Kannai platform 1."
         },
         {
+          "time": "10:25–20:15",
+          "title": "Yokohama walking loop",
+          "detail": "Kannai → BOOKOFF → Chinatown lunch → Hikawa Maru → waterfront to the museum → Shinko → Ōsanbashi via Bankoku Bridge → Chinatown dinner → Ishikawachō."
+        },
+        {
           "time": "20:15 → ≈21:04",
           "title": "Ishikawachō to Tokyo",
           "detail": "JR from Ishikawachō platform 2 to Tokyo platform 3."
@@ -697,34 +702,34 @@ window.tripDays = (window.tripDays || []).concat([
       ],
       "timed": [
         {
+          "time": "10:35–11:05",
+          "title": "BOOKOFF PLUS",
+          "detail": "4F for used manga. Go straight from Kannai’s North Gate.",
+          "stop": 7
+        },
+        {
           "time": "12:45",
           "title": "Hikawa Maru",
           "detail": "¥300 cash at the ship.",
           "stop": 12
         },
         {
-          "time": "14:05",
-          "title": "BOOKOFF PLUS",
-          "detail": "Used manga on 4F.",
-          "stop": 14
-        },
-        {
           "time": "15:40",
           "title": "Workshop ticket pickup",
           "detail": "Museum kiosk on 1F.",
-          "stop": 16
+          "stop": 18
         },
         {
           "time": "16:30",
           "title": "My CUPNOODLES Factory",
           "status": "Booked",
-          "stop": 22
+          "stop": 20
         },
         {
           "time": "18:30–18:35",
           "title": "YORUNOYO",
           "detail": "Watch from the Ōsanbashi rooftop.",
-          "stop": 26
+          "stop": 24
         }
       ],
       "reservations": [
@@ -732,10 +737,10 @@ window.tripDays = (window.tripDays || []).concat([
           "status": "Booked",
           "title": "My CUPNOODLES Factory",
           "detail": "Present the workshop voucher on 3F by 16:30.",
-          "stop": 22,
+          "stop": 20,
           "related": [
             {
-              "stop": 16,
+              "stop": 18,
               "label": "15:40 ticket pickup"
             }
           ]
@@ -743,17 +748,18 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "status": "Booked",
           "title": "Kayabacho Tsukushi Hotel",
-          "stop": 33
+          "stop": 31
         }
       ],
       "stops": [
         {
-          "title": "Yamashita Park and Hikawa Maru",
-          "stop": 8,
+          "title": "BOOKOFF PLUS Isezaki Mall",
+          "stop": 7,
           "related": [
             {
-              "stop": 12,
-              "label": "NYK Hikawa Maru tour"
+              "day": 27,
+              "stop": 22,
+              "label": "Dec 27 backup · BOOKOFF Akihabara"
             }
           ]
         },
@@ -762,22 +768,28 @@ window.tripDays = (window.tripDays || []).concat([
           "stop": 10,
           "related": [
             {
-              "stop": 27,
+              "stop": 25,
               "label": "Evening Chinatown lanterns"
             }
           ]
         },
         {
-          "title": "BOOKOFF PLUS Isezaki Mall",
-          "stop": 14
+          "title": "Yamashita Park and Hikawa Maru",
+          "stop": 13,
+          "related": [
+            {
+              "stop": 12,
+              "label": "NYK Hikawa Maru tour"
+            }
+          ]
         },
         {
           "title": "CUPNOODLES Museum",
-          "stop": 22
+          "stop": 20
         },
         {
           "title": "Ōsanbashi rooftop",
-          "stop": 26
+          "stop": 24
         }
       ]
     },
@@ -842,81 +854,113 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈10:25–10:28",
-        "title": "Kannai platform 1 to South Gate",
-        "mode": "Walk · 3 min",
+        "time": "≈10:25–10:29",
+        "title": "Kannai platform 1 to North Gate",
+        "mode": "Walk · 3–5 min",
         "status": "Planned",
         "details": [
-          "Kannai P1 → South Gate. Follow signs for Yokohama Stadium."
+          "Use Kannai’s North Gate for BOOKOFF. If you skip the shop, use the South Gate and walk straight to Chinatown."
         ],
         "links": [
           {
             "label": "Station",
             "url": "https://www.jreast.co.jp/estation/stations/540.html"
-          }
-        ]
-      },
-      {
-        "time": "≈10:28–10:32",
-        "title": "Kannai South Gate to Yokohama Stadium",
-        "mode": "Walk · 3–5 min",
-        "status": "Planned",
-        "details": [
-          "Kannai South Gate → Yokohama Stadium Pass the stadium in Yokohama Park."
-        ],
-        "links": [
-          {
-            "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Kannai+Station+South+Exit%2C+Yokohama%2C+Japan&destination=Yokohama+Stadium%2C+Yokohama+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
-          }
-        ]
-      },
-      {
-        "time": "≈10:32–10:45",
-        "title": "Yokohama Stadium to Yamashita Park",
-        "mode": "Walk · 12–15 min",
-        "status": "Planned",
-        "details": [
-          "Yokohama Stadium → Yamashita Park Continue to the waterfront promenade."
-        ],
-        "links": [
-          {
-            "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Yokohama+Stadium%2C+Yokohama+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Yamashita+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
-          }
-        ]
-      },
-      {
-        "time": "10:45–11:25",
-        "title": "Yamashita Park waterfront",
-        "mode": "Visit",
-        "status": "Planned",
-        "details": [
-          "Walk the Yamashita Park waterfront. Leave for Chinatown by 11:25."
-        ],
-        "links": [
-          {
-            "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Yokohama+Stadium%2C+Yokohama+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Yamashita+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
           },
           {
-            "label": "Park access",
-            "url": "https://visitkanagawa.jp/destination/yamashita-park/19"
+            "label": "Skip BOOKOFF · walk to Chinatown",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kannai+Station+South+Exit%2C+Yokohama%2C+Japan&destination=%E7%8E%8B%E5%BA%9C%E4%BA%95%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%2C+185-6+Yamashitacho%2C+Yokohama%2C+Japan&travelmode=walking&waypoints=Yokohama+Stadium%2C+Yokohama+Park%2C+Yokohama%2C+Japan"
           }
         ]
       },
       {
-        "time": "≈11:25–11:35",
-        "title": "Yamashita Park to Wangfujing",
-        "mode": "Walk · 5–10 min",
+        "time": "≈10:29–10:35",
+        "title": "Kannai North Gate to BOOKOFF PLUS",
+        "mode": "Walk · 4–7 min",
         "status": "Planned",
         "details": [
-          "Yamashita Park → Wangfujing Restaurant Head into Chinatown for lunch."
+          "Follow the Marinard underground mall toward Isezaki Mall. BOOKOFF PLUS is about two minutes from the mall entrance, next to Uniqlo. Go up to 4F for manga."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Yamashita+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=%E7%8E%8B%E5%BA%9C%E4%BA%95%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%2C+185-6+Yamashitacho%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kannai+Station+North+Exit%2C+Yokohama%2C+Japan&destination=BOOKOFF+PLUS+Yokohama+Isezaki+Mall%2C+Yokohama%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "BOOKOFF · hours and access",
+            "url": "https://www.bookoff.co.jp/shop/shop20279.html"
+          }
+        ]
+      },
+      {
+        "time": "10:35–11:05",
+        "title": "Used manga at BOOKOFF PLUS",
+        "mode": "Shopping",
+        "status": "Planned",
+        "details": [
+          "Look for used Vol. 1 of RuriDragon, Flying Witch and Frieren on 4F. Target ¥650–¥900 total. Ask staff early and leave by 11:05 for Chinatown lunch.",
+          "If a title is missing or you arrive too late for a quick shop, check BOOKOFF Akihabara during the Dec 27 shopping block."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · BOOKOFF",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Kannai+Station+North+Exit%2C+Yokohama%2C+Japan&destination=BOOKOFF+PLUS+Yokohama+Isezaki+Mall%2C+Yokohama%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "BOOKOFF · hours and access",
+            "url": "https://www.bookoff.co.jp/shop/shop20279.html"
+          },
+          {
+            "label": "BOOKOFF · floor guide",
+            "url": "https://www.isezaki.jp/conts/1/book_off.html"
+          }
+        ],
+        "orders": [
+          {
+            "label": "BOOKOFF PLUS · RuriDragon volume 1",
+            "phrase": "ルリドラゴンの 1かんは、中古で ありますか？",
+            "meaning": "Do you have a used copy of RuriDragon volume 1?"
+          },
+          {
+            "label": "BOOKOFF PLUS · Flying Witch volume 1",
+            "phrase": "ふらいんぐうぃっちの 1かんは、中古で ありますか？",
+            "meaning": "Do you have a used copy of Flying Witch volume 1?"
+          },
+          {
+            "label": "BOOKOFF PLUS · Frieren volume 1",
+            "phrase": "そうそうの フリーレンの 1かんは、中古で ありますか？",
+            "meaning": "Do you have a used copy of Frieren volume 1?"
+          }
+        ],
+        "orderAction": "Ask in Japanese",
+        "progressTime": "14:05–15:05"
+      },
+      {
+        "time": "≈11:05–11:16",
+        "title": "BOOKOFF PLUS to Yokohama Stadium",
+        "mode": "Walk · 8–12 min",
+        "status": "Planned",
+        "details": [
+          "Walk east toward Yokohama Park. Pass the stadium on the way into Chinatown."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=BOOKOFF+PLUS+Yokohama+Isezaki+Mall%2C+Yokohama%2C+Japan&destination=Yokohama+Stadium%2C+Yokohama+Park%2C+Yokohama%2C+Japan&travelmode=walking"
+          }
+        ]
+      },
+      {
+        "time": "≈11:16–11:30",
+        "title": "Yokohama Stadium to Wangfujing",
+        "mode": "Walk · 10–15 min",
+        "status": "Planned",
+        "details": [
+          "Continue from Yokohama Park into Chinatown. Arrive a few minutes before the 11:35 lunch."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Yokohama+Stadium%2C+Yokohama+Park%2C+Yokohama%2C+Japan&destination=%E7%8E%8B%E5%BA%9C%E4%BA%95%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%2C+185-6+Yamashitacho%2C+Yokohama%2C+Japan&travelmode=walking"
           }
         ]
       },
@@ -931,7 +975,7 @@ window.tripDays = (window.tripDays || []).concat([
         "links": [
           {
             "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Yamashita+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=%E7%8E%8B%E5%BA%9C%E4%BA%95%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%2C+185-6+Yamashitacho%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Yokohama+Stadium%2C+Yokohama+Park%2C+Yokohama%2C+Japan&destination=%E7%8E%8B%E5%BA%9C%E4%BA%95%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%2C+185-6+Yamashitacho%2C+Yokohama%2C+Japan&travelmode=walking"
           },
           {
             "label": "Wangfujing",
@@ -981,7 +1025,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Visit",
         "status": "Planned",
         "details": [
-          "Tour the restored NYK Hikawa Maru. Pay ¥300 cash at the ship. Leave for BOOKOFF by 13:30."
+          "Tour the restored NYK Hikawa Maru. Pay ¥300 cash at the ship. Finish around 13:30 for the waterfront walk."
         ],
         "links": [
           {
@@ -1003,118 +1047,56 @@ window.tripDays = (window.tripDays || []).concat([
         "orderAction": "Ask in Japanese"
       },
       {
-        "time": "≈13:30–14:05",
-        "title": "Hikawa Maru to BOOKOFF PLUS",
-        "mode": "Walk · 30–35 min",
+        "time": "13:30–14:00",
+        "title": "Yamashita Park waterfront",
+        "mode": "Visit",
         "status": "Planned",
         "details": [
-          "NYK Hikawa Maru → BOOKOFF PLUS Isezaki Mall. Manga section upstairs."
+          "From Hikawa Maru, stroll west through Yamashita Park. Use the waterfront path for harbor views and photos before continuing toward Shinko."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=NYK+Hikawa+Maru%2C+Yamashita+Park%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=BOOKOFF+PLUS+Yokohama+Isezaki+Mall%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
-          }
-        ]
-      },
-      {
-        "time": "14:05–15:05",
-        "title": "Used manga at BOOKOFF PLUS",
-        "mode": "Shopping",
-        "status": "Planned",
-        "details": [
-          "At BOOKOFF PLUS Isezaki Mall, spend an hour on 4F looking for Vol. 1 of RuriDragon, Flying Witch and Frieren. Leave by 15:05."
-        ],
-        "links": [
-          {
-            "label": "Google Maps · directions",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=NYK+Hikawa+Maru&destination=BOOKOFF+PLUS+Yokohama+Isezaki+Mall&travelmode=walking"
-          }
-        ],
-        "orders": [
-          {
-            "label": "BOOKOFF PLUS · RuriDragon volume 1",
-            "phrase": "ルリドラゴンの 1かんは、中古で ありますか？",
-            "meaning": "Do you have a used copy of RuriDragon volume 1?"
+            "url": "https://www.google.com/maps/dir/?api=1&origin=NYK+Hikawa+Maru%2C+Yokohama%2C+Japan&destination=Yamashita+Park+Central+Plaza%2C+Yokohama%2C+Japan&travelmode=walking"
           },
           {
-            "label": "BOOKOFF PLUS · Flying Witch volume 1",
-            "phrase": "ふらいんぐうぃっちの 1かんは、中古で ありますか？",
-            "meaning": "Do you have a used copy of Flying Witch volume 1?"
-          },
-          {
-            "label": "BOOKOFF PLUS · Frieren volume 1",
-            "phrase": "そうそうの フリーレンの 1かんは、中古で ありますか？",
-            "meaning": "Do you have a used copy of Frieren volume 1?"
+            "label": "Park access",
+            "url": "https://visitkanagawa.jp/destination/yamashita-park/19"
           }
         ],
-        "orderAction": "Ask in Japanese"
+        "progressTime": "10:45–11:25"
       },
       {
-        "time": "≈15:05–15:40",
-        "title": "BOOKOFF PLUS to CUPNOODLES Museum",
+        "time": "≈14:00–14:35",
+        "title": "Yamashita Park to World Porters along the waterfront",
         "mode": "Walk · 25–35 min",
         "status": "Planned",
         "details": [
-          "BOOKOFF PLUS → CUPNOODLES Museum, 1F kiosk."
+          "Follow the Yamashita Rinkō Line Promenade past Zō-no-Hana Park and the Red Brick Warehouse frontage to World Porters. Save the Ōsanbashi rooftop for the evening."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=BOOKOFF+PLUS+Yokohama+Isezaki+Mall%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Cup+Noodles+Museum+Yokohama%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Yamashita+Park+Central+Plaza%2C+Yokohama%2C+Japan&destination=Tully%E2%80%99s+Coffee+Yokohama+World+Porters%2C+Yokohama%2C+Japan&travelmode=walking&waypoints=Yamashita+Rinko+Line+Promenade%2C+Yokohama%2C+Japan%7CZou-no-Hana+Park%2C+Yokohama%2C+Japan%7CYokohama+Red+Brick+Warehouse%2C+Yokohama%2C+Japan"
+          },
+          {
+            "label": "Yokohama waterfront walking map",
+            "url": "https://www.yokohamajapan.com/maps/BarrierFreeAccessMap_BayArea_202503.pdf#page=1"
           }
         ]
       },
       {
-        "time": "15:40",
-        "title": "Collect CUPNOODLES tickets",
-        "mode": "Visit",
-        "status": "Booked",
-        "details": [
-          "Collect both workshop tickets at the 1F kiosk."
-        ],
-        "links": [
-          {
-            "label": "Google Maps · directions",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=BOOKOFF+PLUS+Yokohama+Isezaki+Mall&destination=Cup+Noodles+Museum+Yokohama&travelmode=walking"
-          }
-        ],
-        "orders": [
-          {
-            "label": "Pick up both workshop tickets",
-            "phrase": "よやくした 二つの 体験の チケットは、この きかいで うけとれますか？",
-            "meaning": "Can I pick up the tickets for both workshops I booked at this machine?"
-          }
-        ],
-        "orderAction": "Ask in Japanese"
-      },
-      {
-        "time": "≈15:44–15:50",
-        "title": "CUPNOODLES Museum to Tully’s",
-        "mode": "Walk · 5–10 min",
-        "status": "Planned",
-        "details": [
-          "Museum 1F → Tully’s, Yokohama World Porters 2F."
-        ],
-        "links": [
-          {
-            "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Cup+Noodles+Museum+Yokohama%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Tully%E2%80%99s+Coffee+Yokohama+World+Porters%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
-          }
-        ]
-      },
-      {
-        "time": "15:50–16:15",
+        "time": "14:35–15:05",
         "title": "Tully’s coffee and restroom break",
         "mode": "Café",
         "status": "Planned",
         "details": [
-          "Sit at Tully’s on 2F and use the mall restroom. If there’s a queue, use the museum restroom. Leave by 16:15 to reach the workshop on 3F."
+          "Sit at Tully’s on World Porters 2F and use the mall restroom. If there’s a queue, use the museum restroom later. Leave the mall by 15:25 for ticket pickup."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Cup+Noodles+Museum+Yokohama%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Tully%E2%80%99s+Coffee+Yokohama+World+Porters%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Yamashita+Park+Central+Plaza%2C+Yokohama%2C+Japan&destination=Tully%E2%80%99s+Coffee+Yokohama+World+Porters%2C+Yokohama%2C+Japan&travelmode=walking"
           },
           {
             "label": "Tully’s at World Porters",
@@ -1136,52 +1118,83 @@ window.tripDays = (window.tripDays || []).concat([
             "phrase": "ここで いただきます。おすすめの 飲み物は 何ですか？",
             "meaning": "For here, please. What drink do you recommend?"
           }
-        ]
+        ],
+        "progressTime": "15:50–16:15"
       },
       {
-        "time": "≈16:04–16:10",
+        "time": "≈15:05–15:20",
         "title": "World Porters stamp rally detour",
         "mode": "Walk · 6 min",
         "status": "Optional",
         "details": [
-          "Tully’s (2F) → VS PARK (4F), World Porters. Take this optional stamp-rally detour only if ahead of schedule."
+          "If ahead of schedule, go from Tully’s on 2F to the Jinshi standee beside VS PARK on 4F. Leave World Porters by 15:25."
         ],
         "links": [
           {
             "label": "Floors",
             "url": "https://www.yim.co.jp/floorguide/"
           }
-        ]
+        ],
+        "progressTime": "≈16:04–16:10"
       },
       {
-        "time": "≈16:15–16:22",
+        "time": "≈15:25–15:35",
         "title": "World Porters to CUPNOODLES Museum",
         "mode": "Walk · 5–10 min",
         "status": "Planned",
         "details": [
-          "World Porters → CUPNOODLES Museum entrance from the café or stamp rally."
+          "Cross from World Porters to the CUPNOODLES Museum. Go to the 1F kiosk for the 15:40 ticket pickup."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Tully%E2%80%99s+Coffee+Yokohama+World+Porters%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Cup+Noodles+Museum+Yokohama%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "progressTime": "≈16:15–16:22"
       },
       {
-        "time": "≈16:22–16:30",
+        "time": "15:40",
+        "title": "Collect CUPNOODLES tickets",
+        "mode": "Visit",
+        "status": "Booked",
+        "details": [
+          "Collect both workshop tickets at the 1F kiosk."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · walk",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Yokohama+World+Porters%2C+Yokohama%2C+Japan&destination=CUPNOODLES+MUSEUM+YOKOHAMA%2C+Yokohama%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Museum access",
+            "url": "https://www.cupnoodles-museum.jp/en/yokohama/guide/access/"
+          }
+        ],
+        "orders": [
+          {
+            "label": "Pick up both workshop tickets",
+            "phrase": "よやくした 二つの 体験の チケットは、この きかいで うけとれますか？",
+            "meaning": "Can I pick up the tickets for both workshops I booked at this machine?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
+      },
+      {
+        "time": "≈15:45–16:25",
         "title": "Museum entrance to My CUPNOODLES Factory",
         "mode": "Walk · 8 min",
         "status": "Planned",
         "details": [
-          "CUPNOODLES Museum entrance → My CUPNOODLES Factory. Scan the admission ticket on 2F and show the workshop voucher on 3F."
+          "Scan the museum admission ticket on 2F. If early, use the restroom or look around the exhibits briefly, then head to the workshop on 3F by 16:25. Show the voucher for the booked 16:30 start."
         ],
         "links": [
           {
             "label": "Floors",
             "url": "https://www.cupnoodles-museum.jp/uploads/2026/01/yokohama-brochure_en-202601.pdf#page=7"
           }
-        ]
+        ],
+        "progressTime": "≈16:22–16:30"
       },
       {
         "time": "16:30–17:30",
@@ -1235,12 +1248,12 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "17:45–18:35",
+        "time": "17:45–17:55",
         "title": "Christmas Gate at Shinko Central Square",
         "mode": "Visit",
         "status": "Planned",
         "details": [
-          "Browse the free Christmas Gate, then leave around 18:00 for Ōsanbashi rooftop. If time is short, watch the synchronized lights from Shinko Central Square."
+          "Browse the free Christmas Gate. Leave by 17:55 for the Ōsanbashi rooftop, or stay for the synchronized 18:30–18:35 show if you’re running late or want a shorter walk."
         ],
         "links": [
           {
@@ -1255,22 +1268,29 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "YORUNOYO program",
             "url": "https://yorunoyo.yokohama/en/news/yorunoyo2026-shosai/"
           }
-        ]
+        ],
+        "progressTime": "17:45–18:35"
       },
       {
-        "time": "≈18:00–18:25",
+        "time": "≈17:55–18:25",
         "title": "Shinko Central Square to Ōsanbashi rooftop",
-        "mode": "Walk · 20–25 min",
+        "mode": "Walk · 25–30 min",
         "status": "Planned",
         "details": [
-          "Shinko Central Square → Ōsanbashi rooftop for YORUNOYO."
+          "Cross Bankoku Bridge and follow Kaigan-dōri past Yokohama Customs to the pier approach. Head up to Ōsanbashi rooftop by 18:25.",
+          "If you stay at Shinko for the show, continue straight to dinner afterwards."
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
+            "label": "Google Maps · via Bankoku Bridge",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Shinko%20Central%20Square%2C%20Yokohama%2C%20Japan&destination=Osanbashi%20Yokohama%20International%20Passenger%20Terminal%20Rooftop%20Plaza%2C%20Yokohama%2C%20Japan&travelmode=walking&waypoints=Bankokubashi%20Bridge%2C%20Yokohama%2C%20Japan%7CYokohama%20Customs%2C%20Kaigandori%2C%20Yokohama%2C%20Japan"
+          },
+          {
+            "label": "Google Maps · direct walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Shinko+Central+Square%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Osanbashi+Yokohama+International+Passenger+Terminal+Rooftop+Plaza%2C+Yokohama%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "progressTime": "≈18:00–18:25"
       },
       {
         "time": "18:30–18:35",
@@ -1278,16 +1298,20 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Event",
         "status": "Planned",
         "details": [
-          "Watch the light-and-music show from Ōsanbashi rooftop. The synchronized lights at Shinko Central Square are the fallback."
+          "Watch the 18:30 show from Ōsanbashi rooftop. If you stayed at the Christmas Gate, watch the synchronized lights at Shinko Central Square instead."
         ],
         "links": [
           {
-            "label": "Google Maps · walk",
-            "url": "https://www.google.com/maps/dir/?api=1&origin=Shinko+Central+Square%2C+Shinko%2C+Naka+Ward%2C+Yokohama%2C+Japan&destination=Osanbashi+Yokohama+International+Passenger+Terminal+Rooftop+Plaza%2C+Yokohama%2C+Japan&travelmode=walking"
+            "label": "Google Maps · via Bankoku Bridge",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Shinko%20Central%20Square%2C%20Yokohama%2C%20Japan&destination=Osanbashi%20Yokohama%20International%20Passenger%20Terminal%20Rooftop%20Plaza%2C%20Yokohama%2C%20Japan&travelmode=walking&waypoints=Bankokubashi%20Bridge%2C%20Yokohama%2C%20Japan%7CYokohama%20Customs%2C%20Kaigandori%2C%20Yokohama%2C%20Japan"
           },
           {
             "label": "YORUNOYO program",
             "url": "https://yorunoyo.yokohama/en/news/yorunoyo2026-shosai/"
+          },
+          {
+            "label": "Official show times and viewpoints",
+            "url": "https://yorunoyo.yokohama/en/contents/highlight/"
           }
         ]
       },
@@ -1297,12 +1321,17 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 15–25 min",
         "status": "Planned",
         "details": [
-          "Ōsanbashi rooftop → Fukusei Rou via the dragon lantern over Chinatown’s main street."
+          "Ōsanbashi rooftop → Fukusei Rou via the dragon lantern over Chinatown’s main street.",
+          "If you watched from Shinko Central Square, walk straight to Fukusei Rou for dinner."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Osanbashi+Yokohama+International+Passenger+Terminal+Rooftop+Plaza%2C+Yokohama%2C+Japan&destination=%E7%A6%8F%E7%9B%9B%E6%A5%BC%2C+191-4+Yamashitacho%2C+Naka+Ward%2C+Yokohama%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "From Shinko · walk to dinner",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Shinko+Central+Square%2C+Yokohama%2C+Japan&destination=Fukusei+Rou%2C+Yokohama+Chinatown%2C+Yokohama%2C+Japan&travelmode=walking"
           }
         ]
       },
@@ -1466,8 +1495,9 @@ window.tripDays = (window.tripDays || []).concat([
       {
         "title": "BOOKOFF and stamp rally",
         "items": [
-          "Planned · Find Vol. 1 of RuriDragon, Flying Witch and Frieren at BOOKOFF PLUS Yokohama Isezaki Mall, 4F. Store hours are 10:00–22:00.",
-          "Optional · If ahead of schedule after Tully’s, look for Jinshi’s standee beside VS PARK on World Porters 4F. The stamp rally runs Dec 4–20. Leave by 16:15 for the museum."
+          "Planned · Shop at BOOKOFF PLUS Isezaki Mall 4F from 10:35 to 11:05. It opens at 10:00. Ask for used Vol. 1 of RuriDragon, Flying Witch and Frieren and leave by 11:05 for lunch.",
+          "Conditional · If you miss the morning stop or any volumes are out of stock, try BOOKOFF Akihabara Ekimae on Dec 27 during the 14:15–14:55 shopping block.",
+          "Optional · After Tully’s, look for Jinshi’s standee beside VS PARK on World Porters 4F. The stamp rally runs Dec 4–20. Leave the mall by 15:25 for the museum."
         ],
         "links": [
           {
@@ -1481,13 +1511,17 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Floor guide",
             "url": "https://www.isezaki.jp/conts/1/book_off.html"
+          },
+          {
+            "label": "Dec 27 backup · BOOKOFF Akihabara",
+            "url": "https://www.bookoff.co.jp/shop/shop20396.html"
           }
         ]
       },
       {
         "title": "Lights and meal backups",
         "items": [
-          "Conditional · If time is short, see YORUNOYO’s synchronized lights from Shinko Central Square. The Christmas Gate is free. Find the Chinatown dragon lantern en route to dinner. Shunsetsu Tōka lights are on 16:00–23:00, Nov 1–Feb 24.",
+          "Conditional · If you skip the rooftop walk, watch the synchronized 18:30 show from the free Christmas Gate at Shinko Central Square. Then go straight to Chinatown for dinner. Chinatown lanterns are lit 16:00–23:00, Nov 1–Feb 24.",
           "Conditional · If Wangfujing is full, try seafood congee at Shatenki Nigouten or get takeaway dumplings by 11:45. If you are still waiting for dinner at 19:10, get an Edosei pork bun."
         ],
         "links": [

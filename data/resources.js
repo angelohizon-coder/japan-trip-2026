@@ -279,7 +279,8 @@ window.tripResources = [
       {
         "title": "Dec 18 · Yokohama used manga",
         "items": [
-          "14:05–15:05 at BOOKOFF PLUS Yokohama Isezaki Mall 4F. Look for volume 1 of RuriDragon (ルリドラゴン), Flying Witch (ふらいんぐうぃっち) and Frieren (葬送のフリーレン). Target ¥650–¥900 total used. Backup: BOOKOFF Akihabara on Dec 27."
+          "10:35–11:05 at BOOKOFF PLUS Yokohama Isezaki Mall 4F, a short walk from Kannai's North Gate via Marinard. Look for volume 1 of RuriDragon (ルリドラゴン), Flying Witch (ふらいんぐうぃっち) and Frieren (葬送のフリーレン). Target ¥650–¥900 total used.",
+          "If needed, check for the missing volumes at BOOKOFF Akihabara Ekimae during the Dec 27 shopping block. Leave that branch by 14:45 for the café."
         ],
         "links": [
           {

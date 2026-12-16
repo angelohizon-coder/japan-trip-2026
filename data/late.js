@@ -541,7 +541,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Chūō-dōri is car-free 13:00–17:00 in fair weather. Finish shopping for gifts or try Taito HEY. Leave by 14:55. Street hours · Card Rush · BOOKOFF"
+          "If you still need any of the three manga volumes, try BOOKOFF Akihabara Ekimae from about 14:20. The store is by the JR Central Gate and lists hours of 10:00–22:00. Leave BOOKOFF by 14:45 for 2k540.",
+          "Chūō-dōri is car-free 13:00–17:00 in fair weather. If you have the manga, finish shopping for gifts or try Taito HEY. Leave Chūō-dōri by 14:55."
         ],
         "links": [
           {
@@ -559,6 +560,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "BOOKOFF",
             "url": "https://www.bookoff.co.jp/shop/shop20396.html"
+          },
+          {
+            "label": "Walk to BOOKOFF backup",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Gyukatsu+Motomura+Akihabara%2C+1-15-18+Sotokanda%2C+Tokyo&destination=BOOKOFF+Akihabara+Ekimae%2C+Tokyo&travelmode=walking"
           }
         ]
       },
@@ -568,12 +573,16 @@ window.tripDays = (window.tripDays || []).concat([
         "title": "Walk to 2k540",
         "status": "Planned",
         "details": [
-          "Chūō-dōri → Yanaka Coffee, 2k540 Follow the tracks to unit D-2."
+          "Follow the tracks north from Chūō-dōri toward Yanaka Coffee in 2k540, unit D-2. Allow about 10–15 min if starting from BOOKOFF."
         ],
         "links": [
           {
             "label": "Walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Taito+HEY+Akihabara%2C+Tokyo&destination=Yanaka+Coffee+2k540+Aki-Oka+Artisan%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "From BOOKOFF",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=BOOKOFF+Akihabara+Ekimae%2C+Tokyo&destination=Yanaka+Coffee+2k540+Aki-Oka+Artisan%2C+Tokyo&travelmode=walking"
           }
         ]
       },

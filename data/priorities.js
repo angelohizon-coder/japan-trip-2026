@@ -6,9 +6,9 @@ window.tripPriorities = {
     { stop: 20, time: '18:00–18:40', title: 'Pick up collagen tea at Takashimaya', type: 'Main stop', detail: 'Esthe Pro Labo in the New Building, 5F.' }
   ],
   18: [
-    { stop: 16, time: '15:40', title: 'Collect CUPNOODLES workshop tickets', type: 'Ticket pickup', detail: 'Pick them up on 1F before going to the workshop on 3F.' },
-    { stop: 22, time: '16:30', title: 'My CUPNOODLES Factory', type: 'Booked' },
-    { stop: 26, time: '18:30–18:35', title: 'YORUNOYO light-and-music show', type: 'Main stop' }
+    { stop: 18, time: '15:40', title: 'Collect CUPNOODLES workshop tickets', type: 'Ticket pickup', detail: 'Pick them up on 1F before going to the workshop on 3F.' },
+    { stop: 20, time: '16:30', title: 'My CUPNOODLES Factory', type: 'Booked' },
+    { stop: 24, time: '18:30–18:35', title: 'YORUNOYO light-and-music show', type: 'Main stop' }
   ],
   19: [
     { stop: 4, time: '08:07', title: 'Take the Shinkansen to Kōriyama', type: 'Booked', detail: 'Yamabiko 127 / Tsubasa 127 from Tokyo platform 22.' },
