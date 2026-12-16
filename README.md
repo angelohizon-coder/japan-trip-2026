@@ -5,6 +5,7 @@ A static itinerary for December 17–29, 2026. During the trip, the home page se
 - Open **Stops** in the phone’s bottom bar or **Browse stops** in the desktop timeline. Filter by **Must do**, **Rides** or **Japanese**. The Japanese list opens phrases directly.
 - Tap **Short on time?** under the day’s priorities for a suggested shortcut. Check **Haneda route** for the three airport options.
 - Tap **Done** or **Skipped** to move a card to the bottom. **First unmarked** takes you to the earliest remaining stop. Use **Undo** to reverse the last change, or reopen a card by tapping its selected status. Progress stays in this browser for this site address.
+- Tap **Add note** on an activity, then **Save note**. You can edit it any time or remove it by clearing the text and saving. Notes stay in the current browser and work offline.
 
 To take the trip offline, visit the HTTPS site or the localhost preview while connected. In **Trip resources**, choose **Save for offline** and wait for confirmation, then reopen the same site address in that browser. The itinerary and photos are saved locally. External maps and booking pages require a connection.
 

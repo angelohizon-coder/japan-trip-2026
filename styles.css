@@ -225,7 +225,20 @@ h4 { line-height: 1.25; }
 .linked-map { background: #e8eee5; border-color: #c6d3c5; }
 .event .linked-map:first-child { color: white; background: var(--green); border-color: var(--green); }
 .link-arrow { flex: 0 0 auto; }
-.activity-progress { display: flex; gap: 7px; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 11px; padding-top: 5px; }
+.event-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px; border-top: 1px solid var(--line); margin-top: 11px; padding-top: 5px; }
+.activity-progress { display: flex; gap: 7px; flex-wrap: wrap; }
+.activity-note-toggle, .activity-note-buttons button { min-height: 48px; padding: 5px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--white); color: var(--green); font-size: .85rem; font-weight: 740; cursor: pointer; }
+.activity-note-toggle { margin-left: auto; background: transparent; border-color: transparent; text-decoration: underline; }
+.activity-note { margin-top: 6px; padding: 9px 11px; border-radius: 6px; background: #e8eee5; color: var(--green); font-size: .9rem; }
+.activity-note-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.activity-note-editor { display: grid; gap: 6px; margin-top: 6px; padding: 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); }
+.activity-note-editor label { color: var(--green); font-size: .9rem; font-weight: 750; }
+.activity-note-editor textarea { width: 100%; min-width: 0; min-height: 5rem; padding: 8px 9px; border: 1px solid #a7afa0; border-radius: 6px; background: var(--white); color: var(--ink); font: inherit; resize: vertical; }
+.activity-note-hint, .activity-note-error { font-size: .82rem; color: var(--muted); }
+.activity-note-error { color: var(--red-dark); }
+.activity-note-error:empty { display: none; }
+.activity-note-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+.activity-note-buttons button[type="submit"] { background: var(--green); border-color: var(--green); color: white; }
 .progress-button { display: inline-flex; gap: 6px; align-items: center; min-height: 48px; padding: 4px 8px; border: 1px solid transparent; border-radius: 6px; color: var(--muted); background: transparent; cursor: pointer; font-size: .8rem; font-weight: 750; }
 .progress-mark { display: grid; width: 19px; height: 19px; place-items: center; border: 1px solid #a9a599; border-radius: 4px; font-size: .78rem; line-height: 1; color: transparent; }
 .progress-button:hover { background: var(--paper); }

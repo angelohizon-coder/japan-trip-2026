@@ -244,11 +244,11 @@
   function addStaffTools(panel, container, staffCard) {
     container.append(phraseButton(staffCard, 'Show station staff'));
     const name = [...panel.querySelectorAll('.event h4')].find(heading => heading.textContent === staffCard.activity);
-    const progress = name?.closest('.event').querySelector('.activity-progress');
-    if (progress) {
+    const actions = name?.closest('.event').querySelector('.event-actions');
+    if (actions) {
       const button = phraseButton(staffCard, staffCard.action);
       button.classList.add('travel-staff-inline');
-      progress.before(button);
+      actions.before(button);
     }
   }
 
@@ -256,8 +256,8 @@
     for (const [index, event] of timeline.entries()) {
       if (!event.orders?.length) continue;
       const stopId = `${section.id}-stop-${index + 1}`;
-      const progress = document.getElementById(stopId)?.querySelector('.activity-progress');
-      if (!progress) continue;
+      const actions = document.getElementById(stopId)?.querySelector('.event-actions');
+      if (!actions) continue;
       const button = phraseButton({
         id: `${stopId}-order`,
         title: event.title,
@@ -265,7 +265,7 @@
         optionLabel: event.orderAction ? 'Choose a phrase' : 'Meal option'
       }, event.orderAction || 'Order in Japanese');
       button.classList.add('travel-staff-inline');
-      progress.before(button);
+      actions.before(button);
     }
   }
 

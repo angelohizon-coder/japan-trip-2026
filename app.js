@@ -14,6 +14,8 @@ const dateAnchors = new Map();
 const progressControls = new Map();
 const priorityLabels = new Map();
 const progressStorage = 'japan-trip-2026.activity-progress';
+const noteStoragePrefix = 'japan-trip-2026.activity-note:';
+const noteViews = new Map();
 const activityProgress = readProgress();
 let selected = days[0]?.day;
 
@@ -203,7 +205,7 @@ document.querySelector('#undo-progress-change').addEventListener('click', () => 
   progressAnnouncement.textContent = 'Progress change undone';
 });
 
-function addProgress(card, event, key, updateTimeline) {
+function addProgress(card, actions, event, key, updateTimeline) {
   const group = element('div', 'activity-progress');
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', `Progress for ${event.title}`);
@@ -239,8 +241,108 @@ function addProgress(card, event, key, updateTimeline) {
   }
 
   showProgress(control, activityProgress.get(key) || '');
-  card.append(group);
+  actions.append(group);
 }
+
+function addActivityNote(card, actions, event, key) {
+  const storageKey = noteStoragePrefix + key;
+  const note = element('div', 'activity-note');
+  note.hidden = true;
+  const preview = element('p', 'activity-note-text');
+  note.append(element('strong', '', 'My note'), preview);
+
+  const toggle = element('button', 'activity-note-toggle');
+  toggle.type = 'button';
+  toggle.setAttribute('aria-expanded', 'false');
+  const editor = element('form', 'activity-note-editor');
+  editor.id = `${card.id}-note-editor`;
+  editor.hidden = true;
+  toggle.setAttribute('aria-controls', editor.id);
+  const input = element('textarea');
+  input.id = `${card.id}-note`;
+  input.rows = 3;
+  input.maxLength = 1000;
+  const label = element('label', '', 'My note');
+  label.htmlFor = input.id;
+  const hint = element('p', 'activity-note-hint');
+  hint.id = `${input.id}-hint`;
+  input.setAttribute('aria-describedby', hint.id);
+  const error = element('p', 'activity-note-error');
+  error.setAttribute('role', 'alert');
+  const buttons = element('div', 'activity-note-buttons');
+  const save = element('button', '', 'Save note');
+  save.type = 'submit';
+  const cancel = element('button', '', 'Cancel');
+  cancel.type = 'button';
+  buttons.append(save, cancel);
+  editor.append(label, input, hint, error, buttons);
+
+  function render(value) {
+    const action = value ? 'Edit note' : 'Add note';
+    toggle.textContent = action;
+    toggle.setAttribute('aria-label', `${action} for ${event.title}`);
+    preview.textContent = value;
+    note.hidden = !value || !editor.hidden;
+    hint.textContent = value
+      ? 'Saved in this browser. To remove the note, clear the text and save.'
+      : 'Saved only in this browser.';
+  }
+
+  function closeEditor() {
+    editor.hidden = true;
+    note.hidden = !preview.textContent;
+    toggle.setAttribute('aria-expanded', 'false');
+    error.textContent = '';
+    toggle.focus();
+  }
+
+  toggle.addEventListener('click', () => {
+    if (!editor.hidden) {
+      closeEditor();
+      return;
+    }
+    input.value = preview.textContent;
+    editor.hidden = false;
+    note.hidden = true;
+    toggle.setAttribute('aria-expanded', 'true');
+    input.focus();
+    editor.scrollIntoView({ block: 'nearest' });
+  });
+  cancel.addEventListener('click', closeEditor);
+  editor.addEventListener('submit', submission => {
+    submission.preventDefault();
+    const value = input.value.trim();
+    try {
+      if (value) localStorage.setItem(storageKey, value);
+      else localStorage.removeItem(storageKey);
+    } catch {
+      error.textContent = 'This browser couldn’t save your note. You can copy the text before closing.';
+      return;
+    }
+    for (const update of noteViews.get(storageKey)) update(value);
+    closeEditor();
+  });
+
+  const views = noteViews.get(storageKey) || [];
+  views.push(render);
+  noteViews.set(storageKey, views);
+  try {
+    render(localStorage.getItem(storageKey) || '');
+  } catch {
+    render('');
+  }
+  actions.append(toggle);
+  card.append(note, editor);
+}
+
+window.addEventListener('storage', event => {
+  if (event.storageArea !== localStorage) return;
+  for (const [storageKey, views] of noteViews) {
+    if (event.key === storageKey || event.key === null) {
+      for (const render of views) render(event.newValue || '');
+    }
+  }
+});
 
 function jumpToStop(id) {
   const card = document.getElementById(id);
@@ -389,7 +491,10 @@ function eventList(timeline, id, activityDay, resume) {
     if (forecast) card.append(forecast);
     addList(card, displayDetails(event), 'event-details');
     addLinks(card, event.links);
-    addProgress(card, event, key, updateTimeline);
+    const actions = element('div', 'event-actions');
+    card.append(actions);
+    addProgress(card, actions, event, key, updateTimeline);
+    addActivityNote(card, actions, event, key);
     if (!activityProgress.has(key)) events.append(card);
   }
   for (const key of activityProgress.keys()) {
