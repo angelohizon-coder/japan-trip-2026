@@ -198,7 +198,8 @@ window.tripGalleries = {
     {
       "src": "assets/lake-inawashiro-from-nagahama-regional-photo-outside-the-dec-22.jpg",
       "alt": "Lake Inawashiro from Nagahama",
-      "caption": "Lake Inawashiro from Nagahama (regional photo, outside the Dec 21 route)",
+      "caption": "Lake Inawashiro from Nagahama",
+      "description": "Dec 21 lakeside stop if the shore is clear and accessible.",
       "author": "Breakover",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Nagahama_Iwanashiroko.jpg",
       "license": "CC BY-SA 3.0",

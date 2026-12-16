@@ -18,6 +18,8 @@
       { stop: 25, time: '19:00', title: 'JR ticket counter closes', detail: 'Buy the Dec 22 Tadami tickets near the station around 16:40.' }
     ],
     21: [
+      { stop: 32, time: '08:15', title: 'Reach platform 1 for Inawashiro', detail: 'The main JR train leaves at 08:30.' },
+      { stop: 36, time: '13:05', title: 'Head to the return bus stop', detail: 'The bus leaves Nagahama at 13:14 or the Noguchi Museum at 13:18.' },
       { stop: 24, time: '17:50', title: 'Arrive at Tsuru Ga Aizu Honten', detail: 'Dinner is reserved for 18:00.' }
     ],
     22: [

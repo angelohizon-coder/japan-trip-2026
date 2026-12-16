@@ -3563,22 +3563,52 @@ window.tripDays = (window.tripDays || []).concat([
   },
   {
     "day": 21,
-    "title": "Aizu-Wakamatsu rain plan",
+    "title": "Lake Inawashiro and Aizu-Wakamatsu",
     "glance": {
       "route": [
         {
-          "time": "Morning · flexible",
-          "title": "Stay near Washington Hotel and JR Aizu-Wakamatsu",
-          "detail": "Choose a short indoor outing or a rest. The Tadami trip moves to Dec 22."
+          "time": "08:30–09:37",
+          "title": "Aizu-Wakamatsu → Inawashiro",
+          "detail": "08:30 JR from platform 1, then the 09:28 bus. Get off at the Noguchi Museum at 09:34 in wet weather or at Nagahama at 09:37 for lakeside views."
+        },
+        {
+          "time": "13:14 / 13:18",
+          "title": "Local bus to JR Inawashiro",
+          "detail": "Board at Nagahama at 13:14 or at the Noguchi Museum at 13:18. Arrive at the station at 13:26."
+        },
+        {
+          "time": "13:58–14:31",
+          "title": "Inawashiro → Aizu-Wakamatsu",
+          "detail": "Arrive at platform 3 with time before your 18:00 dinner."
         }
       ],
       "timed": [
         {
-          "time": "11:00 · optional",
-          "title": "Suehiro Kaeigura brewery tour",
-          "detail": "Go if the walk is comfortable.",
-          "status": "Optional",
-          "stop": 30
+          "time": "08:30",
+          "title": "Take JR to Lake Inawashiro",
+          "detail": "Check trains, the return bus and local road conditions.",
+          "stop": 32,
+          "related": [{ "stop": 30, "label": "Aizu backup if service is disrupted" }]
+        },
+        {
+          "time": "09:37",
+          "title": "Nagahama waterfront",
+          "detail": "Lake views and possible swans. Take the 10:24 bus to the museum, or visit the villa if the path is safe.",
+          "status": "Conditional",
+          "stop": 33,
+          "related": [{ "stop": 34, "label": "Tenkyōkaku villa" }]
+        },
+        {
+          "time": "10:28 · earlier if wet",
+          "title": "Hideyo Noguchi Museum and World Glassware Gallery",
+          "status": "Conditional",
+          "stop": 35
+        },
+        {
+          "time": "13:58",
+          "title": "Return to Aizu-Wakamatsu",
+          "detail": "Use the 13:14 bus from Nagahama or 13:18 from the museum.",
+          "stop": 36
         },
         {
           "time": "14:50 · optional",
@@ -3617,9 +3647,22 @@ window.tripDays = (window.tripDays || []).concat([
       ],
       "stops": [
         {
-          "title": "Indoor time in Aizu",
-          "detail": "Brewery tour, lunch or station café if you feel like going out.",
-          "stop": 30
+          "title": "Nagahama shore",
+          "detail": "Look for swans and a view of the lake if the weather allows.",
+          "status": "Conditional",
+          "stop": 33
+        },
+        {
+          "title": "Tenkyōkaku",
+          "detail": "A historic Western-style villa near the shore.",
+          "status": "Optional",
+          "stop": 34
+        },
+        {
+          "title": "Noguchi Museum and World Glassware Gallery",
+          "detail": "A cluster of indoor stops for wet weather.",
+          "status": "Conditional",
+          "stop": 35
         },
         {
           "title": "Terminal Café & Shop",
@@ -3916,10 +3959,10 @@ window.tripDays = (window.tripDays || []).concat([
         "time": "Morning · flexible",
         "title": "Easy morning and indoor options in Aizu",
         "mode": "Visit",
-        "status": "Planned",
+        "status": "Conditional",
         "afterStop": 0,
         "details": [
-          "Stay in Aizu-Wakamatsu today. Tadami is on Dec 22. Slow morning near Washington Hotel or the station if it is wet.",
+          "If trains are disrupted or winter road conditions make the lake visit impractical, stay near Washington Hotel or the station. The Tadami outing is on Dec 22.",
           "If the walk is comfortable, try the 11:00 Suehiro Kaeigura brewery tour. Takino’s wappa-meshi is a lunch option; use a station meal if you prefer less walking. Keep the 18:00 Tsuru Ga reservation."
         ],
         "links": [
@@ -3980,6 +4023,135 @@ window.tripDays = (window.tripDays || []).concat([
         ],
         "orderAction": "Ask in Japanese",
         "stopNumber": 31
+      },
+      {
+        "stopNumber": 32,
+        "afterStop": 0.1,
+        "time": "08:30–08:56",
+        "title": "Aizu-Wakamatsu → Inawashiro",
+        "mode": "Train",
+        "status": "Planned",
+        "details": [
+          "Reach Aizu-Wakamatsu platform 1 by 08:15 for the 08:30 JR Rapid Aizu 2. Use an unreserved seat and arrive at Inawashiro at 08:56.",
+          "Take the 09:28 Kin-no-Hashi bus. Get off at Nagahama at 09:37 for the lake or at Noguchi Memorial Museum at 09:34 if you prefer an indoor morning. Check the operator’s weekday service and bring cash.",
+          "If you start later, the 10:20 JR reaches Inawashiro at 10:50. Take a taxi if available. The tourism association estimates ¥3,400 to Nagahama or ¥2,000 to the Noguchi Museum. Confirm the fare before riding.",
+          "For a shorter bus-only lakeside visit, take the 11:30 JR rapid, arriving at 11:58. Transfer to the 12:18 Kin-no-Hashi bus for Nagahama at 12:27. This leaves time for the shore before the 13:14 return."
+        ],
+        "links": [
+          { "label": "08:30 JR Rapid Aizu 2", "url": "https://timetables.jreast.co.jp/en/2612/train/010/010181.html" },
+          { "label": "10:20 JR outbound", "url": "https://timetables.jreast.co.jp/en/2612/train/025/025921.html" },
+          { "label": "11:30 JR rapid", "url": "https://timetables.jreast.co.jp/en/2612/train/025/025911.html" },
+          { "label": "Local bus timetable", "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/07_kitakubo-kinnohashi.pdf?t=1#page=1" },
+          { "label": "Taxi and bus access", "url": "https://www.bandaisan.or.jp/access-2/" },
+          { "label": "Aizu alternative", "url": "#dec-21-stop-30" }
+        ],
+        "orders": [
+          {
+            "label": "Ask for a taxi to Nagahama",
+            "phrase": "いなわしろこの ながはままで おねがいします。いくらぐらいですか？",
+            "meaning": "To Nagahama on Lake Inawashiro, please. About how much will it cost?"
+          },
+          {
+            "label": "Ask for a taxi to the Noguchi Museum",
+            "phrase": "のぐち ひでよ きねんかんまで おねがいします。いくらぐらいですか？",
+            "meaning": "To the Hideyo Noguchi Memorial Museum, please. About how much will it cost?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
+      },
+      {
+        "stopNumber": 33,
+        "afterStop": 0.2,
+        "time": "09:37 · when clear",
+        "progressDay": 23,
+        "progressTime": "After 10:00 checkout · 11:58 train",
+        "progressTitle": "Lake Inawashiro via Nagahama",
+        "title": "Lake Inawashiro at Nagahama",
+        "mode": "Visit",
+        "status": "Conditional",
+        "weatherLocation": "inawashiro",
+        "details": [
+          "Stop at Nagahama for lakeside photos and look for winter swans and ducks. Sightings and mountain views depend on conditions. Use the cleared area and skip icy stretches.",
+          "If also going to the Noguchi Museum, take the 10:24 bus from Nagahama and get off at the museum stop at 10:28. If the shore is windy, wet or icy, make the museum your first stop. On the later 12:27 arrival, stay near the shore and return to the stop by 13:05."
+        ],
+        "links": [
+          { "label": "Station to Nagahama · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Inawashiro+Station%2C+Fukushima&destination=Nagahama+Lake+Inawashiro%2C+Fukushima&travelmode=driving" },
+          { "label": "Nagahama waterfront and winter swans", "url": "https://www.bandaisan.or.jp/sight/swan_nagahama/" },
+          { "label": "Indoor option", "url": "#dec-21-stop-35" }
+        ]
+      },
+      {
+        "stopNumber": 34,
+        "afterStop": 0.3,
+        "time": "Late morning · optional",
+        "title": "Tenkyōkaku historic villa",
+        "mode": "Visit",
+        "status": "Optional",
+        "weatherLocation": "inawashiro",
+        "details": [
+          "Choose the historic Western-style villa in place of the 10:24 bus to the Noguchi Museum. Winter hours are 09:00–16:30, last entry 16:00. Adult admission is ¥370.",
+          "Allow about 10 min on foot each way from Nagahama bus stop, longer in winter. If the uphill path is icy, use a taxi or choose the Noguchi Museum. Leave the villa by 12:45 to reach the 13:14 bus back."
+        ],
+        "links": [
+          { "label": "Nagahama to Tenkyōkaku · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Nagahama+Lake+Inawashiro%2C+Fukushima&destination=Tenkyokaku%2C+Inawashiro%2C+Fukushima&travelmode=walking" },
+          { "label": "Tenkyōkaku visitor information", "url": "https://www.tif.ne.jp/tenkyokaku/index.html" },
+          { "label": "Walking access from Nagahama", "url": "https://www.tif.ne.jp/tenkyokaku/faq.html" }
+        ]
+      },
+      {
+        "stopNumber": 35,
+        "afterStop": 0.4,
+        "time": "10:28–13:05 · indoor option",
+        "title": "Hideyo Noguchi Museum and World Glassware Gallery",
+        "mode": "Visit",
+        "status": "Conditional",
+        "weatherLocation": "inawashiro",
+        "details": [
+          "Reach the Hideyo Noguchi Memorial Museum at 10:28 on the bus from Nagahama, or at 09:34 on the direct bus from the station if the lakeshore is wet or icy. Allow 40–50 min for the birthplace house and main exhibits. Adult admission is ¥800. Winter hours are 09:00–16:30. The separate infectious disease museum is closed in winter.",
+          "Next door, browse the free World Glassware Gallery or have a sausage lunch at Inawashiro Beer Hall. Winter hours are 10:30–16:00. Choose one if time is short. Reach the Noguchi Museum bus stop by 13:08 for the 13:18 return."
+        ],
+        "links": [
+          { "label": "Noguchi Museum · Google Maps", "url": "https://www.google.com/maps/search/?api=1&query=Hideyo+Noguchi+Memorial+Museum%2C+Inawashiro" },
+          { "label": "Opening hours and fees", "url": "https://www.noguchihideyo.or.jp/about/time.html" },
+          { "label": "World Glassware Gallery and Beer Hall hours", "url": "https://www.world-glassware.com/info.html" },
+          { "label": "Inawashiro Beer Hall menu overview", "url": "https://www.bandaisan.or.jp/eat/beerkan/" }
+        ],
+        "orders": [
+          {
+            "label": "Ask for a sausage dish",
+            "phrase": "おすすめの ソーセージは 何ですか？",
+            "meaning": "Which sausage dish do you recommend?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
+      },
+      {
+        "stopNumber": 36,
+        "afterStop": 16.5,
+        "time": "13:14 / 13:18 bus · 13:58 JR",
+        "title": "Inawashiro → Aizu-Wakamatsu",
+        "mode": "Transfer",
+        "status": "Planned",
+        "details": [
+          "Board the station-bound bus at Nagahama at 13:14 or Noguchi Museum at 13:18. Arrive at JR Inawashiro at 13:26. The 13:58 train reaches Aizu-Wakamatsu platform 3 at 14:31.",
+          "If you miss the bus, ask the venue to call a taxi to JR Inawashiro. The 14:52 fallback train reaches Aizu-Wakamatsu at 15:20.",
+          "If no taxi is available, the bus at 15:44 from Nagahama or 15:48 from the museum reaches the station at 15:56. Take the 16:53 train to Aizu-Wakamatsu at 17:21 and go straight to dinner."
+        ],
+        "links": [
+          { "label": "Return bus timetable", "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/07_kitakubo-kinnohashi.pdf?t=1#page=1" },
+          { "label": "13:58 JR return", "url": "https://timetables.jreast.co.jp/en/2612/train/020/022211.html" },
+          { "label": "14:52 JR fallback", "url": "https://timetables.jreast.co.jp/en/2612/train/040/041191.html" },
+          { "label": "16:53 JR emergency return", "url": "https://timetables.jreast.co.jp/en/2612/train/040/041181.html" },
+          { "label": "18:00 dinner", "url": "#dec-21-stop-24" }
+        ],
+        "orders": [
+          {
+            "label": "Ask for a taxi back to the station",
+            "phrase": "すみません。いなわしろ駅までの タクシーを よんで いただけますか？",
+            "meaning": "Could you call a taxi to Inawashiro Station for me?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       }
     ],
     "notes": [

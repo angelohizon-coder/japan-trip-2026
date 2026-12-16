@@ -28,6 +28,13 @@ window.tripWeather = {
       region: 'JP',
       forecastArea: '070000'
     },
+    inawashiro: {
+      name: 'Lake Inawashiro · Nagahama',
+      latitude: 37.522,
+      longitude: 140.046,
+      region: 'JP',
+      forecastArea: '070000'
+    },
     ouchiJuku: {
       name: 'Ōuchi-juku',
       latitude: 37.3337,
@@ -158,7 +165,7 @@ window.tripWeather = {
     18: ['yokohama'],
     19: ['aizu'],
     20: ['ouchiJuku', 'aizu'],
-    21: ['aizu'],
+    21: ['aizu', 'inawashiro'],
     22: ['aizu', 'tadami', 'kitakata', 'higashiyama'],
     23: ['higashiyama', 'utsunomiya'],
     24: ['nikko', 'kinugawa'],

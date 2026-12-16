@@ -808,16 +808,12 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Check in at Takinoyu. Confirm your kaiseki sitting, evening show, Dec 23 breakfast time and the checkout deadline for your booked plan. If you want to see Lake Inawashiro after checkout, ask about a taxi now using the Dec 23 lake card."
+          "Check in at Takinoyu. Confirm your kaiseki sitting, evening show, Dec 23 breakfast time and the checkout deadline for your booked plan."
         ],
         "links": [
           {
             "label": "Walking map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%BB%9D%E3%81%AE%E6%B9%AF%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E5%BA%84%E5%8A%A9%E3%81%AE%E5%AE%BF+%E7%80%A7%E3%81%AE%E6%B9%AF%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
-          },
-          {
-            "label": "Dec 23 lake taxi · details and Japanese",
-            "url": "#dec-23-stop-29"
           }
         ]
       },
@@ -1972,13 +1968,6 @@ window.tripDays = (window.tripDays || []).concat([
           "stop": 4
         },
         {
-          "time": "After checkout",
-          "title": "Lake Inawashiro taxi detour",
-          "detail": "If the taxi is confirmed, stop at Nagahama and board the same rapid train at Inawashiro at 11:58.",
-          "status": "Conditional",
-          "stop": 29
-        },
-        {
           "time": "15:38",
           "title": "Arrive in Utsunomiya",
           "detail": "Ask for the Wakayama pass at JR West Exit on your way to Smile Hotel. If there’s a queue, drop your bags first.",
@@ -2161,10 +2150,6 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Takinoyu checkout",
             "url": "https://shousuke.com/faq/"
-          },
-          {
-            "label": "Optional lake stop after checkout",
-            "url": "#dec-23-stop-29"
           }
         ]
       },
@@ -2717,33 +2702,6 @@ window.tripDays = (window.tripDays || []).concat([
             "url": "#dec-23-stop-18"
           }
         ]
-      },
-      {
-        "time": "After 10:00 checkout · 11:58 train",
-        "title": "Lake Inawashiro via Nagahama",
-        "mode": "Transfer",
-        "status": "Conditional",
-        "afterStop": 4.5,
-        "details": [
-          "Decide at Takinoyu check-in on Dec 22. If reception confirms the fare, the pickup just after 10:00 and clear winter access to Nagahama, ask the same taxi to wait during a short lakeside stop and then take you and your luggage to JR Inawashiro Station. Enjoy the ryokan until your checkout.",
-          "Aim to reach JR Inawashiro by 11:40. Buy the ticket from Inawashiro and take the 11:58 Rapid 3236M to Kōriyama at 12:36. This is the same train you would have boarded at Aizu-Wakamatsu. Keep the 12:50 onward connection.",
-          "If a taxi or winter access is uncertain, follow the 10:35 bus and 11:30 train as planned. If you miss the 11:58 after committing to the detour, check the later JR connections at Inawashiro."
-        ],
-        "links": [
-          { "label": "Taxi via Nagahama · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Shousuke+no+Yado+Takinoyu%2C+Aizuwakamatsu&destination=Inawashiro+Station%2C+Fukushima&waypoints=Lake+Inawashiro+Nagahama%2C+Fukushima&travelmode=driving" },
-          { "label": "Lake Inawashiro access", "url": "https://www.bandaisan.or.jp/access-2/" },
-          { "label": "11:58 JR train timetable", "url": "https://timetables.jreast.co.jp/en/2612/train/025/025911.html" },
-          { "label": "Default 10:35 bus", "url": "#dec-23-stop-6" },
-          { "label": "Resume at Kōriyama", "url": "#dec-23-stop-11" }
-        ],
-        "orders": [
-          {
-            "label": "Ask Takinoyu to arrange the lake taxi",
-            "phrase": "明日の 朝10時すぎに タクシーを おねがいできますか？ いなわしろこの ながはまに 少し よってから、11時40分までに いなわしろ駅に つきたいです。いくらですか？",
-            "meaning": "Could you arrange a taxi for shortly after 10 tomorrow morning? I’d like to stop briefly at Nagahama on Lake Inawashiro and reach Inawashiro Station by 11:40. How much would it cost?"
-          }
-        ],
-        "orderAction": "Ask in Japanese"
       }
     ],
     "notes": [
@@ -6401,5 +6359,6 @@ window.tripDays = (window.tripDays || []).concat([
   }
 ]);
 
-// Keep existing links to the moved Tadami activities working.
+// Keep existing links to moved activities working.
 window.tripStopRedirects = new Map([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 29].map(stop => [`dec-21-stop-${stop}`, `dec-22-stop-${stop + 39}`]));
+window.tripStopRedirects.set('dec-23-stop-29', 'dec-21-stop-33');

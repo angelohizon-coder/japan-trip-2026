@@ -23,6 +23,8 @@ window.tripPriorities = {
     { stop: 33, time: 'After dinner', title: 'Leave laundry with reception', type: 'If accepted', detail: 'Drop it off for Monday processing only if the hotel confirms evening pickup.' }
   ],
   21: [
+    { stop: 32, time: '08:30–08:56', title: 'Take the train to Lake Inawashiro', type: 'Main stop', detail: 'Connect to the 09:28 bus. Start at Nagahama if clear or the Noguchi Museum if wet.' },
+    { stop: 36, time: '13:58–14:31', title: 'Return to Aizu-Wakamatsu', type: 'Connection', detail: 'Catch the 13:14 bus from Nagahama or 13:18 from the Noguchi Museum.' },
     { stop: 24, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' },
     { stop: 31, time: 'After dinner', title: 'Collect laundry at reception', type: 'If dropped off' }
   ],
@@ -35,7 +37,7 @@ window.tripPriorities = {
   ],
   23: [
     { stop: 4, time: 'Until 10:00', title: 'Enjoy Takinoyu until checkout', type: 'Main stop', detail: 'Take a morning soak, leave time for your breakfast sitting, and confirm the checkout time on your booking.' },
-    { stop: 10, time: '11:30–15:38', title: 'Take the local trains to Utsunomiya', type: 'Connection', detail: 'Change at Kōriyama, Shin-Shirakawa and Kuroiso. If the lake taxi is confirmed, join the 11:30 train at Inawashiro at 11:58.' },
+    { stop: 10, time: '11:30–15:38', title: 'Take the local trains to Utsunomiya', type: 'Connection', detail: 'Change at Kōriyama, Shin-Shirakawa and Kuroiso.' },
     { stop: 19, time: 'JR West Exit', title: 'Buy the Wakayama Farm pass', type: 'For Dec 26', detail: 'Ask at the tourist information center on arrival, or after dropping your bags if there’s a queue.' },
     { stop: 26, time: '17:45', title: 'Gyoza dinner at Aogen PASEO', type: 'Walk-in' }
   ],
@@ -71,7 +73,7 @@ window.tripShortcuts = {
   18: { stop: 17, text: 'Skip the stamp rally. Leave World Porters by 15:25 for the 15:40 museum ticket pickup.' },
   19: { stop: 23, text: 'If the hotel agrees to evening check-in, walk from Eki Café straight to dinner. Arrive by 17:50.' },
   20: { stop: 15, text: 'Wrap up the village walk by 12:20 and head to the entrance for the 12:35 shuttle.' },
-  21: { stop: 30, text: 'Keep the morning near the hotel or station. Tadami is on Dec 22. Keep your 18:00 dinner.' },
+  21: { stop: 32, text: 'For just the lake, take the 11:30 train and 12:18 bus, then return from Nagahama at 13:14.' },
   22: { stop: 68, text: 'Take the train-only route to protect your ryokan check-in. Cross on the 06:08 and return at 09:15.' },
   23: { stop: 8, text: 'Buy the through-ticket first. Leave the bento queue by 11:20 for platform 1.' },
   24: { stop: 15, text: 'Still waiting for lunch at 11:35? Take the 11:49 or 11:59 bus from Shinkyō and eat at the station.' },
