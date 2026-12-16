@@ -3997,6 +3997,8 @@ window.tripDays = (window.tripDays || []).concat([
           "For a shorter bus-only lakeside visit, take the 11:30 JR rapid, arriving at 11:58. Transfer to the 12:18 Kin-no-Hashi bus for Nagahama at 12:27. This leaves time for the shore before the 13:14 return."
         ],
         "links": [
+          { "label": "Aizu-Wakamatsu to Inawashiro · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Aizu-Wakamatsu%20Station%2C%20Fukushima%2C%20Japan&destination=Inawashiro%20Station%2C%20Fukushima%2C%20Japan&travelmode=transit" },
+          { "label": "Inawashiro Station to Nagahama · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Inawashiro%20Station%2C%20Fukushima%2C%20Japan&destination=Nagahama%2C%20Lake%20Inawashiro%2C%20Fukushima%2C%20Japan&travelmode=transit" },
           { "label": "08:30 JR Rapid Aizu 2", "url": "https://timetables.jreast.co.jp/en/2612/train/010/010181.html" },
           { "label": "10:20 JR outbound", "url": "https://timetables.jreast.co.jp/en/2612/train/025/025921.html" },
           { "label": "11:30 JR rapid", "url": "https://timetables.jreast.co.jp/en/2612/train/025/025911.html" },
@@ -4034,7 +4036,7 @@ window.tripDays = (window.tripDays || []).concat([
           "If also going to the Noguchi Museum, take the 10:24 bus from Nagahama and get off at the museum stop at 10:28. If the shore is windy, wet or icy, make the museum your first stop. On the later 12:27 arrival, stay near the shore and return to the stop by 13:05."
         ],
         "links": [
-          { "label": "Station to Nagahama · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Inawashiro+Station%2C+Fukushima&destination=Nagahama+Lake+Inawashiro%2C+Fukushima&travelmode=driving" },
+          { "label": "Taxi to Nagahama · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Inawashiro+Station%2C+Fukushima&destination=Nagahama+Lake+Inawashiro%2C+Fukushima&travelmode=driving" },
           { "label": "Nagahama waterfront and winter swans", "url": "https://www.bandaisan.or.jp/sight/swan_nagahama/" },
           { "label": "Indoor option", "url": "#dec-21-stop-35" }
         ]
@@ -4097,6 +4099,7 @@ window.tripDays = (window.tripDays || []).concat([
           "If no taxi is available, the bus at 15:44 from Nagahama or 15:48 from the museum reaches the station at 15:56. Take the 16:53 train to Aizu-Wakamatsu at 17:21 and go straight to dinner."
         ],
         "links": [
+          { "label": "Inawashiro to Aizu-Wakamatsu · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Inawashiro%20Station%2C%20Fukushima%2C%20Japan&destination=Aizu-Wakamatsu%20Station%2C%20Fukushima%2C%20Japan&travelmode=transit" },
           { "label": "Return bus timetable", "url": "https://www.fukushima-koutu.co.jp/route/data/paper-timetable-aizu/07_kitakubo-kinnohashi.pdf?t=1#page=1" },
           { "label": "13:58 JR return", "url": "https://timetables.jreast.co.jp/en/2612/train/020/022211.html" },
           { "label": "14:52 JR fallback", "url": "https://timetables.jreast.co.jp/en/2612/train/040/041191.html" },
