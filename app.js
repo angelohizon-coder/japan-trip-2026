@@ -307,6 +307,11 @@ function eventList(timeline, id, activityDay) {
     card.id = stopId;
     card.tabIndex = -1;
     return { event, index, key: activityKey(event, activityDay), stopId, card };
+  }).sort((first, second) => {
+    // An added stop can be displayed earlier without changing the published links.
+    const firstPosition = first.event.afterStop ?? (first.index + 1);
+    const secondPosition = second.event.afterStop ?? (second.index + 1);
+    return firstPosition - secondPosition;
   });
   const stopsByKey = new Map(stops.map(stop => [stop.key, stop]));
   const { toolbar, update } = timelineToolbar(stops, id);
@@ -324,12 +329,13 @@ function eventList(timeline, id, activityDay) {
   }
 
   function updateTimeline(key) {
-    const { card, index } = stopsByKey.get(key);
+    const stop = stopsByKey.get(key);
+    const { card } = stop;
     const marked = activityProgress.has(key);
     const destination = marked ? finishedEvents : events;
     const markedKeys = [...activityProgress.keys()].filter(activity => stopsByKey.has(activity));
     const following = marked ? stopsByKey.get(markedKeys[markedKeys.indexOf(key) + 1])?.card :
-      stops.slice(index + 1).find(stop => !activityProgress.has(stop.key))?.card;
+      stops.slice(stops.indexOf(stop) + 1).find(next => !activityProgress.has(next.key))?.card;
 
     if (card.parentElement !== destination || card.nextElementSibling !== (following || null)) {
       const neighbor = card.nextElementSibling || card.previousElementSibling;

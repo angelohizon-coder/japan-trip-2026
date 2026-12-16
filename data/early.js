@@ -55,7 +55,8 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "title": "Takashimaya New Building 5F",
           "detail": "Collagen tea at Esthe Pro Labo.",
-          "stop": 20
+          "stop": 20,
+          "related": [{"stop": 28, "label": "Optional UNIQLO before dinner"}]
         },
         {
           "title": "Pokémon Center Tokyo DX",
@@ -479,12 +480,16 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 3–5 min",
         "status": "Planned",
         "details": [
-          "Pokémon Center Tokyo DX → Nihonbashi Tamai Honten Restaurant behind the Takashimaya New Building."
+          "Pokémon Center Tokyo DX → Nihonbashi Tamai Honten behind the Takashimaya New Building. If you visit UNIQLO, use the route from the store on the UNIQLO card."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Pok%C3%A9mon+Center+Tokyo+DX%2C+Nihombashi+Takashimaya+East+Building%2C+Chuo+City%2C+Tokyo%2C+Japan&destination=Nihonbashi+Tamai+Honten%2C+2-9-9+Nihonbashi%2C+Chuo+City%2C+Tokyo%2C+Japan&travelmode=walking"
+          },
+          {
+            "label": "Optional UNIQLO route",
+            "url": "#dec-17-stop-28"
           }
         ]
       },
@@ -593,6 +598,39 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=COREDO+Muromachi+Terrace+Oyane+Hiroba%2C+Nihonbashi+Muromachi%2C+Chuo+City%2C+Tokyo%2C+Japan&destination=Kayabacho+Tsukushi+Hotel%2C+2-14-10+Nihonbashi+Kayabacho%2C+Chuo+City%2C+Tokyo%2C+Japan&travelmode=walking"
+          }
+        ]
+      },
+      {
+        "afterStop": 21,
+        "time": "≈18:35–18:50 JST",
+        "title": "UNIQLO Yaechika",
+        "mode": "Shopping · 5–10 min walk from Takashimaya",
+        "status": "Optional",
+        "details": [
+          "Use part of your Nihombashi shopping time for a quick HEATTECH stop. The store is on B1 of the Yaesu Underground Mall at Tokyo Station, outside the JR gates. Open 10:00–20:30 JST.",
+          "Leave by 18:50 JST and walk straight to Tamai Honten for dinner around 19:00. If check-in runs late, skip the UNIQLO detour."
+        ],
+        "links": [
+          {
+            "label": "Takashimaya to UNIQLO",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=Nihombashi+Takashimaya+S.C.%2C+Tokyo&destination=UNIQLO+Yaechika%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "UNIQLO to Tamai Honten",
+            "url": "https://www.google.com/maps/dir/?api=1&origin=UNIQLO+Yaechika%2C+Tokyo&destination=Nihonbashi+Tamai+Honten%2C+2-9-9+Nihonbashi%2C+Tokyo&travelmode=walking"
+          },
+          {
+            "label": "Official store hours and floor map",
+            "url": "https://www.yaechika.com/shop/sp317/"
+          }
+        ],
+        "orderAction": "Ask in Japanese",
+        "orders": [
+          {
+            "label": "Find HEATTECH",
+            "phrase": "すみません。ヒートテックは どこですか？",
+            "meaning": "Excuse me, where is the HEATTECH section?"
           }
         ]
       }

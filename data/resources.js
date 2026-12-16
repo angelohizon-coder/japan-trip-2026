@@ -252,6 +252,10 @@ window.tripResources = [
         "href": "#dec-17"
       },
       {
+        "label": "Dec 17 · Optional UNIQLO Yaechika",
+        "href": "#dec-17-stop-28"
+      },
+      {
         "label": "Dec 18 · Yokohama",
         "href": "#dec-18"
       },
