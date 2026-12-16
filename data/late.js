@@ -157,10 +157,21 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Leave bags before check-in",
             "phrase": "チェックインまで、にもつを あずかって いただけますか？",
             "meaning": "Could you hold my luggage before check-in?"
+          },
+          {
+            "label": "Ask about same-day clothes cleaning",
+            "phrase": "チェックインの 前ですが、服の クリーニングを おねがいできますか？\n今日の 夜7時ごろに うけとれますか？",
+            "meaning": "I haven’t checked in yet. Can I leave clothes for cleaning? Can I collect them around 7 tonight?"
+          },
+          {
+            "label": "Check what the laundry service takes and how much it costs",
+            "phrase": "くつ下や 下着、インナーも 出せますか？\nあわせて いくらですか？",
+            "meaning": "Can I also send socks, underwear and base layers? How much is it in total?"
           }
         ],
         "details": [
-          "Tamachi P4 → Gracery via Shibaura/East Exit. Allow 10–15 min to leave bags. Depart by 10:15. Hotel access · Bag storage · Tenfuku lunch option"
+          "Tamachi P4 → Gracery via Shibaura/East Exit. Allow 10–15 min to leave bags. Depart by 10:15. Hotel access · Bag storage · Tenfuku lunch option",
+          "Last-resort laundry. Gracery lists paid clothes cleaning at reception. Use it only if the hotel confirms it can accept laundry before check-in on Sunday, Dec 27. Hand it over by 10:00 JST for the published 19:00 finish. Confirm eligible items, price and pickup time before leaving your clothes."
         ],
         "links": [
           {
@@ -174,6 +185,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Bag storage",
             "url": "https://gracery.com/tamachi/faq/"
+          },
+          {
+            "label": "Gracery’s laundry FAQ",
+            "url": "https://www.jalan.net/yad320192/qa/?distCd=01&screenId=UWW3071&smlCd=137105&yadNo=320192"
           }
         ]
       },
@@ -899,10 +914,16 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Check in at Gracery",
             "phrase": "よやくしています。チェックインを おねがいします。",
             "meaning": "I have a reservation. I'd like to check in, please."
+          },
+          {
+            "label": "Collect clothes from reception",
+            "phrase": "今朝 クリーニングに 出した 服を うけとりたいです。",
+            "meaning": "I'd like to collect the clothes I left for cleaning this morning."
           }
         ],
         "details": [
-          "Check in, pack the Gunpla first and cushion the chocolates. Keep tomorrow’s clothes and tax-free goods accessible."
+          "Check in, pack the Gunpla first and cushion the chocolates. Keep tomorrow’s clothes and tax-free goods accessible.",
+          "If reception took your laundry this morning, collect it at 19:00 JST or the agreed time during this packing block. Allow time to leave by 19:25 for dinner."
         ],
         "links": [
           {
@@ -1286,7 +1307,8 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Gracery Tamachi → Tamachi East Entrance. Check out and leave bags at reception if arranged. Reach the entrance by 09:25–09:35 and P3 by 09:45. Hotel access"
+          "Gracery Tamachi → Tamachi East Entrance. Check out and leave bags at reception if arranged. Reach the entrance by 09:25–09:35 and P3 by 09:45. Hotel access",
+          "Skip new laundry drop-off on Dec 28. The published 19:00 JST finish is after your 16:25 departure for Haneda."
         ],
         "links": [
           {

@@ -18,9 +18,8 @@
       { stop: 25, time: '19:00', title: 'JR ticket counter closes', detail: 'Buy the Dec 21 Tadami tickets near the station around 16:40.' }
     ],
     21: [
-      { stop: 6, time: '09:00', title: 'Reserve the Mishima-juku return bus', detail: 'Request the ≈10:20 bus at the counter in person.' },
-      { stop: 11, time: '10:10', title: 'Reach the pickup for the 10:20 bus', detail: 'Confirm the exact bay with the counter.' },
-      { stop: 15, time: '12:40', title: 'Reach the platform for the 12:57 train', detail: 'If you took the 13:20 bus, use the 16:03 train from Aizu-Miyashita instead.' },
+      { stop: 2, time: '05:55', title: 'Reach Aizu-Wakamatsu platform 4', detail: 'Check JR service, then board the 06:08 for the bridge crossing.' },
+      { stop: 29, time: '09:00', title: 'Reach the platform for the 09:15 train', detail: 'This is the train-only plan. The 12:57 is the next service if you miss it.' },
       { stop: 24, time: '17:50', title: 'Arrive at Tsuru Ga Aizu Honten', detail: 'Dinner is reserved for 18:00.' }
     ],
     22: [

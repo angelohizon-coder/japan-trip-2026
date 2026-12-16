@@ -165,7 +165,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 1–3 min",
         "status": "Planned",
         "details": [
-          "7-Eleven Aizu Byakkomachi → Washington Hotel Optional 07:40 laundry drop at reception."
+          "7-Eleven Aizu Byakkomachi → Washington Hotel. Return for breakfast and checkout."
         ],
         "links": [
           {
@@ -728,12 +728,16 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Check in at Takinoyu. Confirm your kaiseki sitting, evening show, Dec 23 breakfast time and the checkout deadline for your booked plan."
+          "Check in at Takinoyu. Confirm your kaiseki sitting, evening show, Dec 23 breakfast time and the checkout deadline for your booked plan. If you want to see Lake Inawashiro after checkout, ask about a taxi now using the Dec 23 lake card."
         ],
         "links": [
           {
             "label": "Walking map",
             "url": "https://www.google.com/maps/dir/?api=1&origin=%E6%BB%9D%E3%81%AE%E6%B9%AF%E5%89%8D+%E3%83%90%E3%82%B9%E5%81%9C%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&destination=%E5%BA%84%E5%8A%A9%E3%81%AE%E5%AE%BF+%E7%80%A7%E3%81%AE%E6%B9%AF%2C+%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%2C+%E7%A6%8F%E5%B3%B6%E7%9C%8C&travelmode=walking"
+          },
+          {
+            "label": "Dec 23 lake taxi · details and Japanese",
+            "url": "#dec-23-stop-29"
           }
         ]
       },
@@ -1175,6 +1179,13 @@ window.tripDays = (window.tripDays || []).concat([
           "stop": 4
         },
         {
+          "time": "After checkout",
+          "title": "Lake Inawashiro taxi detour",
+          "detail": "If the taxi is confirmed, stop at Nagahama and board the same rapid train at Inawashiro at 11:58.",
+          "status": "Conditional",
+          "stop": 29
+        },
+        {
           "time": "15:38",
           "title": "Arrive in Utsunomiya",
           "detail": "Ask for the Wakayama pass at JR West Exit on your way to Smile Hotel. If there’s a queue, drop your bags first.",
@@ -1215,9 +1226,15 @@ window.tripDays = (window.tripDays || []).concat([
         },
         {
           "time": "After dinner",
-          "title": "Laundry, shower and rest",
-          "detail": "Allow about 90 min for 2F laundry and keep the rest of the evening free.",
-          "stop": 28
+          "title": "Shower and rest",
+          "detail": "If you still need laundry after Washington Hotel, ask Smile reception first. Use the 2F washers only if the desk service won’t work for your clothes or schedule.",
+          "stop": 28,
+          "related": [
+            {
+              "stop": 18,
+              "label": "Ask about hotel laundry at check-in"
+            }
+          ]
         }
       ],
       "reservations": [
@@ -1278,7 +1295,7 @@ window.tripDays = (window.tripDays || []).concat([
         },
         {
           "title": "Aogen PASEO",
-          "detail": "Scallion-miso gyoza, then back to the hotel for laundry and rest.",
+          "detail": "Scallion-miso gyoza, then back to the hotel to rest.",
           "stop": 26
         }
       ]
@@ -1351,6 +1368,10 @@ window.tripDays = (window.tripDays || []).concat([
           {
             "label": "Takinoyu checkout",
             "url": "https://shousuke.com/faq/"
+          },
+          {
+            "label": "Optional lake stop after checkout",
+            "url": "#dec-23-stop-29"
           }
         ]
       },
@@ -1620,10 +1641,22 @@ window.tripDays = (window.tripDays || []).concat([
             "label": "Ask to have your luggage held",
             "phrase": "にもつを あずかって いただけますか？",
             "meaning": "Could you hold my luggage?"
+          },
+          {
+            "label": "Ask for paid laundry and the pickup time",
+            "phrase": "服の クリーニングを おねがいしたいです。\n今日の 夜か、明日の 朝7時10分より 前に、ここに あずけても いいですか？\nいつ うけとれますか？ いくらですか？",
+            "meaning": "I’d like to have my clothes cleaned. Can I leave them here tonight or tomorrow morning before 07:10? When can I pick them up and how much does it cost?"
+          },
+          {
+            "label": "Check whether HEATTECH and socks are accepted",
+            "phrase": "ヒートテックと くつ下も あらえますか？",
+            "meaning": "Can you also wash HEATTECH and socks?"
           }
         ],
         "details": [
-          "Smile Hotel Utsunomiya Nishiguchi Ekimae is a short walk from JR West Exit. Official check-in starts at 15:00. Check in when you arrive if convenient, or leave your bags at reception and check in later."
+          "Smile Hotel Utsunomiya Nishiguchi Ekimae is a short walk from JR West Exit. Official check-in starts at 15:00. Check in when you arrive if convenient, or leave your bags at reception and check in later.",
+          "If you still need laundry after Washington Hotel, ask reception about its paid clothes cleaning service. Confirm the price, which items they accept, and when you can drop off and collect your clothes.",
+          "If staff confirms the timing, leave the bag tonight or hand it over before 07:10 on Dec 24 or 25. Arrange pickup within your Smile Hotel stay and check that you have clean layers for your next outing."
         ],
         "links": [
           {
@@ -1849,7 +1882,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk (3–8 min)",
         "status": "Planned",
         "details": [
-          "Walk back to Smile Hotel Nishiguchi Ekimae after dinner. If you left bags earlier, check in now. Keep the evening for laundry, a shower and rest."
+          "Walk back to Smile Hotel Nishiguchi Ekimae after dinner. If you left bags earlier, check in now and ask about staff laundry if you still need it."
         ],
         "links": [
           {
@@ -1863,7 +1896,7 @@ window.tripDays = (window.tripDays || []).concat([
         "progressTime": "21:10–22:40",
         "title": "Laundry and shower",
         "mode": "Laundry / Shower",
-        "status": "Planned",
+        "status": "Conditional",
         "orderAction": "Ask in Japanese",
         "orders": [
           {
@@ -1873,15 +1906,51 @@ window.tripDays = (window.tripDays || []).concat([
           }
         ],
         "details": [
-          "Start after you return to the hotel. The Smile Hotel laundry is open 24 hours on 2F by the elevators. Wash socks, underwear and base layers for ¥300 including detergent. Dry at ¥100 per 30 min. Allow 90 min and ¥400–¥500 total.",
-          "Shower during the dryer cycle, collect your clothes, then rest."
+          "Use the washers only if you still need laundry after Washington Hotel and Smile reception cannot take your items or return them in time. Otherwise, shower and rest.",
+          "The coin laundry is open 24 hours on 2F by the elevators. Wash socks, underwear and base layers for ¥300 including detergent. Dry at ¥100 per 30 min. Allow 90 min and ¥400–¥500 total.",
+          "If you use the dryer, shower during the cycle and collect everything before bed."
         ],
         "links": [
           {
             "label": "Hotel laundry",
             "url": "https://www.jalan.net/yad346554/qa/0005679292.html"
+          },
+          {
+            "label": "Smile Hotel paid clothes cleaning",
+            "url": "https://smile-hotels.com/hotels/utsunomiyanishiguchiekimae/"
+          },
+          {
+            "label": "Check-in and paid laundry questions",
+            "url": "#dec-23-stop-18"
           }
         ]
+      },
+      {
+        "time": "After 10:00 checkout · 11:58 train",
+        "title": "Lake Inawashiro via Nagahama",
+        "mode": "Transfer",
+        "status": "Conditional",
+        "afterStop": 4.5,
+        "details": [
+          "Decide at Takinoyu check-in on Dec 22. If reception confirms the fare, the pickup just after 10:00 and clear winter access to Nagahama, ask the same taxi to wait during a short lakeside stop and then take you and your luggage to JR Inawashiro Station. Enjoy the ryokan until your checkout.",
+          "Aim to reach JR Inawashiro by 11:40. Buy the ticket from Inawashiro and take the 11:58 Rapid 3236M to Kōriyama at 12:36. This is the same train you would have boarded at Aizu-Wakamatsu. Keep the 12:50 onward connection.",
+          "If a taxi or winter access is uncertain, follow the 10:35 bus and 11:30 train as planned. If you miss the 11:58 after committing to the detour, check the later JR connections at Inawashiro."
+        ],
+        "links": [
+          { "label": "Taxi via Nagahama · Google Maps", "url": "https://www.google.com/maps/dir/?api=1&origin=Shousuke+no+Yado+Takinoyu%2C+Aizuwakamatsu&destination=Inawashiro+Station%2C+Fukushima&waypoints=Lake+Inawashiro+Nagahama%2C+Fukushima&travelmode=driving" },
+          { "label": "Lake Inawashiro access", "url": "https://www.bandaisan.or.jp/access-2/" },
+          { "label": "11:58 JR train timetable", "url": "https://timetables.jreast.co.jp/en/2612/train/025/025911.html" },
+          { "label": "Default 10:35 bus", "url": "#dec-23-stop-6" },
+          { "label": "Resume at Kōriyama", "url": "#dec-23-stop-11" }
+        ],
+        "orders": [
+          {
+            "label": "Ask Takinoyu to arrange the lake taxi",
+            "phrase": "明日の 朝10時すぎに タクシーを おねがいできますか？ いなわしろこの ながはまに 少し よってから、11時40分までに いなわしろ駅に つきたいです。いくらですか？",
+            "meaning": "Could you arrange a taxi for shortly after 10 tomorrow morning? I’d like to stop briefly at Nagahama on Lake Inawashiro and reach Inawashiro Station by 11:40. How much would it cost?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
       }
     ],
     "notes": [
@@ -2063,8 +2132,8 @@ window.tripDays = (window.tripDays || []).concat([
         "items": [
           "17:45 — Aogen PASEO Walk in at the station for Utsunomiya miso gyoza.",
           "Gyōtendō. One minute from JR West Exit. The house condiment for the dumplings is chili and mayonnaise.",
-          "Aogen lists last entry at 20:00. Return to the hotel after dinner for laundry and rest.",
-          "You can visit Miya Bridge briefly before dinner or save the lights for the final night on Dec 25. After dinner, return to the hotel for laundry and rest."
+          "Aogen lists last entry at 20:00. Return to the hotel after dinner for a shower and rest.",
+          "You can visit Miya Bridge briefly before dinner or save the lights for the final night on Dec 25."
         ],
         "links": [
           {
@@ -2074,12 +2143,19 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "title": "Laundry instructions and budget",
+        "title": "Hotel laundry and coin laundry backup",
         "items": [
+          "If you still need laundry after Washington Hotel, ask Smile Hotel reception about paid clothes cleaning at check-in. The hotel lists the service. Confirm the handover time, pickup time, accepted items and price with reception.",
+          "For a confirmed Dec 24 or 25 service, drop the bag the evening before if accepted, or before leaving at 07:10. Collect it on an agreed evening before the Dec 27 departure.",
           "At reception. 「コインランドリーはどこですか？」 (Where is the coin laundry?)",
-          "Laundry is separate from transport and meals. The washer costs ¥300 with detergent and the dryer is ¥100 per 30 min. Allow ¥400–¥500 for about 90 min."
+          "If staff laundry doesn’t fit, allow ¥400–¥500 and about 90 min for the 2F coin laundry. The washer costs ¥300 with detergent and the dryer is ¥100 per 30 min."
         ],
-        "links": []
+        "links": [
+          {
+            "label": "Smile Hotel facilities and paid clothes cleaning",
+            "url": "https://smile-hotels.com/hotels/utsunomiyanishiguchiekimae/"
+          }
+        ]
       },
       {
         "title": "Ōya route reference for another day",
@@ -2268,7 +2344,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Breakfast",
         "status": "Planned",
         "details": [
-          "Use the hotel restroom and wash up 06:30–06:45. At the lobby 7-Eleven, have a butter roll and coffee. If needed, get a pastry and coffee at NewDays Utsunomiya Chūō, JR 2F outside the gates. Leave by 07:10 for P5 by 07:25."
+          "Use the hotel restroom and wash up 06:30–06:45. At the lobby 7-Eleven, have a butter roll and coffee. If needed, get a pastry and coffee at NewDays Utsunomiya Chūō, JR 2F outside the gates. Leave by 07:10 for P5 by 07:25.",
+          "If reception agreed to take your laundry this morning, hand over your prepared bag before 07:10. If handover would delay you, leave for the train and arrange Dec 25 instead."
         ],
         "links": [
           {
@@ -2919,7 +2996,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Shower",
         "status": "Planned",
         "details": [
-          "Hotel shower. Warm up, shower and set out your layers for Nasu."
+          "If you arranged laundry pickup tonight, collect it at reception when you get back. Warm up, shower and set out your layers for Nasu."
         ],
         "links": [
           {
@@ -3375,7 +3452,8 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Breakfast",
         "status": "Planned",
         "details": [
-          "Use the hotel restroom 06:30–06:45. At the lobby 7-Eleven, have an egg sandwich and coffee. If needed, get a pastry and coffee at NewDays Utsunomiya Chūō, JR 2F outside the gates. Leave by 07:10 for P9 by 07:25."
+          "Use the hotel restroom 06:30–06:45. At the lobby 7-Eleven, have an egg sandwich and coffee. If needed, get a pastry and coffee at NewDays Utsunomiya Chūō, JR 2F outside the gates. Leave by 07:10 for P9 by 07:25.",
+          "If you still need a wash and reception confirmed today’s service, hand over your prepared laundry before 07:10. Agree on pickup before the Dec 27 departure and leave on time for the train."
         ],
         "links": [
           {
@@ -3968,7 +4046,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Wash-up",
         "status": "Planned",
         "details": [
-          "Hotel wash-up. Shower if you skipped Shika no Yu or chose the footbath. Otherwise wash up and change."
+          "If you arranged laundry pickup tonight, collect it at reception when you return. Shower if you skipped Shika no Yu or chose the footbath. Otherwise wash up and change."
         ],
         "links": [
           {

@@ -13,18 +13,20 @@ window.tripPriorities = {
   19: [
     { stop: 4, time: '08:07', title: 'Take the Shinkansen to Kōriyama', type: 'Booked', detail: 'Yamabiko 127 / Tsubasa 127 from Tokyo platform 22.' },
     { stop: 8, time: 'After arrival', title: 'Confirm both Ōuchi-juku shuttle rides', type: 'For Dec 20', detail: 'Get the pass and confirm the 10:30 outbound and 12:35 return separately.' },
+    { stop: 9, time: 'At bag drop', title: 'Ask about Monday laundry', type: 'For Dec 21', detail: 'Ask if reception can hold your clothes on Sunday evening for Monday’s service.' },
     { stop: 26, time: '18:00', title: 'Dinner at Shibukawa Donya', type: 'Booked' }
   ],
   20: [
     { stop: 9, time: '10:30', title: 'Take the shuttle to Ōuchi-juku', type: 'Main stop', detail: 'Show your confirmation at Yunokami Onsen. See the thatched main street while you are there.' },
     { stop: 16, time: '12:35', title: 'Take the return shuttle', type: 'Connection', detail: 'Protect the return to Yunokami Onsen for the 13:30 train.' },
-    { stop: 25, time: '16:40–16:55', title: 'Buy the Dec 21 Tadami tickets', type: 'For Dec 21', detail: 'Ask for one dated one-way ticket in each direction at the Aizu-Wakamatsu JR counter.' }
+    { stop: 25, time: '16:40–16:55', title: 'Buy the Dec 21 Tadami tickets', type: 'For Dec 21', detail: 'Ask for one dated one-way ticket in each direction at the Aizu-Wakamatsu JR counter.' },
+    { stop: 33, time: 'After dinner', title: 'Leave laundry with reception', type: 'If accepted', detail: 'Drop it off for Monday processing only if the hotel confirms evening pickup.' }
   ],
   21: [
     { stop: 3, time: '06:08', title: 'Take the Tadami Line to Aizu-Miyashita', type: 'Main stop', detail: 'Board at Aizu-Wakamatsu platform 4. Your train crosses the first bridge at about 07:23.' },
-    { stop: 6, time: 'By 09:00', title: 'Reserve the ≈10:20 return bus', type: 'Deadline', detail: 'Book at the Mishima-juku counter first. Continue to the bridge viewpoint if the trail is safe.' },
-    { stop: 18, time: 'Afternoon', title: 'Confirm dinner at Takinoyu', type: 'For Dec 22', detail: 'If your booking is room-only, ask the inn to add dinner during reception hours.' },
-    { stop: 24, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' }
+    { stop: 29, time: '09:15–10:32', title: 'Take the train back to Aizu-Wakamatsu', type: 'Main stop', detail: 'Wait near Aizu-Miyashita Station. Take the 12:57 if you miss the 09:15.' },
+    { stop: 24, time: '18:00', title: 'Dinner at Tsuru Ga', type: 'Booked' },
+    { stop: 31, time: 'After dinner', title: 'Collect laundry at reception', type: 'If dropped off' }
   ],
   22: [
     { stop: 4, time: 'Before 08:14', title: 'Check out and leave bags at Washington Hotel', type: 'Hotel checkout' },
@@ -34,7 +36,7 @@ window.tripPriorities = {
   ],
   23: [
     { stop: 4, time: 'Until 10:00', title: 'Enjoy Takinoyu until checkout', type: 'Main stop', detail: 'Take a morning soak, leave time for your breakfast sitting, and confirm the checkout time on your booking.' },
-    { stop: 10, time: '11:30–15:38', title: 'Take the local trains to Utsunomiya', type: 'Connection', detail: 'Changes are at Kōriyama, Shin-Shirakawa and Kuroiso.' },
+    { stop: 10, time: '11:30–15:38', title: 'Take the local trains to Utsunomiya', type: 'Connection', detail: 'Change at Kōriyama, Shin-Shirakawa and Kuroiso. If the lake taxi is confirmed, join the 11:30 train at Inawashiro at 11:58.' },
     { stop: 19, time: 'JR West Exit', title: 'Buy the Wakayama Farm pass', type: 'For Dec 26', detail: 'Ask at the tourist information center on arrival, or after dropping your bags if there’s a queue.' },
     { stop: 26, time: '17:45', title: 'Gyoza dinner at Aogen PASEO', type: 'Walk-in' }
   ],
@@ -70,7 +72,7 @@ window.tripShortcuts = {
   18: { stop: 17, text: 'Skip the stamp rally. Leave World Porters by 15:25 for the 15:40 museum ticket pickup.' },
   19: { stop: 23, text: 'If the hotel agrees to evening check-in, walk from Eki Café straight to dinner. Arrive by 17:50.' },
   20: { stop: 15, text: 'Wrap up the village walk by 12:20 and head to the entrance for the 12:35 shuttle.' },
-  21: { stop: 23, text: 'On the 16:03 backup train? Skip the market and walk from the station to Tsuru Ga by 17:50.' },
+  21: { stop: 29, text: 'You cross the bridge on the 06:08 train. Skip the town bus and viewpoint and take the 09:15 back.' },
   22: { stop: 22, text: 'Skip coffee and go straight to the Kitakata platform by 13:42 for the 13:52 train.' },
   23: { stop: 8, text: 'Buy the through-ticket first. Leave the bento queue by 11:20 for platform 1.' },
   24: { stop: 15, text: 'Still waiting for lunch at 11:35? Take the 11:49 or 11:59 bus from Shinkyō and eat at the station.' },

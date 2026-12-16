@@ -85,7 +85,7 @@ window.tripResources = [
         "items": [
           "16:40–16:55 on Dec 20, while you’re near Aizu-Wakamatsu Station. Use the Midori-no-Madoguchi to the right of the JR gates. The counter is open 07:00–19:00.",
           "Ask for two dated Dec 21 one-way tickets, Aizu-Wakamatsu → Aizu-Miyashita and Aizu-Miyashita → Aizu-Wakamatsu. ¥910 each, ¥1,820 total. Both local trains have unreserved seating. Check both tickets show Dec 21.",
-          "If you still need the outbound ticket on Dec 21, allow extra time to use the station machine before the 06:08 train. Request the separate 10:20 return bus at Mishima-juku by 09:00."
+          "If you still need the outbound ticket on Dec 21, allow extra time to use the station machine before the 06:08 train. The 09:15 return uses the same return ticket. The Mishima-juku bus is only for the conditional viewpoint detour."
         ],
         "links": [
           {
@@ -219,7 +219,7 @@ window.tripResources = [
         "title": "Cash and incidental expenses",
         "items": [
           "Plan one ¥20,000 withdrawal at Haneda, about ₱8,400 at the planning rate including estimated fees. Check the ATM limit and overseas transaction settings before departure. Choose JPY at the ATM.",
-          "Allow ¥400–¥500 for a wash and dry. English Tabelog reservations may add ¥440. The optional Haneda shower is ¥1,500. Café purchases are extra."
+          "Ask reception for a quote for clothes cleaning. The self-service wash and dry at Smile Hotel is about ¥400–¥500. English Tabelog reservations may add ¥440. The optional Haneda shower is ¥1,500. Café purchases are extra."
         ],
         "links": [
           {
@@ -562,7 +562,7 @@ window.tripResources = [
         "title": "Which fare to use on this trip",
         "items": [
           "Dec 19. Pay ¥500 total for the two scheduled red Akabe rides to Iimoriyama-shita and Tsurugajō Iriguchi. If you add a third loop ride, the ¥700 pass saves ¥50 on fares.",
-          "Dec 21. Pay the JR Tadami Line and Mishima town bus fares separately. If you switch to the Aizu weather backup and take only the planned Akabe ride, pay ¥250.",
+          "Dec 21. The train-only plan uses the two JR paper tickets. The conditional Mishima town bus costs ¥500 each way. If you switch to the Aizu weather backup and take only one Akabe ride, pay ¥250.",
           "Dec 22 and 23. Pay ¥250 per day for the single scheduled Haikara-san ride. Each day needs its own fare.",
           "At Tsuruga Castle the pass gives 10% off the combined castle keep and Rinkaku ticket. Check the operator’s list for other participating attractions and shops."
         ]
@@ -638,14 +638,25 @@ window.tripResources = [
   {
     "id": "packing",
     "title": "Winter packing",
+    "anchors": [
+      { "label": "Dec 19 · Arrange Monday laundry", "href": "#dec-19-stop-9" },
+      { "label": "Dec 20 · Drop off if confirmed", "href": "#dec-20-stop-33" },
+      { "label": "Dec 21 · Collect laundry", "href": "#dec-21-stop-31" },
+      { "label": "Dec 23 · Smile Hotel backup", "href": "#dec-23-stop-18" }
+    ],
     "notes": [
       {
         "title": "Clothing and laundry",
         "items": [
-          "Bring 3 pairs of pants, 3–4 handkerchiefs, 8 pairs of socks including 2 warm pairs, 1 wind-resistant coat, 3–4 thermal bottoms, 2–3 mid-layers, 5–7 base-layer tops and 8 pairs of underwear. Counts include the travel outfit and a Dec 23 wash.",
+          "Bring 3 pairs of pants, 3–4 handkerchiefs, 8 pairs of socks including 2 warm pairs, 1 wind-resistant coat, 3–4 thermal bottoms, 2–3 mid-layers, 5–7 base-layer tops and 8 pairs of underwear. Counts include the travel outfit and one mid-trip wash.",
+          "First choice. Ask Washington Hotel on Dec 19 about leaving laundry on Sunday evening for Monday processing. Collect after dinner on Dec 21 if accepted. Confirm price, what the service can wash, and pickup time. Keep one dry set and spare socks for Tadami.",
+          "Backup. Ask about paid cleaning at Smile Hotel on Dec 23. Use the 2F coin laundry that evening if you need fresh clothes before the next confirmed pickup.",
           "If skipping laundry, bring 12 pairs of socks and 12 pairs of underwear."
         ],
-        "links": []
+        "links": [
+          { "label": "Washington Hotel laundry hours", "url": "https://travel.rakuten.co.jp/HOTEL/651/CUSTOM/GW651241212171059.html" },
+          { "label": "Smile Hotel facilities", "url": "https://smile-hotels.com/hotels/utsunomiyanishiguchiekimae/" }
+        ]
       },
       {
         "title": "Snow and slush",
