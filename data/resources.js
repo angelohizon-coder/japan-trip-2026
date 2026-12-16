@@ -4,6 +4,8 @@ window.tripResources = [
     "title": "Bookings and tickets",
     "intro": "Ticket and dinner times here are Japan Standard Time. Keep your original confirmations available privately for check-in.",
     "anchors": [
+      { "label": "Dec 18 · Klook Shinkansen ticket pickup", "href": "#dec-18-stop-31" },
+      { "label": "Dec 19 · Klook pickup if still needed", "href": "#dec-19-stop-3" },
       { "label": "Dec 20 · Tadami ticket-counter script", "href": "#dec-20-stop-25" }
     ],
     "notes": [
@@ -40,12 +42,21 @@ window.tripResources = [
       {
         "title": "Dec 19 · Shinkansen to Kōriyama",
         "items": [
-          "08:07 Tokyo → Kōriyama on Yamabiko 127 / Tsubasa 127. Check your train, car and seat on your confirmation. The 10:15 Rapid Aizu 1 is a separate fare with unreserved seating."
+          "08:07 Tokyo → Kōriyama on Yamabiko 127 / Tsubasa 127. Check your train, car and seat on your confirmation. The 10:15 Rapid Aizu 1 is a separate fare with unreserved seating.",
+          "If Klook requires a paper ticket, try the JR East reserved-seat machine outside Tokyo Station’s Yaesu North gates around 21:10 on Dec 18. JR East lists えきねっと pickup until 23:30. If still needed, get to the same machine by 07:15 on Dec 19."
         ],
         "links": [
           {
             "label": "JR East",
             "url": "https://www.jreast.co.jp/en/multi/ticket/eticket.html"
+          },
+          {
+            "label": "JR East · Yaesu North hours",
+            "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1039"
+          },
+          {
+            "label": "Klook · QR pickup guide",
+            "url": "https://res.klook.com/image/upload/Klook_-_Japan_Train_Ticket_-_Pick_up_Guide_ka30ry.pdf#page=4"
           }
         ],
         "status": "Booked"

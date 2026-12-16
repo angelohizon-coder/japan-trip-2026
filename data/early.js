@@ -730,6 +730,20 @@ window.tripDays = (window.tripDays || []).concat([
           "title": "YORUNOYO",
           "detail": "Watch from the Ōsanbashi rooftop.",
           "stop": 24
+        },
+        {
+          "time": "≈21:10 JST",
+          "title": "Pick up the Dec 19 Shinkansen ticket",
+          "status": "Conditional",
+          "detail": "If Klook requires paper pickup, use the JR East machine at Yaesu North after returning from Yokohama.",
+          "stop": 31,
+          "related": [
+            {
+              "day": 19,
+              "stop": 3,
+              "label": "Dec 19 · 07:15 morning fallback"
+            }
+          ]
         }
       ],
       "reservations": [
@@ -748,7 +762,7 @@ window.tripDays = (window.tripDays || []).concat([
         {
           "status": "Booked",
           "title": "Kayabacho Tsukushi Hotel",
-          "stop": 31
+          "stop": 32
         }
       ],
       "stops": [
@@ -1444,19 +1458,53 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈21:11–21:35",
+        "time": "≈21:10 JST",
+        "title": "Pick up the Dec 19 Shinkansen ticket at Yaesu North",
+        "mode": "Ticket pickup",
+        "status": "Conditional",
+        "details": [
+          "If your Klook voucher calls for paper pickup, try it tonight before leaving Tokyo Station. Use the JR East reserved-seat ticket machine outside the Yaesu North gates. JR East lists えきねっと pickup here until 23:30 JST.",
+          "Choose English, then Read QR code. On machines with Pick up Tickets, choose JR-EAST Train Reservation, then QR code or pickup code. Scan your Klook pickup QR, check the Dec 19 08:07 Tokyo to Kōriyama train and your car and seat, then print and collect the ticket.",
+          "If the QR will not scan, enter the pickup code from your Klook confirmation or ask JR East staff. If you still need the ticket tomorrow, aim to reach this machine by 07:15 JST."
+        ],
+        "links": [
+          {
+            "label": "Google Maps · Yaesu North Exit",
+            "url": "https://www.google.com/maps/search/?api=1&query=Tokyo+Station+Yaesu+North+Exit"
+          },
+          {
+            "label": "JR East · Yaesu North hours",
+            "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1039"
+          },
+          {
+            "label": "Klook · QR pickup guide",
+            "url": "https://res.klook.com/image/upload/Klook_-_Japan_Train_Ticket_-_Pick_up_Guide_ka30ry.pdf#page=4"
+          }
+        ],
+        "orders": [
+          {
+            "label": "Ask which machine to use",
+            "phrase": "すみません。この キューアールコードで しんかんせんの きっぷを うけとりたいです。どの きかいを 使えば いいですか？",
+            "meaning": "Excuse me, I’d like to pick up my Shinkansen ticket using this QR code. Which machine should I use?"
+          }
+        ],
+        "orderAction": "Ask in Japanese"
+      },
+      {
+        "time": "≈21:11–21:35 if heading straight back",
         "title": "Yaesu North to Tsukushi Hotel",
         "mode": "Walk · 20–25 min",
         "status": "Planned",
         "details": [
-          "Yaesu North Exit → Tsukushi Hotel, Kayabachō. Allow 25–35 min total from Tokyo P3."
+          "Yaesu North Exit → Tsukushi Hotel, Kayabachō. If you stop for the Shinkansen ticket, aim to leave the station around 21:20 and reach the hotel around 21:45."
         ],
         "links": [
           {
             "label": "Google Maps · walk",
             "url": "https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station+Yaesu+North+Entrance%2C+Chiyoda+City%2C+Tokyo%2C+Japan&destination=Kayabacho+Tsukushi+Hotel%2C+2-14-10+Nihonbashi+Kayabacho%2C+Chuo+City%2C+Tokyo%2C+Japan&travelmode=walking"
           }
-        ]
+        ],
+        "progressTime": "≈21:11–21:35"
       },
       {
         "time": "21:40–22:10",
@@ -1464,7 +1512,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Personal",
         "status": "Planned",
         "details": [
-          "Shower and lay out your clothes and booked 08:07 Shinkansen ticket for tomorrow."
+          "Shower and lay out your clothes after returning to the hotel. Have your ticket or Klook voucher ready for the booked 08:07 Shinkansen."
         ],
         "links": [
           {
@@ -1589,6 +1637,20 @@ window.tripDays = (window.tripDays || []).concat([
       ],
       "timed": [
         {
+          "time": "By 07:15 JST",
+          "title": "Shinkansen ticket pickup, if needed",
+          "status": "Conditional",
+          "detail": "JR East reserved-seat machine outside Yaesu North. Then go to platform 22.",
+          "stop": 3,
+          "related": [
+            {
+              "day": 18,
+              "stop": 31,
+              "label": "Dec 18 · evening pickup instructions"
+            }
+          ]
+        },
+        {
           "time": "12:00",
           "title": "Aizu Yamajio ramen",
           "stop": 11
@@ -1675,7 +1737,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Personal",
         "status": "Planned",
         "details": [
-          "05:35–06:10 bath or shower and restroom. Roll and bottled coffee at 06:20. Check out by 06:45 and leave by 06:55 with your Shinkansen ticket."
+          "05:35–06:10 bath or shower and restroom. Roll and bottled coffee at 06:20. Check out by 06:45. Leave by 06:55 with your ticket, or by 06:50 if you still need paper pickup."
         ],
         "links": []
       },
@@ -1685,7 +1747,7 @@ window.tripDays = (window.tripDays || []).concat([
         "mode": "Walk · 20–25 min",
         "status": "Planned",
         "details": [
-          "Tsukushi Hotel → Tokyo Station, Yaesu North. Enter by 07:20. Follow the JR East gates to the Tohoku Shinkansen platform by 07:45."
+          "Tsukushi Hotel → Tokyo Station, Yaesu North. Aim for 07:15 JST at the ticket machine if you need paper pickup. Otherwise enter by 07:20. Reach platform 22 by 07:45."
         ],
         "links": [
           {
@@ -1699,19 +1761,37 @@ window.tripDays = (window.tripDays || []).concat([
         ]
       },
       {
-        "time": "≈07:20–07:40",
+        "time": "By 07:15 JST if picking up · ≈07:20–07:40 to platform",
         "title": "Yaesu North to Tokyo platform 22",
         "mode": "Walk · 20 min",
         "status": "Planned",
         "details": [
-          "Yaesu North entrance → Tokyo P22 Follow JR East Tohoku Shinkansen gate signs."
+          "If your Klook voucher calls for paper pickup and you still need the ticket, reach the JR East reserved-seat machine outside Yaesu North by 07:15 JST. Select English, scan the pickup QR and collect the printed ticket. If the machine shows Pick up Tickets, choose JR-EAST Train Reservation, then QR code or pickup code.",
+          "Have your printed ticket or the boarding method shown on your voucher ready. Follow the JR East Tohoku Shinkansen gates and reach platform 22 by 07:45 for the 08:07 train."
         ],
         "links": [
           {
             "label": "Station",
             "url": "https://www.jreast.co.jp/en/e/stations/e1039.html"
+          },
+          {
+            "label": "JR East · Yaesu North hours",
+            "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1039"
+          },
+          {
+            "label": "Klook · QR pickup guide",
+            "url": "https://res.klook.com/image/upload/Klook_-_Japan_Train_Ticket_-_Pick_up_Guide_ka30ry.pdf#page=4"
           }
-        ]
+        ],
+        "orders": [
+          {
+            "label": "Ask which machine to use",
+            "phrase": "すみません。この キューアールコードで しんかんせんの きっぷを うけとりたいです。どの きかいを 使えば いいですか？",
+            "meaning": "Excuse me, I’d like to pick up my Shinkansen ticket using this QR code. Which machine should I use?"
+          }
+        ],
+        "orderAction": "Ask in Japanese",
+        "progressTime": "≈07:20–07:40"
       },
       {
         "time": "08:07–09:31",
