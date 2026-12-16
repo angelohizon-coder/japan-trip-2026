@@ -446,6 +446,8 @@ function atAGlance(day, id) {
   const section = element('section', 'day-section day-glance');
   section.id = `${id}-glance`;
   section.append(element('h3', '', 'At a glance'));
+  const weather = window.tripWeatherSection?.(day.day);
+  if (weather) section.append(weather);
   const grid = element('div', 'glance-grid');
   grid.append(
     glanceCard('Main route', 'route', day.glance.route, id),
@@ -536,7 +538,9 @@ function itineraryPanel(day, index) {
   if (priorities) header.append(priorities);
   const jump = element('nav', 'day-jumps');
   jump.setAttribute('aria-label', 'On this day');
-  const shortcuts = [['glance', 'At a glance'], ['timeline', 'Timeline'], ['notes', 'Notes']];
+  const shortcuts = [['glance', 'At a glance']];
+  if (window.tripWeatherSection && window.tripWeather.days[day.day]?.length) shortcuts.push(['weather', 'Weather']);
+  shortcuts.push(['timeline', 'Timeline'], ['notes', 'Notes']);
   if (window.tripGalleries?.[day.day]?.length) shortcuts.push(['photos', 'Photos']);
   for (const [part, label] of shortcuts) {
     const anchor = element('a', '', label);
